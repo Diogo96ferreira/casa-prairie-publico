@@ -1,0 +1,238 @@
+# Parte 6. Resultados dos cálculos
+
+Pré-dimensionamento. Não substitui projeto assinado.
+
+## Estrutura
+
+- **elementos**: VL1; Vigotas do bloco poente, vão maior (jantar ↔ quartos), x > 3,04; a poente disso o mesmo perfil vence só 4,06 m, de y=4,34 a y=8,4; C250×75×20×2,5; 8,5; 6,5; vibração ≥ 8 Hz; VL2; Vigotas do bloco poente, vão menor (despensa), x > 3,04; C250×50×15×2,0; 3,9; 4,4; vibração ≥ 8 Hz; VL4; Vigotas do bloco poente sobre a cozinha, x < 3,04; C250×50×15×2,0; 6,3; 5,6; vibração ≥ 8 Hz; VL3; Vigotas do bloco nascente (suite, closet, I.S. suite); C250×50×15×2,0; 6,5; 5,7; vibração ≥ 8 Hz; AS1; Asnas correntes da cobertura, vão 8,4 m com beirado 1,30 m; banzos C90×50×15×1,2, diagonais C90×1,2 @ 0,60; –; 11,3 (N); N + flexão local; sucção; AS2; Asna mestra do rincão (x = 3,2 e x = 12,8); 3× banzos C90×50×15×1,2, diagonais C90×1,2 @ 2,40; –; 45,2 (N); N + flexão local; sucção; AS3; Asnas da garagem, vão 6,8 m com beirado 1,0 m; banzos C90×50×15×1,2, diagonais C90×1,2 @ 0,60; –; 11,9 (N); N + flexão local; sucção; V1; Viga sobre a vidraça da sala (y = 8,4); HEA 260; 68,1; 36,0; flecha L/500 (vidro); V5; Viga da frente do hall (y = 0), no lugar da parede retirada; HEA 260; 87,6; 47,1; flecha L/400; CB1; Madres da cobertura da entrada (uma água, 18°); C150×50×15×1,5; 1,0; 2,0; flecha da consola L/180; V2b; Viga Norte do passadiço (y = 1,5); HEB 220; 51,4; 32,3; vibração ≥ 6 Hz; V2a; Viga Sul do passadiço (y = 3,4), bordo do vazio; HEA 120; 5,6; 12,1; vibração ≥ 8 Hz; V4; Verga da passagem hall–corredor (x = 12,6; y 1,65–3,0); HEA 100; 4,8; 12,3; resistência / flecha; V6; Verga do vão cozinha–jantar (y = 4,34; x 0,4–2,2); HEA 120; 13,9; 29,0; resistência / flecha; V7; Viga da cozinha (y = 0; x −0,85–2,89), no lugar da parede retirada; HEA 220; 52,6; 52,6; flecha L/500; V3; Verga jantar–sala (x = 5,6; y 4,0–7,6); HEA 140; 7,0; 6,8; flecha L/500; VS3; Verga da vidraça do quarto 3 (piso 1, x −0,6–2,8); 2×C250×75×2,0 (caixão); 10,5; 11,3; flecha L/500; VS4; Verga da vidraça da suite (piso 1, x 13,0–16,6); 2×C250×75×2,5 (caixão); 14,4; 14,7; flecha L/500; VS2; Verga da vidraça do escritório (r/c, x 13,0–16,6); 2×C250×75×2,0 (caixão); 8,1; 8,2; flecha L/500; VS1; Verga da vidraça do jantar (r/c, x −0,4–5,0); IPE 360; 131,7; 91,3; flecha L/500 (correr); VJ; Vergas das janelas nascente (x = 17,0) e poente; 2×C250×75×2,0 (caixão); 26,7; 35,4; resistência / flecha; VP1; Verga do portão da garagem (y = −8,8; 5,2 m); IPE 220; 34,7; 24,8; flecha L/400; ES1; Pernas da escada, lanço 2 (2 pernas, 10 espelhos × 0,176); RHS 150×50×4; 2,8; 4,4; vibração ≥ 8 Hz; MV1; Montantes de vento da vidraça da sala (5,40 m); RHS 150×100×5; 8,5; 5,6; flecha L/300 (vento); P1; Pilares da vidraça da sala, P1 e P2 (x ≈ 5,8 e 12,4); HEA 140; 8,2; 36,0 (N); N + M; P3; Pilares da frente do hall, P3 e P4 (x = 5,6 e 12,6; y = 0); HEA 140; 6,7; 47,1 (N); N + M; PC; Pilares da vidraça do jantar, PC1 (x=−0,7) e PC2 (x=5,1); HEB 220; 10,5; 91,3 (N); N + M; MT; Montantes das paredes; C150×50×15×1,5 @0,60 · C150×50×15×2,0 @0,60 · C75×50×10×1,5 @0,40; –; 16,6 (N); N + M vento; PS; Pórtico rígido Sul (vidraça do jantar); 2× HEB 220 + IPE 360; 55,9; 40,7 (H); deslocamento / torção; CV1; Torre de aço da lareira; 4× SHS 100×100×5 + diagonais 80×8; –; 41,0 (H); contraventamento E–O; FB1; Viga de bordadura (Winkler); 40×60 C30/37, 4Ø12 inf. + 4Ø12 sup.; 56,3; 64,0; ks, aterro Sul; FL1; Ensoleiramento geral; 0,25 m C30/37, Ø10//0,20 2 faces; 21,5/m; 56 (P); aterro Sul diferencial; AQ1; Laje sob o aquário do escritório; laje 0,25 m; Ø10//0,20 suplementar nas duas faces e direções, 4,0 × 2,0 m, por precaução; 15,3/m; 9,3 (pé); carga máxima 55 kN; AQ2; Base e ancoragem do aquário; 4 quadros SHS 80×80×4, 16 M12 químicos; 30,5; 24,7 (sismo); derrube sísmico; AQ3; Vidro do aquário (ordem de grandeza); laminado 2×30 mm recozido ou 2×15 mm termoendurecido; 1,75/m; –; carga permanente no vidro; MS1; Muros norte e poente (seguram o terreno vizinho), h até 2,0 m; fuste 0,30, sapata 1,95×0,35, Ø10//0,20; 20,5/m; –; deslizamento sísmico; MS2; Muros sul e nascente (seguram o aterro do jardim), h até 2,0 m; fuste 0,25, sapata 1,65×0,35, Ø10//0,20; 20,5/m; –; deslizamento sísmico; PI1; Piscina (fase 2); paredes e fundo 0,25, Ø12//0,15 2 faces; 15,2/m; –; flutuação vazia FS = 0,73; MP1; Maciços da pérgola (6); 1,00×1,00×0,90; –; 19,9 (tração); sucção com lâminas fechadas; MC1; Cobertura do churrasco; 4 SHS 100×100×4, base 3,65×4,65×0,20; 1,9; 21,4 (tração); sucção do vento
+- **pontos_criticos**: Aquário do escritório (novo, AQ1 a AQ3). Carga máxima 55 kN (≈ 5,6 t) num retângulo de 2,92 × 0,62 m. Laje com reforço local, base de aço ancorada à laje e sem revestimentos por baixo. O fornecedor não pode exceder esta carga sem novo cálculo.; Lareira de quatro faces: ainda por calcular. O dono de obra pediu, a 26/12/2026, vidro nas quatro faces. A cruz da torre CV1 em y = 4,28 taparia o vidro. Esta revisão trata só do aquário: tudo o que aqui se lê sobre a lareira e a CV1 é da solução anterior e tem de ser refeito.; Cozinha sem a parede y=0. A viga V7 segura a fachada do piso 1, metade do piso e a cobertura sobre um vão de 3,9 m, e a parede deixa de travar a casa nesse troço. Viga, pilaretes, fundação sob os pilaretes e contraventamento Norte têm de ser validados pelo engenheiro de estruturas.; Fachada Sul do r/c sem paredes de corte. Só há troços de 0,4 a 1,0 m entre vidraças. A solução é o pórtico rígido PS (PC1–VS1–PC2) mais as paredes Norte, y=4,34, y=3,4 e y=4,6 e a torre da lareira CV1. Não abrir vãos novos nessas paredes.; Lareira estrutural. A torre CV1 segura o passadiço e trava a casa no sentido E–O, no lugar da parede retirada. Não se pode mudar de sítio, encurtar ou retirar sem recalcular. Os pilares montam-se antes do tijolo e ficam com porta de visita. Como o fogo é a lenha, o aço leva proteção térmica, e a chaminé não toca na torre.; Frente do hall aberta. A parede y=0 sai em 7,0 m: a cobertura passa a apoiar na viga V5 e nos pilares P3/P4. O diafragma da cobertura liga-se à V5 em todo o comprimento, porque as paredes do piso 1 ficam só nos dois blocos.; Verga da vidraça do jantar (VS1). Recebe piso, parede, cobertura e a asna mestra do rincão. É a peça mais carregada da casa e não estava dimensionada. Altura de 0,36 m: o teto junto ao vidro fica a +2,55.; Corpo da entrada. Um piso, com cobertura contra a parede do piso 1: neve acumulada, rufo contínuo e remate com o beirado da garagem, que se corta entre y=−2,2 e 0. Fundação ligada à da casa por armadura contínua.; Aterro Sul até 1,5 m. O peso do aterro faz assentar o terreno mais do que a casa. Aterro por camadas controladas, com espera de 2–3 meses e nivelamento, ou poços até ao terreno natural. Decide-se com a geotecnia.; Dois blocos de piso ligados só pelo passadiço. O vazio da sala parte o diafragma do piso 1. Cada bloco tem paredes próprias nas duas direções e o passadiço leva uma treliça horizontal (V2a + V2b + fitas em X).; Parede Sul do quarto 3/I.S. (x 2,8–6,0) sem parede por baixo. É a única parede de corte Sul do piso 1 e assenta na VS1: o hold-down poente liga à VS1 e o nascente ao pilar PC2.; Paredes E–O do piso 1 sem continuidade no r/c (y=4,2 e y=4,0): passam o corte pelo OSB do piso às paredes y=4,34, y=3,4 e y=4,6. Vigota ou tarugo duplo por baixo.; Piscina vazia flutua se a água do solo chegar ao topo (FS = 0,73): dreno e válvula de alívio obrigatórios.; Hipóteses que mandam nos números: solo tipo C, σadm 150 kPa, ks 20 MN/m³, efeito de encosta no vento (co = 1,12). Todas dependem de topografia e geotecnia.; O OSB corrente (1 face, parafusos @150) não chega em 17 paredes, quase todas do r/c: Poente x=−1,0 (piso 1), x=5,6 (piso 1), y=4,2 (quartos 2/3) (piso 1), y=4,0 (closet/suite) (piso 1), Sul y=8,4 (piso 1), Poente x=−1,0 (r/c), x=3,04 (cozinha/despensa) (r/c), x=5,6 (r/c), x=12,6 (r/c), x=14,4 (r/c), Nascente x=17,0 (r/c), Norte y=0 (r/c), y=3,4 (r/c), y=4,34 (cozinha/jantar) (r/c), y=2,6 (I.S.) (r/c), y=4,6 (r/c), Sul y=8,4 (r/c). O quadro das paredes dá o tipo de painel (B, C ou D) de cada uma. O painel não pode ter roços nem caixas sem reforço.
+- **alteracoes**: V5 (nova): HEA 260 em y=0, vão 7,0 m, com os pilares P3/P4. Substitui a parede da frente do hall, que sai para a entrada ficar aberta.; V2a: sem a parede y=3,4 (x 9,0–12,6), passa a apoiar nos pilares escondidos na lareira → HEA 120 contínuo.; V4: verga mais curta, HEA 100; a viga do passadiço passa a apoiar direto num pilarete.; Cozinha e jantar separados (v2.2): a parede resistente y=3,4 sai entre x=−1,0 e 3,04. O apoio do piso passa para a parede nova y=4,34, quase por baixo da parede dos quartos, com a verga V6 (HEA 120) sobre o vão de 1,80 m.; Cozinha maior (v2.3): a garagem recua 2,0 m e a cozinha avança até y=−2,0. A parede resistente y=0 sai em 3,74 m e dá lugar à viga V7 (HEA 220). O contraventamento Norte perde esse troço; a porta da despensa em y=3,4 fecha e essa parede passa a ser cheia.; V3 (verga jantar–sala): não recebe cobertura nem vigotas → HEA 140 em vez de HEA 180.; VS1 (nova): verga IPE 360 sobre a vidraça do jantar (5,4 m). A versão anterior não a dimensionava.; Porta da lavandaria (30/12/2026): abre-se um vão de 0,85 m na parede nascente do r/c (x=17,0; y 2,75–3,60). O painel de contraventamento de 5,60 m passa a dois, de 2,75 e 2,00 m, com ancoragens nos novos topos; a verga recebe piso e parede como a VJ. A validar pelo projetista de estabilidade.; ES1 e CE1: a escada direita dá lugar a uma escada em L com patamar; a cambota CE1 e a parede de 5,65 m sem piso (ME) deixam de existir.; PS (novo): pórtico de aço rígido 2× HEB 220 + IPE 360 na vidraça do jantar. A fachada Sul do r/c quase não tem parede de corte; é uma redundância para proteger as vidraças.; CV1 (nova): torre de aço dentro da lareira. Substitui a parede de corte y=3,4 (x 9,0–12,6), que sai.; v2.1: aquário de parede inteira no escritório. Laje verificada com 55 kN, reforço local, base de aço e ancoragem sísmica (AQ1 a AQ3).
+- **vento_qp**: 0,817
+- **corte_basal_sismo_kN**: 271,2
+- **corte_basal_vento_NS_kN**: 154,4
+- **corte_basal_vento_EO_kN**: 77,1
+- **holddown_max_kN**: 88,3
+- **holddowns**: 88,3; RC; Poente x=−1,0; 60,7; RC; x=5,6; 55,1; RC; Sul y=8,4; 49,4; RC; x=3,04 (cozinha/despensa); 45,3; RC; Norte y=0; 37,3; RC; y=2,6 (I.S.); 35,7; RC; y=4,6; 30; RC; y=4,34 (cozinha/jantar); 26,9; RC; x=14,4; 26,8; P1; Poente x=−1,0; 26,6; RC; x=12,6; 24,4; RC; y=3,4; 24,4; RC; Nascente x=17,0; 21,2; P1; Sul y=8,4; 20,1; P1; y=4,0 (closet/suite); 19,7; P1; y=4,2 (quartos 2/3); 19,3; P1; x=5,6; 13,5; P1; x=12,6; 6,9; P1; Nascente x=17,0
+- **sigma_media_kPa**: 19,4
+- **sigma_max_kPa**: 43,9
+- **sigma_adm_hipotese_kPa**: 150
+- **FS**: derrube_NS: 7,1; derrube_EO: 14,9; deslizamento: 2,7; piscina_flutuacao: 0,73
+- **peso_superestrutura_kN**: 828
+- **peso_total_kN**: 2445
+- **G_piso1**: 2,59
+- **G_cobertura**: 0,97
+- **muros**
+  - **MS1**: B: 1,95; bf: 0,3; hf: 0,35; H: 2,5; M: 20,48; arm: Ø10//0,20; dente: 0,5; bt: 1,2; bh: 0,45
+  - **MS2**: B: 1,65; bf: 0,25; hf: 0,35; H: 2,5; M: 20,48; arm: Ø10//0,20; dente: 0; bt: 0,3; bh: 1,1
+- **paredes_corte**
+  - **P1 Poente x=−1,0**: B
+  - **P1 x=5,6**: B
+  - **P1 x=12,6**: A
+  - **P1 Nascente x=17,0**: A
+  - **P1 Norte y=0**: A
+  - **P1 y=4,2 (quartos 2/3)**: B
+  - **P1 y=4,0 (closet/suite)**: B
+  - **P1 Sul y=8,4**: B
+  - **RC Poente x=−1,0**: D
+  - **RC x=3,04 (cozinha/despensa)**: D
+  - **RC x=5,6**: D
+  - **RC x=12,6**: B
+  - **RC x=14,4**: B
+  - **RC Nascente x=17,0**: B
+  - **RC Norte y=0**: D
+  - **RC y=3,4**: C
+  - **RC y=4,34 (cozinha/jantar)**: C
+  - **RC y=2,6 (I.S.)**: C
+  - **RC y=4,6**: C
+  - **RC Sul y=8,4**: C
+- **quantidades**
+  - **aco_laminado_kg**
+    - **HEA 260**: 899,8
+    - **HEB 220**: 838,3
+    - **HEA 120**: 168,4
+    - **HEA 100**: 24,3
+    - **HEA 220**: 188,5
+    - **HEA 140**: 601,8
+    - **IPE 360**: 318,5
+    - **IPE 220**: 136,2
+    - **RHS 150×50×4**: 173,6
+    - **RHS 150×100×5**: 305,2
+    - **SHS 80/100 (pilaretes V2b, V4, V7, VP1, patamar)**: 202,7
+    - **SHS 100×100×5, travessas e diagonais 80×8 (torre da lareira CV1)**: 367
+    - **Chapas e ligações (10 %)**: 422,4
+    - **Base do aquário SHS 80×80×4 (AQ2)**: 165
+  - **aco_laminado_total_kg**: 4812
+  - **lsf_kg**
+    - **Vigotas piso 1**: 1795,5
+    - **Asnas e madres (casa + garagem)**: 3335,2
+    - **Paredes exteriores C150**: 4083,4
+    - **Paredes interiores C75–C100**: 1342,6
+    - **Madres da cobertura da entrada CB1**: 151
+    - **Peito da lareira C75 @0,40**: 209,3
+    - **Vergas em caixão**: 440,2
+    - **Fitas, tarugos e ancoragens**: 450
+  - **lsf_total_kg**: 11807
+  - **betao_m3**
+    - **Ensoleiramento 0,25**: 42
+    - **Vigas de bordadura (abaixo da laje)**: 7,4
+    - **Garagem: laje 0,15 + vigas**: 13
+    - **Corpo da entrada: laje 0,25 + vigas**: 5,8
+    - **Sapata engrossada da lareira**: 1,4
+    - **Maciços da pérgola**: 5,4
+    - **Muros (perímetro, 98 m + 82 m, até 2,0 m)**: 144
+    - **Betão de limpeza**: 18,4
+  - **betao_total_m3**: 237,4
+  - **betao_piscina_m3**: 22,7
+  - **armadura_kg**
+    - **Reforço da laje sob o aquário**: 113
+    - **Ensoleiramento**: 2316,6
+    - **Vigas de bordadura**: 644,5
+    - **Garagem**: 971,6
+    - **Muros**: 12242,5
+    - **Corpo da entrada e sapata da lareira**: 809,3
+    - **Maciços**: 270
+  - **armadura_total_kg**: 17368
+  - **osb_m2**: Paredes 12 mm: 511,1; Piso 22 mm: 116,7; Cobertura 18 mm: 358,2
+
+## Térmica
+
+- **U**: parede: 0,163; cobertura: 0,149; cobertura_com_120mm_continuos: 0,149; pavimento_com_terreno: 0,175; pavimento_elemento: 0,237; Uw_medio: 1,24; b_garagem: 0,95
+- **TFA_m2**: 263,2
+- **volume_m3**: 831,7
+- **HT_W_K**: 246,8
+- **HV_W_K**: 44,7
+- **n50**: 1,5
+- **clima**: altitude: 170; GD18: 1289; te_projeto_inverno: 0; te_projeto_verao: 36
+- **aquecimento_kWh_m2a**: mensal: 5,6; horario_reportar: 11
+- **carga_aquecimento_W**: 5552
+- **carga_emissao_W**: 6107
+- **carga_PH_W_m2**: 15
+- **carga_arrefecimento_simultanea_W**: com_estores_recomendados: 5421; projeto_desenhado: 6735
+- **divisoes**
+  - **Despensa**: piso: 0; area: 8; aquecimento_W: 62; emissao_W: 68; arrefecimento_W: 39; arrefecimento_projeto_desenhado_W: 39
+  - **Hall**: piso: 0; area: 22,6; aquecimento_W: 196; emissao_W: 216; arrefecimento_W: 119; arrefecimento_projeto_desenhado_W: 119
+  - **Corr. r/c**: piso: 0; area: 7,5; aquecimento_W: 54; emissao_W: 59; arrefecimento_W: 26; arrefecimento_projeto_desenhado_W: 26
+  - **I.S. r/c**: piso: 0; area: 6,2; aquecimento_W: 129; emissao_W: 142; arrefecimento_W: 106; arrefecimento_projeto_desenhado_W: 106
+  - **Lavandaria**: piso: 0; area: 4,7; aquecimento_W: 93; emissao_W: 102; arrefecimento_W: 54; arrefecimento_projeto_desenhado_W: 54
+  - **Cozinha**: piso: 0; area: 24,4; aquecimento_W: 380; emissao_W: 418; arrefecimento_W: 455; arrefecimento_projeto_desenhado_W: 700
+  - **Jantar**: piso: 0; area: 25,5; aquecimento_W: 626; emissao_W: 689; arrefecimento_W: 818; arrefecimento_projeto_desenhado_W: 1397
+  - **Jantar, recanto**: piso: 0; area: 2; aquecimento_W: 8; emissao_W: 9; arrefecimento_W: 13; arrefecimento_projeto_desenhado_W: 13
+  - **Sala**: piso: 0; area: 33,6; aquecimento_W: 1332; emissao_W: 1465; arrefecimento_W: 1256; arrefecimento_projeto_desenhado_W: 2540
+  - **Escritório / quarto**: piso: 0; area: 15,8; aquecimento_W: 485; emissao_W: 534; arrefecimento_W: 439; arrefecimento_projeto_desenhado_W: 439
+  - **Entrada**: piso: 0; area: 14,7; aquecimento_W: 376; emissao_W: 413; arrefecimento_W: 242; arrefecimento_projeto_desenhado_W: 242
+  - **Quarto 2**: piso: 1; area: 16,6; aquecimento_W: 310; emissao_W: 341; arrefecimento_W: 336; arrefecimento_projeto_desenhado_W: 336
+  - **Quarto 3**: piso: 1; area: 16,6; aquecimento_W: 508; emissao_W: 559; arrefecimento_W: 605; arrefecimento_projeto_desenhado_W: 605
+  - **Roupeiro**: piso: 1; area: 3,1; aquecimento_W: 45; emissao_W: 49; arrefecimento_W: 45; arrefecimento_projeto_desenhado_W: 45
+  - **Corredor dos quartos**: piso: 1; area: 8,6; aquecimento_W: 44; emissao_W: 48; arrefecimento_W: 62; arrefecimento_projeto_desenhado_W: 62
+  - **I.S. quartos**: piso: 1; area: 6,6; aquecimento_W: 83; emissao_W: 92; arrefecimento_W: 83; arrefecimento_projeto_desenhado_W: 94
+  - **Passadiço**: piso: 1; area: 12,2; aquecimento_W: 62; emissao_W: 68; arrefecimento_W: 88; arrefecimento_projeto_desenhado_W: 88
+  - **Closet**: piso: 1; area: 7,3; aquecimento_W: 61; emissao_W: 67; arrefecimento_W: 75; arrefecimento_projeto_desenhado_W: 75
+  - **I.S. suite**: piso: 1; area: 8,8; aquecimento_W: 150; emissao_W: 165; arrefecimento_W: 156; arrefecimento_projeto_desenhado_W: 156
+  - **Suite principal**: piso: 1; area: 18,3; aquecimento_W: 547; emissao_W: 602; arrefecimento_W: 553; arrefecimento_projeto_desenhado_W: 553
+- **caudais_m3h**
+  - **insuflacao**: Sala: 100; Suite principal: 60; Quarto 2: 50; Quarto 3: 50; Escritório / quarto: 40
+  - **extracao**: Cozinha: 105; I.S. suite: 55; I.S. quartos: 50; I.S. r/c: 45; Lavandaria: 30; Despensa: 15
+- **sobreaquecimento_pct_h_acima_25**
+  - cenario: Versão inicial: estores só nos quartos e escritório, pérgola fechada no verão, ventilação noturna 1 h⁻¹, permutador; casa: 0,3; sala: 4,1; cozinha: 5; Tmax_sala: 26,6; frio_kWh_m2a: 0
+  - cenario: Projeto: idem + estores exteriores também na sala (0–5,40) e no jantar; casa: 0; sala: 0; cozinha: 0; Tmax_sala: 25; frio_kWh_m2a: 0
+  - cenario: Projeto, sem ventilação noturna; casa: 1,8; sala: 1,5; cozinha: 2,2; Tmax_sala: 26,5; frio_kWh_m2a: 0
+  - cenario: Projeto, ventilação noturna 0,5 h⁻¹; casa: 0,3; sala: 0,2; cozinha: 0,3; Tmax_sala: 25,5; frio_kWh_m2a: 0
+  - cenario: Projeto, pérgola sempre aberta (sem automatismo); casa: 0,1; sala: 0,1; cozinha: 0,3; Tmax_sala: 25,1; frio_kWh_m2a: 0
+  - cenario: Projeto, sem permutador geotérmico; casa: 0,1; sala: 0,1; cozinha: 0,1; Tmax_sala: 25,2; frio_kWh_m2a: 0
+  - cenario: Versão inicial, pérgola sempre aberta (sem automatismo); casa: 2,2; sala: 12,4; cozinha: 18,9; Tmax_sala: 28,2; frio_kWh_m2a: 0
+  - cenario: Versão inicial, sem ventilação noturna; casa: 10; sala: 16,6; cozinha: 22,2; Tmax_sala: 28,1; frio_kWh_m2a: 0
+  - cenario: Sem estores nenhuns; casa: 1,4; sala: 4,3; cozinha: 5,5; Tmax_sala: 26,6; frio_kWh_m2a: 0
+  - cenario: Sem estores, pérgola aberta, sem ventilação noturna; casa: 29,8; sala: 36,4; cozinha: 42,1; Tmax_sala: 31,4; frio_kWh_m2a: 0
+  - cenario: Projeto, verão +2 °C; casa: 1; sala: 0,6; cozinha: 1,1; Tmax_sala: 26,4; frio_kWh_m2a: 0
+  - cenario: Projeto, verão +2 °C e sem ventilação noturna; casa: 13,4; sala: 12,1; cozinha: 15,1; Tmax_sala: 28,2; frio_kWh_m2a: 0
+  - cenario: Versão inicial + arrefecimento pelo piso (máx. 25 W/m²); casa: 0; sala: 2,9; cozinha: 2,9; Tmax_sala: 26; frio_kWh_m2a: 1
+  - cenario: Projeto + arrefecimento pelo piso (máx. 25 W/m²); casa: 0; sala: 0; cozinha: 0; Tmax_sala: 25; frio_kWh_m2a: 0,1
+  - cenario: Projeto + piso refrescante, +2 °C e sem ventilação noturna; casa: 0,9; sala: 2,4; cozinha: 3,7; Tmax_sala: 25; frio_kWh_m2a: 2,6
+- **areas_m2**
+  - **envolvente_total**: 743,4
+  - **paredes_exteriores_opacas_ETICS**: 238,1
+  - **parede_para_garagem**: 36,2
+  - **cobertura_isolada**: 184,9
+  - **pavimento_isolado**: 184,1
+  - **janelas_total**: 95,9
+  - **vidro_util**: 76,1
+  - **janelas_por_orientacao**: S: 74,3; E: 6,5; O: 12,7; N: 2,4
+  - **portas_exteriores**: 4,3
+  - **estores_ja_previstos**: 39,5
+  - **estores_a_acrescentar_sala_cozinha**: 54
+- **energia_kWh_a**: Aquecimento: 784; AQS: 1281; Arrefecimento: 4; VMC e bomba do permutador: 1171; Luz, equipamentos, auxiliares: 3000
+- **PV_kWh_a**: 8700
+- **renovaveis_indicativo**: 0,99
+- **variantes**
+  - **Prairie v2 (projeto)**: HT: 246,8; HV: 44,7; QH: 5,6; P: 15; PHI: 5552
+  - **Vidro triplo (Ug 0,60; g 0,50; caixilho melhorado)**: HT: 199,2; HV: 44,7; QH: 0,7; P: 10,2; PHI: 4599
+  - **Vidro duplo com g = 0,50 em vez de 0,35**: HT: 246,8; HV: 44,7; QH: 2,3; P: 13,4; PHI: 5552
+  - **ETICS 160 mm em vez de 80**: HT: 232,7; HV: 44,7; QH: 4,4; P: 13,9; PHI: 5269,2
+  - **Cobertura: +80 mm contínuos (200 em vez de 120)**: HT: 239; HV: 44,7; QH: 4,9; P: 14,4; PHI: 5395,7
+  - **Cobertura só com 60 mm contínuos (versão inicial)**: HT: 259,6; HV: 44,7; QH: 6,8; P: 15,9; PHI: 5807,2
+  - **XPS 200 mm sob a laje**: HT: 236,1; HV: 44,7; QH: 4,9; P: 14,7; PHI: 5430,2
+  - **Estanquidade n50 = 0,6**: HT: 246,8; HV: 27,4; QH: 4,2; P: 13,7; PHI: 5206,2
+  - **Estanquidade má: n50 = 5**: HT: 246,8; HV: 111,9; QH: 12,6; P: 20; PHI: 6896,9
+  - **Pontes térmicas mal resolvidas**: HT: 294,7; HV: 44,7; QH: 10,4; P: 18,5; PHI: 6508,8
+  - **Tudo: triplo + ETICS 160 + cobertura + XPS 200 + n50 0,6 + pontes PH**: HT: 154,5; HV: 27,4; QH: 0; P: 6,9; PHI: 3452
+- **perdas_W_K**
+  - **Paredes exteriores LSF + ETICS**: 38,8
+  - **Parede e porta para a garagem (× b)**: 7,1
+  - **PT laje térrea / parede**: 6,2
+  - **PT beirado / cobertura**: 3,7
+  - **PT bordo do piso 1**: 1,1
+  - **Pavimento térreo (com o terreno)**: 32,2
+  - **Cobertura (lã no teto)**: 27,6
+  - **PT cunhais (dim. exteriores)**: -1,4
+  - **Janelas Sul**: 91,1
+  - **PT instalação das janelas**: 4,8
+  - **Janelas Poente**: 16,3
+  - **Janelas Nascente**: 8,3
+  - **Janelas Norte**: 3,3
+  - **Portas exteriores**: 6
+  - **PT viga/pilares de aço da sala**: 1,8
+- **comparacao_anterior**: U parede; 0,21; 0,16; U cobertura; 0,17; 0,15; U pavimento; 0,28; 0,17; Uw médio dos vãos; 1,20; 1,24; Aquecimento (kWh/m²·a); 9,2; 5,6 (mensal) · 11,0 (horário); Carga de aquecimento (kW); 5,7; 5,6; Verão; “resolvido com beirado e pérgola”; sala 4 % e jantar 5 % das horas > 25 °C
+
+## Arquitetura
+
+- **area_util**: 263,2
+- **area_rc**: 164,9
+- **area_p1**: 98,3
+- **abc**: 351,2
+- **escavacao**: 587
+- **aterro**: 815
+- **caixa_laje**: 135
+- **n_portas**: 12
+
+## Aquário
+
+- **N_kN**: 46
+- **N_adm_kN**: 55
+- **q_kPa**: 30,4
+- **area_m2**: 1,81
+- **agua_servico_L**: 2007
+- **agua_bordo_L**: 2135
+- **M_sem**: 16,2
+- **M_com**: 15,3
+- **M_envolvente**: 21,5
+- **MRd**: 34,3
+- **reforco**: Ø10//0,20 suplementar nas duas faces e direções, 4,0 × 2,0 m, por precaução
+- **reforco_kg**: 113
+- **base_kg**: 165
+- **sigma_max**: 29,8
+- **assent_mm**: 0,3; 0,4; 0,8
+- **desnivel_mm**: 0,8; 1,1; 2,2
+- **sismo_kN**: 24,7
+- **vidro**: 30; 15
+- **pesos**: Água, cheio até ao bordo (2135 L); 21,3; Vidro laminado 2×30 mm nas quatro faces e no fundo; 16,1; Areia e rochas, descontada a água que deslocam; 2,1; Móvel, base de aço e tampos; 4; Tanque de filtragem no móvel (200 L), bombas e luz; 2,5
+- **evap_aberto_L_dia**: 13,2
+- **evap_tampa_L_dia**: 2
+- **hr_aberto**: 126
+- **hr_tampa**: 62
+- **perdas_W**: 193
+- **equipamento**: Aquecimento, 2 resistências de 300 W com termóstatos independentes; 600; Bombas de circulação e retorno; 90; Iluminação LED; 150; Esterilizador UV, doseadores e controlo; 60
+- **P_W**: 900
+- **I_A**: 3,9
+- **kWh_ano**: 2800
+- **muda_L**: 400
+- **area_radiante_perdida**: 1,8
