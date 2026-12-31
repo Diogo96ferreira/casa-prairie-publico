@@ -1,0 +1,2292 @@
+{
+ "V2": {
+  "id": "prairie_tv",
+  "n": "Prairie v2 (sala com televisão)",
+  "tag": "Jantar junto à cozinha, sala só de estar, TV na parede nascente",
+  "ideia": "Herdeira das casas da pradaria de Frank Lloyd Wright: uma barra comprida e horizontal, com coberturas de quatro águas pouco inclinadas e beirados fundos que fazem sombra no verão. No centro, a sala e o jantar sobem em pé-direito duplo e um passadiço por cima da entrada liga a ala dos quartos à suite principal, que fica separada no outro extremo.",
+  "inspira": "Architectural Designs 85096MS e 85328MS (modern prairie com great room de dois pisos e paredes de vidro)",
+  "links": [
+   "https://www.architecturaldesigns.com/house-plans/exclusive-prairie-modern-home-plan-85096ms",
+   "https://www.architecturaldesigns.com/house-plans/modern-prairie-home-plan-with-angled-garage-and-2-story-great-room-85328ms"
+  ],
+  "fachada": "Pedra ou tijolo de face à vista em faixas horizontais, reboco claro, madeira nos tetos dos beirados, caixilharia escura.",
+  "pros": [
+   "Sala só de estar: sofá virado para a TV, com o jardim ao lado",
+   "Jantar junto à cozinha e ao vidro do jardim",
+   "A passagem do hall não atravessa a zona da TV",
+   "Suite principal isolada da ala dos quartos (privacidade)",
+   "Garagem à frente cria um pátio de entrada"
+  ],
+  "contras": [
+   "Casa 1 m mais comprida (18 m)",
+   "Lareira e TV na mesma parede (lado a lado, nunca uma por cima da outra)",
+   "Passadiço e beirados fundos pedem mais estrutura"
+  ],
+  "gf": [
+   {
+    "n": "desp",
+    "r": [
+     3.04,
+     0,
+     5.6,
+     3.4
+    ],
+    "t": "v",
+    "label": "Despensa"
+   },
+   {
+    "n": "hall",
+    "r": [
+     5.6,
+     0,
+     12.6,
+     3.4
+    ],
+    "t": "c",
+    "label": "Hall"
+   },
+   {
+    "n": "cor",
+    "r": [
+     12.6,
+     0,
+     14.4,
+     4.6
+    ],
+    "t": "c",
+    "label": "Corr."
+   },
+   {
+    "n": "iss",
+    "r": [
+     14.4,
+     0,
+     17.0,
+     2.6
+    ],
+    "t": "w",
+    "label": "I.S."
+   },
+   {
+    "n": "arr",
+    "r": [
+     14.4,
+     2.6,
+     17.0,
+     4.6
+    ],
+    "t": "v",
+    "label": "Lavandaria"
+   },
+   {
+    "n": "coz",
+    "r": [
+     -1.0,
+     -2.0,
+     3.04,
+     4.34
+    ],
+    "t": "s",
+    "label": "Cozinha"
+   },
+   {
+    "n": "jan",
+    "r": [
+     -1.0,
+     4.34,
+     5.6,
+     8.4
+    ],
+    "t": "s",
+    "label": "Jantar"
+   },
+   {
+    "n": "janr",
+    "r": [
+     3.04,
+     3.4,
+     5.6,
+     4.34
+    ],
+    "t": "s",
+    "label": "Jantar, recanto"
+   },
+   {
+    "n": "sala",
+    "r": [
+     5.6,
+     3.4,
+     12.6,
+     8.4
+    ],
+    "t": "s",
+    "label": "Sala (pé-direito duplo)"
+   },
+   {
+    "n": "esc",
+    "r": [
+     12.6,
+     4.6,
+     17.0,
+     8.4
+    ],
+    "t": "q",
+    "label": "Escritório / quarto"
+   },
+   {
+    "n": "gar",
+    "r": [
+     -1.4,
+     -8.8,
+     5.4,
+     -2.0
+    ],
+    "t": "g",
+    "label": "Garagem 2 carros"
+   },
+   {
+    "n": "ent",
+    "r": [
+     5.4,
+     -2.2,
+     12.6,
+     0.0
+    ],
+    "t": "c",
+    "label": "Entrada"
+   },
+   {
+    "n": "ter",
+    "r": [
+     -1.0,
+     8.4,
+     17.0,
+     12.0
+    ],
+    "t": "x",
+    "label": "Terraço coberto (pérgola)"
+   },
+   {
+    "n": "garr",
+    "r": [
+     3.04,
+     -2.0,
+     5.4,
+     0.0
+    ],
+    "t": "g",
+    "label": "Garagem, recanto"
+   }
+  ],
+  "gfo": [
+   {
+    "k": "d",
+    "ax": "h",
+    "c": -2.2,
+    "a": 8.2,
+    "b": 9.4,
+    "sw": 1,
+    "hinge": 0
+   },
+   {
+    "k": "o",
+    "ax": "v",
+    "c": 12.6,
+    "a": 1.65,
+    "b": 3.0,
+    "sw": 1,
+    "hinge": 0
+   },
+   {
+    "k": "d",
+    "ax": "v",
+    "c": 14.4,
+    "a": 0.8,
+    "b": 1.6,
+    "sw": 1,
+    "hinge": 0
+   },
+   {
+    "k": "d",
+    "ax": "v",
+    "c": 14.4,
+    "a": 3.0,
+    "b": 3.8,
+    "sw": 1,
+    "hinge": 0
+   },
+   {
+    "k": "d",
+    "ax": "h",
+    "c": 4.6,
+    "a": 12.8,
+    "b": 13.6,
+    "sw": 1,
+    "hinge": 0
+   },
+   {
+    "k": "o",
+    "ax": "h",
+    "c": 3.4,
+    "a": 5.8,
+    "b": 12.45,
+    "sw": 1,
+    "hinge": 0
+   },
+   {
+    "k": "o",
+    "ax": "v",
+    "c": 5.6,
+    "a": 4.0,
+    "b": 7.6,
+    "sw": 1,
+    "hinge": 0
+   },
+   {
+    "k": "gd",
+    "ax": "h",
+    "c": -8.8,
+    "a": -0.6,
+    "b": 4.6,
+    "sw": 1,
+    "hinge": 0
+   },
+   {
+    "k": "w",
+    "ax": "v",
+    "c": -1.4,
+    "a": -6.3,
+    "b": -3.3,
+    "sw": 1,
+    "hinge": 0
+   },
+   {
+    "k": "w",
+    "ax": "v",
+    "c": -1.0,
+    "a": 4.4,
+    "b": 7.4,
+    "sw": 1,
+    "hinge": 0
+   },
+   {
+    "k": "w",
+    "ax": "h",
+    "c": 0,
+    "a": 14.8,
+    "b": 16.4,
+    "sw": 1,
+    "hinge": 0
+   },
+   {
+    "k": "w",
+    "ax": "v",
+    "c": 17.0,
+    "a": 5.6,
+    "b": 7.8,
+    "sw": 1,
+    "hinge": 0
+   },
+   {
+    "k": "g",
+    "ax": "h",
+    "c": 8.4,
+    "a": -0.4,
+    "b": 5.0,
+    "sw": 1,
+    "hinge": 0
+   },
+   {
+    "k": "g",
+    "ax": "h",
+    "c": 8.4,
+    "a": 6.0,
+    "b": 12.2,
+    "sw": 1,
+    "hinge": 0
+   },
+   {
+    "k": "g",
+    "ax": "h",
+    "c": 8.4,
+    "a": 13.0,
+    "b": 16.6,
+    "sw": 1,
+    "hinge": 0
+   },
+   {
+    "k": "o",
+    "ax": "h",
+    "c": 0.0,
+    "a": 5.75,
+    "b": 12.45,
+    "sw": 1,
+    "hinge": 0
+   },
+   {
+    "k": "o",
+    "ax": "h",
+    "c": 4.34,
+    "a": 0.4,
+    "b": 2.2,
+    "sw": 1,
+    "hinge": 0
+   },
+   {
+    "k": "o",
+    "ax": "h",
+    "c": 4.34,
+    "a": 3.1,
+    "b": 5.54,
+    "sw": 1,
+    "hinge": 0
+   },
+   {
+    "k": "d",
+    "ax": "h",
+    "c": -2.0,
+    "a": 1.15,
+    "b": 2.05,
+    "sw": -1,
+    "hinge": 0
+   },
+   {
+    "k": "d",
+    "ax": "v",
+    "c": 3.04,
+    "a": 1.35,
+    "b": 2.15,
+    "sw": 1,
+    "hinge": 0
+   },
+   {
+    "k": "w",
+    "ax": "v",
+    "c": -1.0,
+    "a": 1.0,
+    "b": 3.4,
+    "sw": 1,
+    "hinge": 0
+   },
+   {
+    "k": "d",
+    "ax": "v",
+    "c": 17.0,
+    "a": 2.75,
+    "b": 3.6,
+    "sw": 1,
+    "hinge": 0
+   },
+   {
+    "k": "o",
+    "ax": "h",
+    "c": 0.0,
+    "a": -0.85,
+    "b": 2.89,
+    "sw": 1,
+    "hinge": 0
+   },
+   {
+    "k": "o",
+    "ax": "h",
+    "c": -2.0,
+    "a": 3.19,
+    "b": 5.25,
+    "sw": 1,
+    "hinge": 0
+   }
+  ],
+  "gfs": [
+   {
+    "r": [
+     9.76,
+     -2.05,
+     11.38,
+     -0.95
+    ],
+    "d": "e",
+    "n": 6
+   },
+   {
+    "r": [
+     11.38,
+     -0.95,
+     12.48,
+     1.48
+    ],
+    "d": "s",
+    "n": 9
+   },
+   {
+    "r": [
+     11.38,
+     -2.05,
+     12.48,
+     -0.95
+    ],
+    "d": "p",
+    "n": 0
+   }
+  ],
+  "gfm": [
+   {
+    "k": "carro",
+    "r": [
+     -0.4,
+     -8.35,
+     1.6,
+     -3.35
+    ],
+    "rot": 0
+   },
+   {
+    "k": "carro",
+    "r": [
+     2.4,
+     -8.35,
+     4.4,
+     -3.35
+    ],
+    "rot": 0
+   },
+   {
+    "k": "bloco",
+    "r": [
+     8.4,
+     3.5,
+     10.5,
+     4.4
+    ],
+    "rot": 0
+   },
+   {
+    "k": "pedra",
+    "r": [
+     8.4,
+     3.1,
+     10.5,
+     3.5
+    ],
+    "rot": 0
+   },
+   {
+    "k": "estante",
+    "r": [
+     10.5,
+     3.6,
+     11.05,
+     4.3
+    ],
+    "rot": 0
+   },
+   {
+    "k": "banco",
+    "r": [
+     7.4,
+     3.6,
+     8.4,
+     4.2
+    ],
+    "rot": 0
+   },
+   {
+    "k": "casacos",
+    "r": [
+     5.72,
+     -1.9,
+     6.22,
+     0.6
+    ],
+    "rot": 0
+   },
+   {
+    "k": "tapete",
+    "r": [
+     8.05,
+     4.9,
+     11.65,
+     7.2
+    ],
+    "rot": 0
+   },
+   {
+    "k": "sofa",
+    "r": [
+     7.35,
+     4.75,
+     8.35,
+     7.95
+    ],
+    "rot": 0
+   },
+   {
+    "k": "chaise",
+    "r": [
+     8.35,
+     6.95,
+     10.55,
+     7.95
+    ],
+    "rot": 0
+   },
+   {
+    "k": "consola",
+    "r": [
+     6.95,
+     5.25,
+     7.33,
+     7.45
+    ],
+    "rot": 0
+   },
+   {
+    "k": "mesa_c",
+    "r": [
+     8.85,
+     5.6,
+     10.15,
+     6.5
+    ],
+    "rot": 0
+   },
+   {
+    "k": "tv",
+    "r": [
+     12.15,
+     5.0,
+     12.54,
+     7.0
+    ],
+    "rot": 0
+   },
+   {
+    "k": "mesa_j",
+    "r": [
+     0.9,
+     5.85,
+     3.1,
+     6.85
+    ],
+    "rot": 0
+   },
+   {
+    "k": "aquario",
+    "r": [
+     13.93,
+     4.66,
+     16.85,
+     5.28
+    ],
+    "rot": 0
+   },
+   {
+    "k": "sofacama",
+    "r": [
+     12.67,
+     5.83,
+     13.57,
+     7.69
+    ],
+    "rot": 0
+   },
+   {
+    "k": "secret",
+    "r": [
+     16.16,
+     5.67,
+     16.78,
+     7.57
+    ],
+    "rot": 0
+   },
+   {
+    "k": "duche_cao",
+    "r": [
+     4.35,
+     -1.05,
+     5.25,
+     -0.15
+    ],
+    "rot": 0
+   },
+   {
+    "k": "banc_o",
+    "r": [
+     -0.85,
+     -1.85,
+     -0.25,
+     4.26
+    ],
+    "rot": 0
+   },
+   {
+    "k": "banc_n",
+    "r": [
+     -0.25,
+     -1.85,
+     1.05,
+     -1.25
+    ],
+    "rot": 0
+   },
+   {
+    "k": "frio",
+    "r": [
+     2.24,
+     -1.85,
+     2.89,
+     -1.23
+    ],
+    "rot": 0
+   },
+   {
+    "k": "coluna",
+    "r": [
+     2.24,
+     -1.23,
+     2.89,
+     -0.61
+    ],
+    "rot": 0
+   },
+   {
+    "k": "armario_k",
+    "r": [
+     2.54,
+     -0.61,
+     2.89,
+     0.01
+    ],
+    "rot": 0
+   },
+   {
+    "k": "ilha",
+    "r": [
+     0.8,
+     0.45,
+     1.75,
+     3.25
+    ],
+    "rot": 0
+   },
+   {
+    "k": "casacos_g",
+    "r": [
+     3.19,
+     -1.95,
+     3.57,
+     -0.25
+    ],
+    "rot": 0
+   },
+   {
+    "k": "prat",
+    "r": [
+     3.2,
+     3.0,
+     5.15,
+     3.34
+    ],
+    "rot": 0
+   },
+   {
+    "k": "prat",
+    "r": [
+     5.2,
+     1.55,
+     5.54,
+     2.95
+    ],
+    "rot": 0
+   },
+   {
+    "k": "arm_tec",
+    "r": [
+     3.1,
+     0.15,
+     5.5,
+     0.95
+    ],
+    "rot": 0
+   },
+   {
+    "k": "cristal",
+    "r": [
+     3.64,
+     3.46,
+     4.94,
+     3.88
+    ],
+    "rot": 0
+   },
+   {
+    "k": "comoda",
+    "r": [
+     -0.85,
+     5.55,
+     -0.43,
+     7.15
+    ],
+    "rot": 0
+   },
+   {
+    "k": "lav",
+    "r": [
+     14.475,
+     3.92,
+     16.19,
+     4.53
+    ],
+    "rot": 0
+   },
+   {
+    "k": "torre_lav",
+    "r": [
+     16.22,
+     3.83,
+     16.82,
+     4.49
+    ],
+    "rot": 0
+   }
+  ],
+  "ff": [
+   {
+    "n": "q2",
+    "r": [
+     -1.0,
+     0,
+     3.2,
+     4.2
+    ],
+    "t": "q",
+    "label": "Quarto 2"
+   },
+   {
+    "n": "q3",
+    "r": [
+     -1.0,
+     4.2,
+     3.2,
+     8.4
+    ],
+    "t": "q",
+    "label": "Quarto 3"
+   },
+   {
+    "n": "roup",
+    "r": [
+     3.2,
+     0,
+     5.6,
+     1.5
+    ],
+    "t": "v",
+    "label": "Roup."
+   },
+   {
+    "n": "corw",
+    "r": [
+     3.2,
+     1.5,
+     5.6,
+     5.4
+    ],
+    "t": "c",
+    "label": "Corr. + armário"
+   },
+   {
+    "n": "isp",
+    "r": [
+     3.2,
+     5.4,
+     5.6,
+     8.4
+    ],
+    "t": "w",
+    "label": "I.S."
+   },
+   {
+    "n": "pas",
+    "r": [
+     5.6,
+     1.5,
+     12.6,
+     3.4
+    ],
+    "t": "c",
+    "label": "Passadiço"
+   },
+   {
+    "n": "vaz",
+    "r": [
+     5.6,
+     3.4,
+     12.6,
+     8.4
+    ],
+    "t": "o",
+    "label": "Vazio sobre a sala"
+   },
+   {
+    "n": "clo",
+    "r": [
+     12.6,
+     0,
+     14.6,
+     4.0
+    ],
+    "t": "v",
+    "label": "Closet"
+   },
+   {
+    "n": "ism",
+    "r": [
+     14.6,
+     0,
+     17.0,
+     4.0
+    ],
+    "t": "w",
+    "label": "I.S. suite"
+   },
+   {
+    "n": "mst",
+    "r": [
+     12.6,
+     4.0,
+     17.0,
+     8.4
+    ],
+    "t": "q",
+    "label": "Suite principal"
+   }
+  ],
+  "ffo": [
+   {
+    "k": "d",
+    "ax": "v",
+    "c": 3.2,
+    "a": 2.4,
+    "b": 3.2,
+    "sw": 1,
+    "hinge": 0
+   },
+   {
+    "k": "d",
+    "ax": "v",
+    "c": 3.2,
+    "a": 4.4,
+    "b": 5.2,
+    "sw": 1,
+    "hinge": 0
+   },
+   {
+    "k": "d",
+    "ax": "h",
+    "c": 5.4,
+    "a": 4.2,
+    "b": 5.0,
+    "sw": 1,
+    "hinge": 0
+   },
+   {
+    "k": "d",
+    "ax": "h",
+    "c": 1.5,
+    "a": 4.2,
+    "b": 5.0,
+    "sw": -1,
+    "hinge": 0
+   },
+   {
+    "k": "o",
+    "ax": "v",
+    "c": 5.6,
+    "a": 1.7,
+    "b": 3.3,
+    "sw": 1,
+    "hinge": 0
+   },
+   {
+    "k": "d",
+    "ax": "v",
+    "c": 12.6,
+    "a": 2.0,
+    "b": 2.8,
+    "sw": 1,
+    "hinge": 0
+   },
+   {
+    "k": "d",
+    "ax": "v",
+    "c": 14.6,
+    "a": 1.0,
+    "b": 1.8,
+    "sw": 1,
+    "hinge": 0
+   },
+   {
+    "k": "d",
+    "ax": "h",
+    "c": 4.0,
+    "a": 13.0,
+    "b": 13.8,
+    "sw": 1,
+    "hinge": 0
+   },
+   {
+    "k": "w",
+    "ax": "v",
+    "c": -1.0,
+    "a": 1.0,
+    "b": 3.4,
+    "sw": 1,
+    "hinge": 0
+   },
+   {
+    "k": "w",
+    "ax": "v",
+    "c": -1.0,
+    "a": 5.0,
+    "b": 7.6,
+    "sw": 1,
+    "hinge": 0
+   },
+   {
+    "k": "w",
+    "ax": "h",
+    "c": 0,
+    "a": 15.0,
+    "b": 16.4,
+    "sw": 1,
+    "hinge": 0
+   },
+   {
+    "k": "g",
+    "ax": "h",
+    "c": 8.4,
+    "a": -0.6,
+    "b": 2.8,
+    "sw": 1,
+    "hinge": 0
+   },
+   {
+    "k": "g",
+    "ax": "h",
+    "c": 8.4,
+    "a": 6.0,
+    "b": 12.2,
+    "sw": 1,
+    "hinge": 0
+   },
+   {
+    "k": "g",
+    "ax": "h",
+    "c": 8.4,
+    "a": 13.0,
+    "b": 16.6,
+    "sw": 1,
+    "hinge": 0
+   },
+   {
+    "k": "w",
+    "ax": "v",
+    "c": 17.0,
+    "a": 5.0,
+    "b": 7.8,
+    "sw": 1,
+    "hinge": 0
+   },
+   {
+    "k": "w",
+    "ax": "h",
+    "c": 8.4,
+    "a": 3.6,
+    "b": 4.6,
+    "sw": 1,
+    "hinge": 0
+   }
+  ],
+  "ffs": [
+   {
+    "r": [
+     11.38,
+     0.13,
+     12.48,
+     1.48
+    ],
+    "d": "s",
+    "n": 5
+   }
+  ],
+  "rail": [
+   [
+    5.6,
+    3.4,
+    12.6,
+    3.4
+   ]
+  ],
+  "ffm": [
+   {
+    "k": "cama2",
+    "r": [
+     0.4,
+     0.0,
+     1.8,
+     2.0
+    ],
+    "rot": 0
+   },
+   {
+    "k": "cama2",
+    "r": [
+     0.4,
+     4.2,
+     1.8,
+     6.2
+    ],
+    "rot": 0
+   },
+   {
+    "k": "cama",
+    "r": [
+     12.66,
+     5.55,
+     14.95,
+     7.45
+    ],
+    "rot": 0
+   },
+   {
+    "k": "mesa_cab",
+    "r": [
+     -0.05,
+     0.15,
+     0.38,
+     0.55
+    ],
+    "rot": 0
+   },
+   {
+    "k": "mesa_cab",
+    "r": [
+     1.82,
+     0.15,
+     2.25,
+     0.55
+    ],
+    "rot": 0
+   },
+   {
+    "k": "secret",
+    "r": [
+     0.5,
+     3.54,
+     1.9,
+     4.14
+    ],
+    "rot": 0
+   },
+   {
+    "k": "roupeiro",
+    "r": [
+     2.54,
+     0.15,
+     3.14,
+     1.85
+    ],
+    "rot": 0
+   },
+   {
+    "k": "mesa_cab",
+    "r": [
+     -0.05,
+     4.26,
+     0.38,
+     4.66
+    ],
+    "rot": 0
+   },
+   {
+    "k": "mesa_cab",
+    "r": [
+     1.82,
+     4.26,
+     2.25,
+     4.66
+    ],
+    "rot": 0
+   },
+   {
+    "k": "secret",
+    "r": [
+     -0.85,
+     6.4,
+     -0.25,
+     7.6
+    ],
+    "rot": 0
+   },
+   {
+    "k": "roupeiro",
+    "r": [
+     2.54,
+     6.05,
+     3.14,
+     8.05
+    ],
+    "rot": 0
+   },
+   {
+    "k": "mesa_cab",
+    "r": [
+     12.66,
+     5.05,
+     13.08,
+     5.5
+    ],
+    "rot": 0
+   },
+   {
+    "k": "mesa_cab",
+    "r": [
+     12.66,
+     7.5,
+     13.08,
+     7.95
+    ],
+    "rot": 0
+   },
+   {
+    "k": "movel_tv",
+    "r": [
+     14.85,
+     4.06,
+     16.35,
+     4.44
+    ],
+    "rot": 0
+   },
+   {
+    "k": "duche_s",
+    "r": [
+     14.66,
+     2.84,
+     16.85,
+     3.94
+    ],
+    "rot": 0
+   },
+   {
+    "k": "bide",
+    "r": [
+     14.965,
+     0.15,
+     15.335,
+     0.82
+    ],
+    "rot": 0
+   },
+   {
+    "k": "sanita_s",
+    "r": [
+     15.865,
+     0.15,
+     16.235,
+     0.82
+    ],
+    "rot": 0
+   },
+   {
+    "k": "lav_s",
+    "r": [
+     16.34,
+     1.05,
+     16.85,
+     2.55
+    ],
+    "rot": 0
+   }
+  ],
+  "site": {
+   "pool": [
+    4,
+    15,
+    14,
+    19
+   ],
+   "kennel": [
+    -9,
+    -4,
+    -3,
+    6
+   ]
+  }
+ },
+ "vaos": [
+  [
+   "Vidraça jantar",
+   0,
+   "S",
+   -0.4,
+   5.0,
+   8.4,
+   0,
+   2.5,
+   "correr"
+  ],
+  [
+   "Vidraça sala (pé-direito duplo)",
+   0,
+   "S",
+   6.0,
+   12.2,
+   8.4,
+   0,
+   5.4,
+   "fixo+correr"
+  ],
+  [
+   "Vidraça escritório",
+   0,
+   "S",
+   13.0,
+   16.6,
+   8.4,
+   0,
+   2.5,
+   "correr"
+  ],
+  [
+   "Janela jantar",
+   0,
+   "O",
+   4.4,
+   7.4,
+   -1.0,
+   1.05,
+   2.2,
+   "oscilo"
+  ],
+  [
+   "Janela escritório",
+   0,
+   "E",
+   5.6,
+   7.8,
+   17.0,
+   0.9,
+   2.2,
+   "oscilo"
+  ],
+  [
+   "Janela I.S. r/c",
+   0,
+   "N",
+   14.8,
+   16.4,
+   0.0,
+   1.4,
+   2.2,
+   "oscilo"
+  ],
+  [
+   "Porta de entrada",
+   0,
+   "N",
+   8.2,
+   9.4,
+   -2.2,
+   0,
+   2.1,
+   "porta"
+  ],
+  [
+   "Janela cozinha",
+   0,
+   "O",
+   1.0,
+   3.4,
+   -1.0,
+   1.05,
+   2.2,
+   "oscilo"
+  ],
+  [
+   "Porta envidraçada da lavandaria",
+   0,
+   "E",
+   2.75,
+   3.6,
+   17.0,
+   0,
+   2.1,
+   "porta"
+  ],
+  [
+   "Vidraça quarto 3",
+   1,
+   "S",
+   -0.6,
+   2.8,
+   8.4,
+   0,
+   2.5,
+   "correr"
+  ],
+  [
+   "Vidraça suite",
+   1,
+   "S",
+   13.0,
+   16.6,
+   8.4,
+   0,
+   2.5,
+   "correr"
+  ],
+  [
+   "Janela quarto 2",
+   1,
+   "O",
+   1.0,
+   3.4,
+   -1.0,
+   0.9,
+   2.2,
+   "oscilo"
+  ],
+  [
+   "Janela quarto 3",
+   1,
+   "O",
+   5.0,
+   7.6,
+   -1.0,
+   0.9,
+   2.2,
+   "oscilo"
+  ],
+  [
+   "Janela suite",
+   1,
+   "E",
+   5.0,
+   7.8,
+   17.0,
+   0.9,
+   2.2,
+   "oscilo"
+  ],
+  [
+   "Janela I.S. suite",
+   1,
+   "N",
+   15.0,
+   16.4,
+   0.0,
+   1.4,
+   2.2,
+   "oscilo"
+  ],
+  [
+   "Janela I.S. quartos",
+   1,
+   "S",
+   3.6,
+   4.6,
+   8.4,
+   1.4,
+   2.2,
+   "oscilo"
+  ]
+ ],
+ "PILARES": [
+  [
+   -0.7,
+   8.4
+  ],
+  [
+   5.1,
+   8.4
+  ],
+  [
+   5.8,
+   8.4
+  ],
+  [
+   12.4,
+   8.4
+  ]
+ ],
+ "CORE": [
+  -1.0,
+  0.0,
+  17.0,
+  8.4
+ ],
+ "GAR": [
+  -1.4,
+  -8.8,
+  5.4,
+  0.0
+ ],
+ "GARS": [
+  [
+   -1.4,
+   -8.8,
+   5.4,
+   -2.0
+  ],
+  [
+   3.04,
+   -2.0,
+   5.4,
+   0.0
+  ]
+ ],
+ "COZN": [
+  -1.0,
+  -2.0,
+  3.04,
+  0.0
+ ],
+ "YG": -2.0,
+ "ENT": [
+  5.4,
+  -2.2,
+  12.6,
+  0.0
+ ],
+ "ALP": [
+  5.4,
+  -3.55,
+  12.75,
+  -2.2
+ ],
+ "PERG": [
+  -1.0,
+  8.4,
+  17.0,
+  12.4
+ ],
+ "VAZIO": [
+  5.6,
+  3.4,
+  12.6,
+  8.4
+ ],
+ "ESC": [
+  5.6,
+  0.0,
+  12.6,
+  1.5
+ ],
+ "PISCINA": [
+  4.0,
+  26.0,
+  14.0,
+  30.0
+ ],
+ "ESC1": [
+  9.76,
+  -2.05,
+  11.38,
+  -0.95
+ ],
+ "ESCP": [
+  11.38,
+  -2.05,
+  12.48,
+  -0.95
+ ],
+ "ESC2": [
+  11.38,
+  -0.95,
+  12.48,
+  1.48
+ ],
+ "LAR": {
+  "bloco": [
+   8.4,
+   3.5,
+   10.5,
+   4.4
+  ],
+  "boca": [
+   1.1,
+   0.65
+  ],
+  "boca_z": 0.45,
+  "pedra_h": 0.4,
+  "prof": 0.55,
+  "kW": 8.0,
+  "chamine": [
+   9.5,
+   3.85
+  ],
+  "ch_int": 0.2,
+  "ch_ext": 0.3,
+  "ch_topo": 8.5,
+  "ar": [
+   9.75,
+   3.9,
+   -2.35
+  ],
+  "ar_d": 0.125,
+  "peso": 10.0,
+  "pilares": [
+   [
+    8.55,
+    3.62
+   ],
+   [
+    10.35,
+    3.62
+   ],
+   [
+    8.55,
+    4.28
+   ],
+   [
+    10.35,
+    4.28
+   ]
+  ],
+  "tipo": "recuperador a lenha fechado e estanque, até 8 kW, com massa de acumulação, ar de combustão exterior e chaminé inox Ø200"
+ },
+ "LARP": {
+  "bloco": [
+   8.4,
+   3.5,
+   10.5,
+   4.4
+  ],
+  "pedra": [
+   8.4,
+   3.1,
+   10.5,
+   3.5
+  ],
+  "estante": [
+   10.5,
+   3.6,
+   11.05,
+   4.3
+  ],
+  "banco": [
+   7.4,
+   3.6,
+   8.4,
+   4.2
+  ]
+ },
+ "PAREDE": [
+  [
+   "2 × gesso cartonado 12,5",
+   0.025,
+   0.25,
+   8
+  ],
+  [
+   "Caixa técnica 40 mm (ómega) com lã mineral",
+   0.04,
+   0.04,
+   1
+  ],
+  [
+   "Barreira de vapor / camada estanque ao ar",
+   0.0002,
+   0.33,
+   50000
+  ],
+  [
+   "Montantes C150×50×15×2,0 @0,60 + lã mineral 150",
+   0.15,
+   0.035,
+   1
+  ],
+  [
+   "OSB/3 12 mm (contraventamento)",
+   0.012,
+   0.13,
+   50
+  ],
+  [
+   "ETICS EPS grafite 80 mm",
+   0.08,
+   0.031,
+   40
+  ],
+  [
+   "Reboco armado 8 mm (piso 1) / plaqueta de tijolo 20 mm (r/c)",
+   0.008,
+   0.7,
+   20
+  ]
+ ],
+ "COBERTURA": [
+  [
+   "2 × gesso cartonado 12,5",
+   0.025,
+   0.25,
+   8
+  ],
+  [
+   "Caixa técnica 40 mm",
+   0.04,
+   0.22,
+   1
+  ],
+  [
+   "Barreira de vapor / estanque",
+   0.0002,
+   0.33,
+   50000
+  ],
+  [
+   "Lã mineral 120 contínua sob o banzo",
+   0.12,
+   0.035,
+   1
+  ],
+  [
+   "Lã mineral 200 entre banzos inferiores das asnas",
+   0.2,
+   0.035,
+   1
+  ],
+  [
+   "Desvão ventilado + subtelha + OSB 18 + chapa agrafada",
+   0.0,
+   0.1,
+   1
+  ]
+ ],
+ "PAVIMENTO": [
+  [
+   "Soalho carvalho 14 / cerâmico",
+   0.014,
+   0.18,
+   50
+  ],
+  [
+   "Betonilha 70 com piso radiante",
+   0.07,
+   1.4,
+   50
+  ],
+  [
+   "EPS 30 base do piso radiante",
+   0.03,
+   0.033,
+   30
+  ],
+  [
+   "Ensoleiramento betão armado 250",
+   0.25,
+   2.3,
+   100
+  ],
+  [
+   "Membrana de impermeabilização",
+   0.0015,
+   0.4,
+   100000
+  ],
+  [
+   "XPS 100 (300 kPa)",
+   0.1,
+   0.035,
+   150
+  ]
+ ],
+ "PISO1": [
+  "soalho 14",
+  "betonilha de anidrite 40 com piso radiante",
+  "lã de rocha de impacto 20",
+  "OSB 22",
+  "vigotas C250 @0,40 (secções no estudo de estabilidade) + lã mineral 100",
+  "perfis resilientes",
+  "2 × GC 12,5"
+ ],
+ "VIDRO": {
+  "Ug": 1.0,
+  "g": 0.35,
+  "Uw": 1.2,
+  "desc": "duplo 6+16Ar+44.2 baixo-emissivo de controlo solar, alumínio com corte térmico"
+ },
+ "ESTRUTURA": {
+  "sistema": "LSF S350GD+Z275; aço laminado S355 nos grandes vãos; ensoleiramento geral C30/37 0,25 m com vigas de bordadura 0,40×0,60",
+  "vigotas_poente": "x −1,0→5,6: vigotas N–S (segundo y), vãos 3,4 m (y 0–3,4) e 5,0 m (y 3,4–8,4), apoiadas nas paredes y=0, y=3,4 e na verga Sul do jantar; entre x −1,0 e 3,04 o apoio do meio passa para a parede y=4,34 (vãos 4,34 e 4,06 m) e o apoio Norte para a viga V7 (y=0, vão 3,9 m)",
+  "vigotas_nascente": "x 12,6→17,0: vigotas E–O (segundo x), vão 4,4 m, apoiadas nas paredes x=12,6 e x=17,0",
+  "passadico": "x 5,6→12,6: vigas de aço E–O em y=1,5 (vão 7,0 m) e y=3,4 (apoiada nas paredes e nos dois pilares escondidos na lareira), piso LSF N–S de 1,9 m entre elas; a escada chega a y=1,5 entre x=11,38 e 12,48",
+  "entrada": "viga V5 em y=0 (vão 7,0 m) no lugar da parede da frente, sobre P3/P4; corpo da entrada de um piso com cobertura de uma água a 18°; torre de aço CV1 com cruz de Santo André dentro da lareira",
+  "cobertura": "asnas LSF N–S @0,60, vão 8,4 m entre as fachadas y=0 e y=8,4, quatro águas a 18°, beirado 1,30; sobre a vidraça da sala uma viga E–O de 7,0 m em y=8,4",
+  "furos": "furos em vigotas Ø ≤ 90 mm a meio da alma, a ≥ 0,375 m dos apoios; proibido furar vigas de aço, montantes das paredes de corte e fitas",
+  "contraventamento": "OSB/3 12 mm (tipos A a D conforme o quadro das paredes de corte) + pórtico PS na vidraça do jantar + fitas S350 em X nos painéis de corte; DCL q = 1,5; diafragmas em OSB"
+ },
+ "TERRENO": {
+  "sigma_adm": 150.0,
+  "ks": 20000.0,
+  "aterro_sul": 0.3,
+  "escav_norte": 1.8,
+  "muro_max": 2.0,
+  "estado": "HIPÓTESE: sem topografia nem geotecnia"
+ },
+ "INST": {
+  "casa_tecnica": "armário técnico na despensa, encostado à parede y=0 (x 3,1–5,5; y 0,15–0,95), dentro da envolvente: VMC, depósito AQS 300 L, coletor de águas e coletores do piso radiante do r/c",
+  "QE": [
+   15.75,
+   2.76,
+   "lavandaria"
+  ],
+  "ATI": [
+   16.55,
+   2.8,
+   "lavandaria: ATI + bastidor 12U (router, switch PoE, Home Assistant)"
+  ],
+  "BC": [
+   -2.12,
+   -7.9,
+   "unidade exterior a poente da garagem, a 0,5 m da parede"
+  ],
+  "WALLBOX": [
+   -1.2,
+   -2.9,
+   "garagem"
+  ],
+  "VMC": {
+   "q": 300,
+   "eta_unidade": 0.9,
+   "eta_efetiva": 0.84,
+   "sfp": 0.4,
+   "pos": [
+    4.25,
+    0.52,
+    1.6
+   ],
+   "novo": "cobertura, água Norte",
+   "nota": "tomada e rejeição ≥ 2 m entre si"
+  },
+  "potencia": "17,25 kVA trifásica (3×25 A)",
+  "wallbox": "11 kW trifásica com gestão dinâmica de carga",
+  "bc": "ar-água monobloco R290 8 kW (A7/W35), aquecimento + arrefecimento + AQS 300 L",
+  "emissao": "piso radiante/refrescante, 28 circuitos em 4 coletores; ventiloconvectores na sala e na suite",
+  "pv": "6 kWp na água Sul (14 × 440 Wp)",
+  "domotica": "Home Assistant local, sem KNX; Cat6A em estrela",
+  "gas": "sem gás",
+  "pluviais": "reservatório enterrado 20 m³ para rega; excedente para poço de infiltração",
+  "esgotos": "gravidade até à Rua do Marcolino (nascente); por confirmar com Águas de Coimbra",
+  "geo": "permutador de salmoura 2×60 m PEAD 32 a 1,5 m junto ao acesso",
+  "rega": "pomar 18 árvores, horta 119 m²"
+ },
+ "SHAFTS": {
+  "CT1": [
+   5.35,
+   7.9,
+   "canto SE da I.S. dos quartos; desce no r/c em caixa técnica encostada ao troço cheio da parede x=5,6 (y 7,6–8,2), junto à vidraça do jantar"
+  ],
+  "CT2": [
+   14.73,
+   0.3,
+   "I.S. suite → I.S. do r/c, prumada direta em x = 14,73"
+  ],
+  "CT3": [
+   5.02,
+   0.38,
+   "rouparia, por cima do armário técnico: ar novo, rejeição, VMC, águas, piso radiante e cabos; corta 2 vigotas (cabeceiras duplas)"
+  ],
+  "CT4": [
+   12.81,
+   3.62,
+   "canto SW do closet: insuflação da suite e cabos"
+  ],
+  "CT5": [
+   14.23,
+   2.6,
+   "corredor/closet: extração da I.S. suite"
+  ]
+ },
+ "DECISOES": {
+  "estores": "estores ou telas exteriores motorizados em TODAS as vidraças e janelas S, E e O, incluindo a sala (6,20×5,40, em 2 a 3 panos com guias) e o jantar",
+  "ventiloconvectores": "ventiloconvector na sala/jantar e outro na suite, em complemento do piso refrescante",
+  "cobertura": "lã mineral contínua de 120 mm sob o banzo das asnas (cabe nos 0,25 m entre o teto +5,65 e a cota +5,90)"
+ },
+ "cotas": {
+  "FFL": 172.5,
+  "Z_P1": 3.0,
+  "CEIL_RC": 2.6,
+  "CEIL_TEC": 2.4,
+  "CEIL_P1": 5.65,
+  "EAVE": 5.9,
+  "PITCH": 18.0,
+  "OVH": 1.3,
+  "RIDGE": 7.69,
+  "GAR_EAVE": 3.0,
+  "GAR_RIDGE": 4.43,
+  "GAR_OVH": 1.0,
+  "Z_TERR": -0.15,
+  "ENT_Z0": 3.6,
+  "ENT_Z1": 4.3,
+  "ENT_BEIR": 1.2,
+  "SALA_GLASS_TOP": 5.4,
+  "DOOR_H": 2.1,
+  "GD_H": 2.3,
+  "HEAD_W": 2.2,
+  "SILL_W": 0.9,
+  "TE": 0.3,
+  "TI": 0.12
+ },
+ "rooms": [
+  {
+   "piso": "r/c",
+   "n": "desp",
+   "r": [
+    3.04,
+    0,
+    5.6,
+    3.4
+   ],
+   "t": "v",
+   "area": 8.003199999999998,
+   "label": "Despensa"
+  },
+  {
+   "piso": "r/c",
+   "n": "hall",
+   "r": [
+    5.6,
+    0,
+    12.6,
+    3.4
+   ],
+   "t": "c",
+   "area": 22.566399999999998,
+   "label": "Hall"
+  },
+  {
+   "piso": "r/c",
+   "n": "cor",
+   "r": [
+    12.6,
+    0,
+    14.4,
+    4.6
+   ],
+   "t": "c",
+   "area": 7.5264000000000015,
+   "label": "Corr."
+  },
+  {
+   "piso": "r/c",
+   "n": "iss",
+   "r": [
+    14.4,
+    0,
+    17.0,
+    2.6
+   ],
+   "t": "w",
+   "area": 6.1503999999999985,
+   "label": "I.S."
+  },
+  {
+   "piso": "r/c",
+   "n": "arr",
+   "r": [
+    14.4,
+    2.6,
+    17.0,
+    4.6
+   ],
+   "t": "v",
+   "area": 4.662399999999998,
+   "label": "Lavandaria"
+  },
+  {
+   "piso": "r/c",
+   "n": "coz",
+   "r": [
+    -1.0,
+    -2.0,
+    3.04,
+    4.34
+   ],
+   "t": "s",
+   "area": 24.382399999999997,
+   "label": "Cozinha"
+  },
+  {
+   "piso": "r/c",
+   "n": "jan",
+   "r": [
+    -1.0,
+    4.34,
+    5.6,
+    8.4
+   ],
+   "t": "s",
+   "area": 25.531200000000002,
+   "label": "Jantar"
+  },
+  {
+   "piso": "r/c",
+   "n": "janr",
+   "r": [
+    3.04,
+    3.4,
+    5.6,
+    4.34
+   ],
+   "t": "s",
+   "area": 2.0007999999999995,
+   "label": "Jantar, recanto"
+  },
+  {
+   "piso": "r/c",
+   "n": "sala",
+   "r": [
+    5.6,
+    3.4,
+    12.6,
+    8.4
+   ],
+   "t": "s",
+   "area": 33.5744,
+   "label": "Sala (pé-direito duplo)"
+  },
+  {
+   "piso": "r/c",
+   "n": "esc",
+   "r": [
+    12.6,
+    4.6,
+    17.0,
+    8.4
+   ],
+   "t": "q",
+   "area": 15.750400000000003,
+   "label": "Escritório / quarto"
+  },
+  {
+   "piso": "r/c",
+   "n": "gar",
+   "r": [
+    -1.4,
+    -8.8,
+    5.4,
+    -2.0
+   ],
+   "t": "g",
+   "area": 44.622400000000006,
+   "label": "Garagem 2 carros"
+  },
+  {
+   "piso": "r/c",
+   "n": "ent",
+   "r": [
+    5.4,
+    -2.2,
+    12.6,
+    0.0
+   ],
+   "t": "c",
+   "area": 14.726399999999998,
+   "label": "Entrada"
+  },
+  {
+   "piso": "r/c",
+   "n": "ter",
+   "r": [
+    -1.0,
+    8.4,
+    17.0,
+    12.0
+   ],
+   "t": "x",
+   "area": 62.222399999999986,
+   "label": "Terraço coberto (pérgola)"
+  },
+  {
+   "piso": "r/c",
+   "n": "garr",
+   "r": [
+    3.04,
+    -2.0,
+    5.4,
+    0.0
+   ],
+   "t": "g",
+   "area": 4.2112,
+   "label": "Garagem, recanto"
+  },
+  {
+   "piso": "piso 1",
+   "n": "q2",
+   "r": [
+    -1.0,
+    0,
+    3.2,
+    4.2
+   ],
+   "t": "q",
+   "area": 16.6464,
+   "label": "Quarto 2"
+  },
+  {
+   "piso": "piso 1",
+   "n": "q3",
+   "r": [
+    -1.0,
+    4.2,
+    3.2,
+    8.4
+   ],
+   "t": "q",
+   "area": 16.6464,
+   "label": "Quarto 3"
+  },
+  {
+   "piso": "piso 1",
+   "n": "roup",
+   "r": [
+    3.2,
+    0,
+    5.6,
+    1.5
+   ],
+   "t": "v",
+   "area": 3.146399999999999,
+   "label": "Roup."
+  },
+  {
+   "piso": "piso 1",
+   "n": "corw",
+   "r": [
+    3.2,
+    1.5,
+    5.6,
+    5.4
+   ],
+   "t": "c",
+   "area": 8.618399999999998,
+   "label": "Corr. + armário"
+  },
+  {
+   "piso": "piso 1",
+   "n": "isp",
+   "r": [
+    3.2,
+    5.4,
+    5.6,
+    8.4
+   ],
+   "t": "w",
+   "area": 6.566399999999998,
+   "label": "I.S."
+  },
+  {
+   "piso": "piso 1",
+   "n": "pas",
+   "r": [
+    5.6,
+    1.5,
+    12.6,
+    3.4
+   ],
+   "t": "c",
+   "area": 12.246399999999998,
+   "label": "Passadiço"
+  },
+  {
+   "piso": "piso 1",
+   "n": "vaz",
+   "r": [
+    5.6,
+    3.4,
+    12.6,
+    8.4
+   ],
+   "t": "o",
+   "area": 33.5744,
+   "label": "Vazio sobre a sala"
+  },
+  {
+   "piso": "piso 1",
+   "n": "clo",
+   "r": [
+    12.6,
+    0,
+    14.6,
+    4.0
+   ],
+   "t": "v",
+   "area": 7.2943999999999996,
+   "label": "Closet"
+  },
+  {
+   "piso": "piso 1",
+   "n": "ism",
+   "r": [
+    14.6,
+    0,
+    17.0,
+    4.0
+   ],
+   "t": "w",
+   "area": 8.846400000000001,
+   "label": "I.S. suite"
+  },
+  {
+   "piso": "piso 1",
+   "n": "mst",
+   "r": [
+    12.6,
+    4.0,
+    17.0,
+    8.4
+   ],
+   "t": "q",
+   "area": 18.3184,
+   "label": "Suite principal"
+  }
+ ],
+ "lote": {
+  "PT": [
+   22.5,
+   8.4
+  ],
+  "Z0": 171.95,
+  "GX": -0.027,
+  "GY": -0.045,
+  "LOT": [
+   [
+    -14.0,
+    -16.6
+   ],
+   [
+    36.0,
+    -16.6
+   ],
+   [
+    36.0,
+    33.4
+   ],
+   [
+    -14.0,
+    33.4
+   ]
+  ],
+  "ROAD": [
+   [
+    36.5,
+    -21.6
+   ],
+   [
+    42.5,
+    -21.6
+   ],
+   [
+    42.5,
+    38.4
+   ],
+   [
+    36.5,
+    38.4
+   ]
+  ],
+  "PADS": [
+   {
+    "n": "lote",
+    "r": [
+     -13.35,
+     -15.95,
+     35.52,
+     32.92
+    ],
+    "z": -0.2,
+    "tal": 0.02
+   },
+   {
+    "n": "casa",
+    "r": [
+     -3.0,
+     -12.8,
+     17.9,
+     13.2
+    ],
+    "z": 0.0,
+    "tal": 1.6
+   },
+   {
+    "n": "pátio da garagem",
+    "r": [
+     -3.0,
+     -15.8,
+     5.8,
+     -8.8
+    ],
+    "z": 0.0,
+    "tal": 1.6
+   },
+   {
+    "n": "acesso",
+    "r": [
+     5.8,
+     -15.8,
+     36.0,
+     -12.3
+    ],
+    "z": "rampa",
+    "tal": 1.6
+   }
+  ],
+  "WALLS": [
+   {
+    "n": "muro norte",
+    "r": [
+     -13.5,
+     -16.1,
+     35.7,
+     -15.8
+    ]
+   },
+   {
+    "n": "muro poente",
+    "r": [
+     -13.5,
+     -15.8,
+     -13.2,
+     32.8
+    ]
+   },
+   {
+    "n": "muro sul",
+    "r": [
+     -13.5,
+     32.8,
+     35.65,
+     33.05
+    ],
+    "baixo": 1
+   },
+   {
+    "n": "muro nascente",
+    "r": [
+     35.4,
+     0.0,
+     35.65,
+     32.8
+    ],
+    "baixo": 1
+   }
+  ],
+  "latlon": [
+   40.174952,
+   -8.457829
+  ]
+ }
+}

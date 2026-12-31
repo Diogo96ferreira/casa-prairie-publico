@@ -1,0 +1,5 @@
+// Cantos altos e remates (entrada, hall, sala, escada), para rever à vista: node TESTS/vistas_cantos.mjs [prefixo] [ficheiro de escolhas]
+import fs from 'node:fs'; import { abre } from './base.mjs'; const { p, nav, foto, fim } = await abre(), pre = process.argv[2] ?? 'ca'
+await nav('Visita Virtual'); await p.waitForFunction(() => window.__visita?.S?.pronto, null, { timeout: 90000 }); await p.waitForTimeout(2500); await p.keyboard.press('h')
+for (const [n, ...v] of [['ent_o', 8.6, -1.0, 0, 5.6, -.6, 3.0], ['ent_e', 9.4, -1.0, 0, 12.6, -.8, 3.0], ['ent_n', 9.0, .6, 0, 9.6, -2.1, 3.0], ['hall_o', 8.6, .9, 0, 5.6, .9, 3.2], ['hall_e', 9.6, .9, 0, 12.6, .9, 3.2], ['sala_o', 9.0, 6, 0, 5.6, 5.0, 3.6], ['sala_e', 9.0, 6, 0, 12.6, 5.0, 3.6], ['sala_n', 9.0, 7.6, 0, 9.0, 0, 3.8], ['pas_n', 9.0, 2.5, 3, 9.0, 0, 4.9], ['pas_o', 9.0, 2.5, 3, 5.6, 2.2, 4.8], ['pas_e', 9.0, 2.5, 3, 12.6, 2.2, 4.8], ['pas_s', 9.0, 2.5, 3, 9.0, 8.2, 4.9]]) { await p.evaluate(v => __visita.poe(...v), v); await p.waitForTimeout(1100); await foto(pre + '_' + n) }
+await fim()

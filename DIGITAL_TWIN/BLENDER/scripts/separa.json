@@ -1,0 +1,157 @@
+{
+ "frentes_coz": [
+  "carvalho_casa",
+  [
+   "bancada da cozinha",
+   "ilha",
+   "colunas do frio",
+   "colunas",
+   "armário da cozinha"
+  ]
+ ],
+ "portas_int": [
+  "carvalho_casa",
+  [
+   "porta",
+   "aro porta",
+   "armário técnico"
+  ]
+ ],
+ "porta_ent": [
+  "carvalho_casa",
+  [
+   "porta de entrada",
+   "portão da garagem"
+  ]
+ ],
+ "escada_mad": [
+  "carvalho_casa",
+  [
+   "escada degraus",
+   "escada espelhos",
+   "escada lateral",
+   "escada lateral 2",
+   "porta do arrumo",
+   "aro porta do arrumo",
+   "arrumo da escada prateleira"
+  ]
+ ],
+ "rodape": [
+  "carvalho_casa",
+  [
+   "rodapé"
+  ]
+ ],
+ "lambril": [
+  "carvalho_casa",
+  [
+   "painel de madeira da entrada",
+   "painel de madeira remate",
+   "painel de madeira da sala",
+   "painel de madeira da cama"
+  ]
+ ],
+ "frisos": [
+  "carvalho_casa",
+  [
+   "friso",
+   "moldura de teto"
+  ]
+ ],
+ "frentes_lav": [
+  "carvalho_casa",
+  [
+   "bancada da lavandaria"
+  ]
+ ],
+ "roupeiros": [
+  "carvalho",
+  [
+   "roupeiro",
+   "prateleiras da roupa"
+  ]
+ ],
+ "movel_wc": [
+  "carvalho",
+  [
+   "lavatório"
+  ]
+ ],
+ "movel_aq": [
+  "carvalho",
+  [
+   "aquário móvel",
+   "aquário móvel portas"
+  ]
+ ],
+ "mesa_jan": [
+  "carvalho",
+  [
+   "mesa de jantar"
+  ]
+ ],
+ "pedra_wc": [
+  "bancada",
+  [
+   "lavatório",
+   "sanita suspensa",
+   "bidé suspenso",
+   "bancada da lavandaria"
+  ]
+ ],
+ "pedra_ext": [
+  "travertino",
+  [
+   "escada do jardim",
+   "capeamento da piscina",
+   "soleira da entrada"
+  ]
+ ],
+ "chao_gar": [
+  "betao",
+  [
+   "casa betao"
+  ]
+ ],
+ "guardas": [
+  "preto",
+  [
+   "guarda do passadiço",
+   "guarda da vidraça",
+   "guarda da escada"
+  ]
+ ],
+ "duche_cer": [
+  "ceramico",
+  [
+   "base de duche",
+   "duche do cão cerâmico"
+  ]
+ ],
+ "lona": [
+  "linho_cru",
+  [
+   "espreguiçadeira"
+  ]
+ ],
+ "sofa_ext": [
+  "linho_areia",
+  [
+   "sofá do terraço"
+  ]
+ ],
+ "tijolo_lar": [
+  "tijolo",
+  [
+   "lareira"
+  ]
+ ],
+ "forro_ext": [
+  "forro",
+  [
+   "telhado forro",
+   "telhado da garagem forro",
+   "telhado da entrada forro"
+  ]
+ ]
+}

@@ -1,0 +1,1631 @@
+{
+ "CAPS": [
+  [
+   "Estaleiro, movimento de terras e muros de suporte",
+   [
+    [
+     "Montagem e desmontagem de estaleiro, vedação, sinalização, instalações provisórias, plano de segurança",
+     "vg",
+     1,
+     7200,
+     "condições técnicas"
+    ],
+    [
+     "Desmatação, limpeza e decapagem de 0,20 m, com terra vegetal guardada em pargas",
+     "m²",
+     2300,
+     2.62,
+     "implantação"
+    ],
+    [
+     "Escavação geral (aplanamento de todo o lote) com reutilização em aterro",
+     "m³",
+     587,
+     9.5,
+     "modelo do lote"
+    ],
+    [
+     "Escavação da caixa da laje (0,57 m abaixo do piso acabado)",
+     "m³",
+     135,
+     12,
+     "modelo do lote"
+    ],
+    [
+     "Aterro compactado em camadas de 0,30 m, ≥ 95 % Proctor modificado, com ensaios",
+     "m³",
+     815,
+     10.5,
+     "modelo do lote"
+    ],
+    [
+     "Betão armado C30/37 em muros de suporte (perímetro do lote, 180 m, até 2,0 m)",
+     "m³",
+     144.0,
+     155,
+     "estabilidade MS1/MS2"
+    ],
+    [
+     "Armadura A500 NR em muros",
+     "kg",
+     12242.0,
+     1.65,
+     "estabilidade"
+    ],
+    [
+     "Cofragem de muros, duas faces",
+     "m²",
+     429.0,
+     26,
+     "estabilidade"
+    ],
+    [
+     "Dreno de tardoz Ø160, brita, geotêxtil, placa drenante e impermeabilização",
+     "m",
+     180,
+     52,
+     "estabilidade / pluviais"
+    ],
+    [
+     "Revestimento a pedra da face visível dos muros",
+     "m²",
+     188.0,
+     62,
+     "arquitetura"
+    ],
+    [
+     "Transporte de resíduos a destino final (PPGRCD) e e-GAR",
+     "vg",
+     1,
+     3360,
+     "complementares §9"
+    ],
+    [
+     "Contenção provisória da escavação dos muros norte e poente, a 0,50 m do limite do lote [por cotar, não incluído no total]",
+     "vg",
+     1,
+     0,
+     "estabilidade MS1"
+    ]
+   ]
+  ],
+  [
+   "Fundação e laje térrea",
+   [
+    [
+     "Betão de limpeza C12/15, 0,10 m",
+     "m³",
+     18.4,
+     105,
+     "estabilidade"
+    ],
+    [
+     "Ensoleiramento geral C30/37, 0,25 m, incl. bombagem e acabamento a helicóptero",
+     "m³",
+     42.0,
+     165,
+     "estabilidade FL1"
+    ],
+    [
+     "Vigas de bordadura 0,40×0,60 C30/37 (parte abaixo da laje)",
+     "m³",
+     7.4,
+     190,
+     "estabilidade FB1"
+    ],
+    [
+     "Laje e vigas da garagem C30/37",
+     "m³",
+     13.0,
+     165,
+     "estabilidade"
+    ],
+    [
+     "Corpo da entrada: laje 0,25 e vigas de bordadura C30/37, ligadas à laje da casa",
+     "m³",
+     5.8,
+     175,
+     "estabilidade"
+    ],
+    [
+     "Sapata engrossada sob a lareira (torre CV1), com chumbadouros",
+     "m³",
+     1.4,
+     210,
+     "estabilidade CV1"
+    ],
+    [
+     "Maciços da pérgola (6)",
+     "m³",
+     5.4,
+     170,
+     "estabilidade MP1"
+    ],
+    [
+     "Armadura A500 NR em fundações",
+     "kg",
+     5012.0,
+     1.65,
+     "estabilidade"
+    ],
+    [
+     "Cofragem perimetral e negativos",
+     "m²",
+     67.0,
+     24,
+     "estabilidade"
+    ],
+    [
+     "XPS 300 kPa 100 mm sob a laje e à volta das vigas de bordadura",
+     "m²",
+     239.0,
+     19.5,
+     "térmica"
+    ],
+    [
+     "Membrana impermeável e barreira de radão, juntas soldadas",
+     "m²",
+     270.0,
+     10.5,
+     "pormenor P1"
+    ],
+    [
+     "Dreno periférico Ø110 em brita com geotêxtil",
+     "m",
+     72.0,
+     21,
+     "complementares §5"
+    ],
+    [
+     "Anel de terra em fita de aço galvanizado 30 × 3,5 mm e esperas",
+     "m",
+     72,
+     9.5,
+     "instalações"
+    ]
+   ]
+  ],
+  [
+   "Estrutura LSF e aço laminado",
+   [
+    [
+     "LSF S350GD+Z275: vigotas piso 1",
+     "kg",
+     1796.0,
+     4.4,
+     "estabilidade"
+    ],
+    [
+     "LSF S350GD+Z275: asnas e madres (casa + garagem)",
+     "kg",
+     3335.0,
+     4.4,
+     "estabilidade"
+    ],
+    [
+     "LSF S350GD+Z275: paredes exteriores C150",
+     "kg",
+     4083.0,
+     4.4,
+     "estabilidade"
+    ],
+    [
+     "LSF S350GD+Z275: paredes interiores C75–C100",
+     "kg",
+     1343.0,
+     4.4,
+     "estabilidade"
+    ],
+    [
+     "LSF S350GD+Z275: madres da cobertura da entrada CB1",
+     "kg",
+     151.0,
+     4.4,
+     "estabilidade"
+    ],
+    [
+     "LSF S350GD+Z275: peito da lareira C75 @0,40",
+     "kg",
+     209.0,
+     4.4,
+     "estabilidade"
+    ],
+    [
+     "LSF S350GD+Z275: vergas em caixão",
+     "kg",
+     440.0,
+     4.4,
+     "estabilidade"
+    ],
+    [
+     "LSF S350GD+Z275: fitas, tarugos e ancoragens",
+     "kg",
+     450.0,
+     4.4,
+     "estabilidade"
+    ],
+    [
+     "Aço laminado S355, HEA 260, fabrico EXC2, pintura e montagem",
+     "kg",
+     900.0,
+     4.1,
+     "estabilidade"
+    ],
+    [
+     "Aço laminado S355, HEB 220, fabrico EXC2, pintura e montagem",
+     "kg",
+     838.0,
+     4.1,
+     "estabilidade"
+    ],
+    [
+     "Aço laminado S355, HEA 120, fabrico EXC2, pintura e montagem",
+     "kg",
+     168.0,
+     4.1,
+     "estabilidade"
+    ],
+    [
+     "Aço laminado S355, HEA 100, fabrico EXC2, pintura e montagem",
+     "kg",
+     24.0,
+     4.1,
+     "estabilidade"
+    ],
+    [
+     "Aço laminado S355, HEA 220, fabrico EXC2, pintura e montagem",
+     "kg",
+     188.0,
+     4.1,
+     "estabilidade"
+    ],
+    [
+     "Aço laminado S355, HEA 140, fabrico EXC2, pintura e montagem",
+     "kg",
+     602.0,
+     4.1,
+     "estabilidade"
+    ],
+    [
+     "Aço laminado S355, IPE 360, fabrico EXC2, pintura e montagem",
+     "kg",
+     318.0,
+     4.1,
+     "estabilidade"
+    ],
+    [
+     "Aço laminado S355, IPE 220, fabrico EXC2, pintura e montagem",
+     "kg",
+     136.0,
+     4.1,
+     "estabilidade"
+    ],
+    [
+     "Aço laminado S355, RHS 150×50×4, fabrico EXC2, pintura e montagem",
+     "kg",
+     174.0,
+     4.1,
+     "estabilidade"
+    ],
+    [
+     "Aço laminado S355, RHS 150×100×5, fabrico EXC2, pintura e montagem",
+     "kg",
+     305.0,
+     4.1,
+     "estabilidade"
+    ],
+    [
+     "Aço laminado S355, SHS 80/100 (pilaretes V2b, V4, V7, VP1, patamar), fabrico EXC2, pintura e montagem",
+     "kg",
+     203.0,
+     4.1,
+     "estabilidade"
+    ],
+    [
+     "Aço laminado S355, SHS 100×100×5, travessas e diagonais 80×8 (torre da lareira CV1), fabrico EXC2, pintura e montagem",
+     "kg",
+     367.0,
+     4.1,
+     "estabilidade"
+    ],
+    [
+     "Aço laminado S355, Chapas e ligações (10 %), fabrico EXC2, pintura e montagem",
+     "kg",
+     422.0,
+     4.1,
+     "estabilidade"
+    ],
+    [
+     "OSB/3 12 mm em paredes, aparafusamento conforme quadro das paredes de corte (tipos A a D)",
+     "m²",
+     511.0,
+     17.5,
+     "estabilidade"
+    ],
+    [
+     "OSB/3 22 mm no piso 1, juntas bloqueadas",
+     "m²",
+     117.0,
+     27,
+     "estabilidade"
+    ],
+    [
+     "OSB/3 18 mm na cobertura",
+     "m²",
+     358.0,
+     21.5,
+     "estabilidade"
+    ],
+    [
+     "Hold-downs, buchas químicas M12, banda EPDM, ensaios de arranque",
+     "vg",
+     1,
+     3600,
+     "estabilidade, ligações L1–L2"
+    ],
+    [
+     "Escada em L: 15 degraus e patamar em carvalho maciço 40 mm, espelhos e corrimão (guardas no cap. 7)",
+     "vg",
+     1,
+     5200,
+     "arquitetura"
+    ],
+    [
+     "Arrumo debaixo da escada: frente e porta de 0,90 × 1,98 m iguais à escada, forro em gesso cartonado, prateleira e LED com sensor de porta (preço estimado)",
+     "vg",
+     1,
+     1150,
+     "arquitetura"
+    ],
+    [
+     "Transporte, grua e meios de elevação",
+     "vg",
+     1,
+     4800,
+     "condições técnicas"
+    ]
+   ]
+  ],
+  [
+   "Fachadas",
+   [
+    [
+     "ETICS EPS grafite 80 mm sobre OSB, rede dupla no r/c e perfis de arranque (casa + garagem)",
+     "m²",
+     286.0,
+     52,
+     "térmica / arquitetura"
+    ],
+    [
+     "Plaqueta de tijolo «romano» colada sobre ETICS no r/c e garagem, com dupla rede e buchas",
+     "m²",
+     153.0,
+     58.6,
+     "arquitetura"
+    ],
+    [
+     "Reboco acrílico cor areia no piso 1",
+     "m²",
+     134.0,
+     20.5,
+     "arquitetura"
+    ],
+    [
+     "Faixas corta-fogo em lã de rocha de 200 mm sobre os vãos do r/c e no encontro com a garagem",
+     "m",
+     42,
+     21.2,
+     "SCIE"
+    ],
+    [
+     "Capeamentos, soleiras e peitoris com pingadeira",
+     "m",
+     47.0,
+     46,
+     "mapa de vãos"
+    ]
+   ]
+  ],
+  [
+   "Divisórias, isolamento, estanquidade e tetos",
+   [
+    [
+     "Lã mineral 150 mm (λ 0,035) entre montantes das paredes exteriores",
+     "m²",
+     322.0,
+     9.8,
+     "térmica"
+    ],
+    [
+     "Barreira de vapor estanque, colada com fitas, incl. ligação a caixilhos e laje",
+     "m²",
+     459.0,
+     8.2,
+     "térmica / P1–P8"
+    ],
+    [
+     "Caixa técnica 40 mm com lã + 2 × gesso cartonado 12,5 nas paredes exteriores",
+     "m²",
+     274.0,
+     31,
+     "arquitetura"
+    ],
+    [
+     "Divisórias LSF: lã mineral e 2 × gesso cartonado por face (estrutura no cap. 3)",
+     "m²",
+     225.0,
+     44,
+     "estabilidade / acústica"
+    ],
+    [
+     "Suplemento acústico da parede TV/escritório (estrutura dupla)",
+     "m²",
+     22,
+     28,
+     "acústica"
+    ],
+    [
+     "Tetos 2 × gesso cartonado em perfis resilientes, incl. teto técnico a +2,40",
+     "m²",
+     263.0,
+     34,
+     "arquitetura"
+    ],
+    [
+     "Compartimentação EI 60 da garagem: 2 × gesso tipo F em paredes e teto",
+     "m²",
+     143.0,
+     36,
+     "SCIE"
+    ],
+    [
+     "Selagens corta-fogo e golas intumescentes",
+     "vg",
+     1,
+     950,
+     "SCIE / instalações"
+    ],
+    [
+     "Lã mineral 100 mm entre vigotas do piso 1",
+     "m²",
+     117.0,
+     7.2,
+     "acústica"
+    ]
+   ]
+  ],
+  [
+   "Cobertura",
+   [
+    [
+     "Lã mineral 200 mm entre banzos + 120 mm contínua (na entrada, a mesma espessura entre e sob as madres)",
+     "m²",
+     185.0,
+     31,
+     "térmica"
+    ],
+    [
+     "Lã mineral 100 mm no teto da garagem",
+     "m²",
+     49.0,
+     9,
+     "térmica"
+    ],
+    [
+     "Ripado de ventilação e subtelha respirável",
+     "m²",
+     358.0,
+     13.5,
+     "pormenor P4"
+    ],
+    [
+     "Chapa de aço agrafada antracite 0,6 mm, incl. rincões, cumeeira e remates",
+     "m²",
+     358.0,
+     46,
+     "arquitetura"
+    ],
+    [
+     "Beirados com forro de cedro ventilado",
+     "m",
+     102.0,
+     47,
+     "arquitetura"
+    ],
+    [
+     "Cobertura da entrada: rufo contra a parede do piso 1, remate com o beirado da garagem cortado e guarda-neves",
+     "m",
+     7.4,
+     95,
+     "desenho 03"
+    ],
+    [
+     "Caleira oculta com descarregador de emergência",
+     "m",
+     101,
+     38,
+     "pluviais"
+    ],
+    [
+     "Linhas de vida e pontos de ancoragem",
+     "vg",
+     1,
+     900,
+     "segurança"
+    ]
+   ]
+  ],
+  [
+   "Caixilharia, sombreamento e guardas",
+   [
+    [
+     "Vidraça da sala 6,20×5,40, módulos fixos e de correr, Uw ≤ 1,20, g ≤ 0,35",
+     "m²",
+     33.5,
+     610,
+     "VE02"
+    ],
+    [
+     "Vãos de correr elevável da fachada Sul, Uw ≤ 1,20",
+     "m²",
+     40.8,
+     560,
+     "mapa de vãos"
+    ],
+    [
+     "Janelas oscilobatentes, Uw ≤ 1,20 (incl. garagem)",
+     "m²",
+     25.4,
+     390,
+     "mapa de vãos"
+    ],
+    [
+     "Telas exteriores da sala com guias, em 3 panos motorizados, com sensor de vento",
+     "m²",
+     33.5,
+     165,
+     "térmica: obrigatório"
+    ],
+    [
+     "Estores exteriores de lâminas motorizados nos restantes vãos S, E e O",
+     "m²",
+     60.0,
+     185,
+     "térmica: obrigatório"
+    ],
+    [
+     "Porta de entrada, vão 1,20 × 2,10 m, U ≤ 1,40",
+     "un",
+     1,
+     3100,
+     "PE07"
+    ],
+    [
+     "Portão seccionado isolado 5,20×2,30 com motor",
+     "un",
+     1,
+     2650,
+     "arquitetura"
+    ],
+    [
+     "Guardas metálicas do passadiço e da escada, h = 1,10, lacadas a preto (barras verticais, intervalos ≤ 0,11 m)",
+     "m",
+     17.5,
+     240,
+     "arquitetura"
+    ],
+    [
+     "Porta envidraçada da lavandaria, vão 0,85 × 2,10 m, U ≤ 1,40",
+     "un",
+     1,
+     1350,
+     "PE09"
+    ]
+   ]
+  ],
+  [
+   "Revestimentos interiores",
+   [
+    [
+     "Betonilha de 70 mm no r/c e de anidrite 40 mm no piso 1, incl. EPS 30 e lã de impacto 20",
+     "m²",
+     263.0,
+     33,
+     "arquitetura"
+    ],
+    [
+     "Soalho de carvalho de três camadas 14 mm, colado",
+     "m²",
+     205.0,
+     54,
+     "mapa de acabamentos"
+    ],
+    [
+     "Grés porcelânico 60×120 em pavimento, com impermeabilização",
+     "m²",
+     59.0,
+     58,
+     "mapa de acabamentos"
+    ],
+    [
+     "Cerâmico em paredes de zonas húmidas, com impermeabilização",
+     "m²",
+     74.0,
+     56,
+     "mapa de acabamentos"
+    ],
+    [
+     "Pavimento da garagem afagado com endurecedor",
+     "m²",
+     49.0,
+     14,
+     "mapa de acabamentos"
+    ],
+    [
+     "Pintura de paredes e tetos, primário + 2 demãos",
+     "m²",
+     1035.0,
+     6.2,
+     "mapa de acabamentos"
+    ],
+    [
+     "Rodapés lacados",
+     "m",
+     313.0,
+     8.8,
+     "arquitetura"
+    ]
+   ]
+  ],
+  [
+   "Cozinha, roupeiros, lareira e carpintarias",
+   [
+    [
+     "Recuperador a lenha fechado e estanque, ≤ 8 kW, boca ≈ 1,10×0,65 m, com massa de acumulação e ligação de ar exterior",
+     "un",
+     1,
+     5500,
+     "imagem aprovada / desenho 07"
+    ],
+    [
+     "Montagem do recuperador: câmara em silicato de cálcio ≥ 30 mm, proteção térmica da torre CV1 e grelhas",
+     "vg",
+     1,
+     1600,
+     "desenho 07 / estabilidade CV1"
+    ],
+    [
+     "Chaminé em inox de parede dupla Ø200/300, com fixações e porta de limpeza",
+     "m",
+     8,
+     230,
+     "desenhos 05 e 07"
+    ],
+    [
+     "Passagem da cobertura: corta-fogo, gola estanque, remate em chapa, chapéu e retentor de faúlhas",
+     "vg",
+     1,
+     650,
+     "desenhos 03 e 05"
+    ],
+    [
+     "Conduta de ar exterior Ø125 isolada, sob a laje, com mangas, registo e grelha",
+     "vg",
+     1,
+     455,
+     "AVAC"
+    ],
+    [
+     "Pressostato diferencial com corte da VMC e detetor de CO na sala",
+     "vg",
+     1,
+     480,
+     "AVAC"
+    ],
+    [
+     "Ensaio de fumo e de tiragem, arranque e certificado de montagem",
+     "vg",
+     1,
+     250,
+     "caderno de encargos"
+    ],
+    [
+     "Bloco da lareira: placa de cimento sobre LSF nas quatro faces até +5,65, com grelhas e porta de visita (LSF e aço no cap. 3)",
+     "m²",
+     33.2,
+     42,
+     "desenho 07"
+    ],
+    [
+     "Tijolo fatiado interior nas quatro faces do bloco, com juntas",
+     "m²",
+     33.2,
+     78,
+     "desenho 07"
+    ],
+    [
+     "Base da lareira em travertino 30 mm e faixa rasante à frente",
+     "m²",
+     4.0,
+     310,
+     "desenho 07"
+    ],
+    [
+     "Estante 0,55×2,40 m e banco 1,00×0,60 m em carvalho, ao lado da lareira",
+     "vg",
+     1,
+     1250,
+     "desenho 07"
+    ],
+    [
+     "Banco e cabides da entrada em carvalho, 2,50 m",
+     "vg",
+     1,
+     1450,
+     "desenho 01"
+    ],
+    [
+     "Cozinha: móveis em carvalho, bancada de 6,1 + 1,3 m e ilha 0,95×2,80 em pedra natural, parede de armários de 1,85 m, eletrodomésticos (placa com extração integrada; frigorífico com dobradiças a Sul) (preço da cozinha anterior, mais pequena; por rever)",
+     "vg",
+     1,
+     19840,
+     "arquitetura"
+    ],
+    [
+     "Roupeiros, rouparia e closet",
+     "vg",
+     1,
+     7680,
+     "arquitetura"
+    ],
+    [
+     "Portas interiores lacadas, passagem livre 0,80 m",
+     "un",
+     11,
+     340,
+     "mapa de portas"
+    ],
+    [
+     "Porta garagem–casa EI2 30-C5, estanque, U ≤ 1,0",
+     "un",
+     1,
+     780,
+     "PI04"
+    ],
+    [
+     "Banco e cabides da garagem em carvalho, 1,70 m (preço por pedir)",
+     "vg",
+     1,
+     0,
+     "desenho 01"
+    ],
+    [
+     "Prateleiras da despensa (preço por pedir)",
+     "vg",
+     1,
+     0,
+     "desenho 01"
+    ]
+   ]
+  ],
+  [
+   "Loiças e torneiras",
+   [
+    [
+     "I.S. da suite: duche de 2,19 × 1,10 m com dois chuveiros, bidé e sanita suspensos, 2 lavatórios, resguardo, móvel (preço por rever: antes incluía banheira)",
+     "un",
+     1,
+     7100,
+     "instalações"
+    ],
+    [
+     "I.S. dos quartos 2 e 3: duche, lavatório, sanita suspensa",
+     "un",
+     1,
+     4200,
+     "instalações"
+    ],
+    [
+     "I.S. do r/c: duche de nível, lavatório, sanita suspensa",
+     "un",
+     1,
+     3900,
+     "instalações"
+    ],
+    [
+     "Duche dos cães na garagem, com base, rebordo e cerâmico até 2,00 m, tanque da lavandaria e torneiras exteriores (preço do duche por rever)",
+     "vg",
+     1,
+     1450,
+     "instalações"
+    ]
+   ]
+  ],
+  [
+   "Eletricidade, ITED, segurança e domótica",
+   [
+    [
+     "Quadro elétrico QE, 153 módulos, com proteções e etiquetagem",
+     "un",
+     1,
+     4300,
+     "instalações"
+    ],
+    [
+     "Portinhola, contador e alimentação de entrada",
+     "vg",
+     1,
+     750,
+     "instalações"
+    ],
+    [
+     "Cabo 3G1,5 em tubo, na caixa técnica",
+     "m",
+     1086,
+     1.9,
+     "instalações"
+    ],
+    [
+     "Cabo 3G2,5 em tubo, na caixa técnica",
+     "m",
+     856,
+     2.3,
+     "instalações"
+    ],
+    [
+     "Cabo 5G4 em tubo, na caixa técnica",
+     "m",
+     21,
+     5.4,
+     "instalações"
+    ],
+    [
+     "Cabo 3G6 em tubo, na caixa técnica",
+     "m",
+     69,
+     5.0,
+     "instalações"
+    ],
+    [
+     "Cabo 5G6 em tubo, na caixa técnica",
+     "m",
+     28,
+     7.2,
+     "instalações"
+    ],
+    [
+     "Cabo 3G4 em tubo, na caixa técnica",
+     "m",
+     46,
+     3.6,
+     "instalações"
+    ],
+    [
+     "Cabo 5G16 (entrada) em tubo, na caixa técnica",
+     "m",
+     39,
+     16.0,
+     "instalações"
+    ],
+    [
+     "Pontos de luz com luminária LED",
+     "un",
+     121,
+     62,
+     "instalações"
+    ],
+    [
+     "Tomadas simples com caixa estanque ao ar",
+     "un",
+     16,
+     24,
+     "instalações"
+    ],
+    [
+     "Tomadas duplas com caixa estanque ao ar",
+     "un",
+     50,
+     34,
+     "instalações"
+    ],
+    [
+     "Botoneiras de pulsadores (74 teclas) com caixa estanque ao ar",
+     "un",
+     36,
+     38,
+     "instalações"
+    ],
+    [
+     "Relés e atuadores de iluminação no quadro, com funcionamento local",
+     "vg",
+     1,
+     1450,
+     "instalações"
+    ],
+    [
+     "Cabo Cat6A U/FTP",
+     "m",
+     663,
+     1.9,
+     "instalações"
+    ],
+    [
+     "Cabo Coaxial RG6 T100",
+     "m",
+     28,
+     1.5,
+     "instalações"
+    ],
+    [
+     "Cabo 4G1,5 motores",
+     "m",
+     357,
+     1.5,
+     "instalações"
+    ],
+    [
+     "Cabo Comando (J-Y(St)Y 2×2×0,8)",
+     "m",
+     843,
+     1.5,
+     "instalações"
+    ],
+    [
+     "Tomada 2 × RJ45",
+     "un",
+     9,
+     26,
+     "instalações"
+    ],
+    [
+     "Tomada coaxial TV",
+     "un",
+     2,
+     15,
+     "instalações"
+    ],
+    [
+     "Ponto de acesso Wi-Fi 7 PoE",
+     "un",
+     4,
+     210,
+     "instalações"
+    ],
+    [
+     "Ponto de acesso exterior PoE",
+     "un",
+     1,
+     230,
+     "instalações"
+    ],
+    [
+     "Detetor interligado",
+     "un",
+     12,
+     65,
+     "instalações"
+    ],
+    [
+     "Sensor de presença",
+     "un",
+     12,
+     45,
+     "instalações"
+    ],
+    [
+     "Sensor de fuga de água",
+     "un",
+     6,
+     28,
+     "instalações"
+    ],
+    [
+     "Contacto magnético em vão exterior",
+     "un",
+     16,
+     16,
+     "instalações"
+    ],
+    [
+     "Videoporteiro PoE",
+     "un",
+     1,
+     420,
+     "instalações"
+    ],
+    [
+     "Câmara PoE",
+     "un",
+     3,
+     170,
+     "instalações"
+    ],
+    [
+     "Painel Home Assistant PoE",
+     "un",
+     2,
+     340,
+     "instalações"
+    ],
+    [
+     "Termóstato com sonda de humidade",
+     "un",
+     10,
+     95,
+     "instalações"
+    ],
+    [
+     "ATI, bastidor 12U, router, switch PoE e UPS",
+     "vg",
+     1,
+     1900,
+     "ITED"
+    ],
+    [
+     "Home Assistant local: servidor, atuadores, programação de estores, pérgola, rega e AVAC",
+     "vg",
+     1,
+     3400,
+     "domótica (sem KNX)"
+    ],
+    [
+     "Wallbox 11 kW com gestão de carga",
+     "un",
+     1,
+     1250,
+     "instalações"
+    ],
+    [
+     "Certificação elétrica e ITED, ensaios",
+     "vg",
+     1,
+     900,
+     "instalações"
+    ]
+   ]
+  ],
+  [
+   "Águas, esgotos e pluviais",
+   [
+    [
+     "Água fria, tubo multicamada/PEAD Ø16, isolado",
+     "m",
+     13,
+     6.5,
+     "instalações"
+    ],
+    [
+     "Água fria, tubo multicamada/PEAD Ø20, isolado",
+     "m",
+     31,
+     7.8,
+     "instalações"
+    ],
+    [
+     "Água fria, tubo multicamada/PEAD Ø32, isolado",
+     "m",
+     14,
+     14.0,
+     "instalações"
+    ],
+    [
+     "Água fria, tubo multicamada/PEAD Ø50, isolado",
+     "m",
+     55,
+     16.0,
+     "instalações"
+    ],
+    [
+     "Água quente, tubo multicamada Ø16, isolado",
+     "m",
+     13,
+     8.0,
+     "instalações"
+    ],
+    [
+     "Água quente, tubo multicamada Ø20, isolado",
+     "m",
+     25,
+     9.3,
+     "instalações"
+    ],
+    [
+     "Água quente, tubo multicamada Ø32, isolado",
+     "m",
+     14,
+     15.5,
+     "instalações"
+    ],
+    [
+     "Retorno de AQS isolado",
+     "m",
+     14,
+     8,
+     "instalações"
+    ],
+    [
+     "Coletores de água, válvulas, redutora, filtro e contagem",
+     "vg",
+     1,
+     1450,
+     "instalações"
+    ],
+    [
+     "Esgoto doméstico Ø110",
+     "m",
+     13,
+     24,
+     "instalações"
+    ],
+    [
+     "Esgoto doméstico Ø125",
+     "m",
+     62,
+     32,
+     "instalações"
+    ],
+    [
+     "Esgoto doméstico Ø32",
+     "m",
+     3,
+     9,
+     "instalações"
+    ],
+    [
+     "Esgoto doméstico Ø40",
+     "m",
+     6,
+     10,
+     "instalações"
+    ],
+    [
+     "Esgoto doméstico Ø50",
+     "m",
+     10,
+     12,
+     "instalações"
+    ],
+    [
+     "Esgoto doméstico Ø75",
+     "m",
+     20,
+     16,
+     "instalações"
+    ],
+    [
+     "Tubos de queda de esgoto, isolados acusticamente",
+     "m",
+     18,
+     34,
+     "instalações"
+    ],
+    [
+     "Caixas de visita",
+     "un",
+     9,
+     215,
+     "instalações"
+    ],
+    [
+     "Coletor pluvial Ø110",
+     "m",
+     11,
+     24,
+     "instalações"
+    ],
+    [
+     "Coletor pluvial Ø125",
+     "m",
+     35,
+     32,
+     "instalações"
+    ],
+    [
+     "Coletor pluvial Ø160",
+     "m",
+     44,
+     40,
+     "instalações"
+    ],
+    [
+     "Tubos de queda pluviais",
+     "m",
+     33,
+     24,
+     "instalações"
+    ],
+    [
+     "Caixas pluviais e de areia",
+     "un",
+     8,
+     185,
+     "instalações"
+    ],
+    [
+     "Reservatório enterrado de 20 m³ com bomba, filtro e excedente para poço de infiltração",
+     "un",
+     1,
+     7900,
+     "instalações"
+    ],
+    [
+     "Ramais de ligação às redes públicas (execução na via)",
+     "vg",
+     1,
+     2800,
+     "por confirmar com a Águas de Coimbra"
+    ]
+   ]
+  ],
+  [
+   "AVAC",
+   [
+    [
+     "Bomba de calor ar-água monobloco R290 8 kW, com AQS 300 L e inércia",
+     "un",
+     1,
+     12800,
+     "térmica / instalações"
+    ],
+    [
+     "Primário isolado, bombas, grupo de mistura e válvulas",
+     "vg",
+     1,
+     1900,
+     "instalações"
+    ],
+    [
+     "Tubo de piso radiante com barreira de oxigénio, montado",
+     "m",
+     1945,
+     3.1,
+     "instalações"
+    ],
+    [
+     "Coletores com caudalímetro e atuadores",
+     "un",
+     4,
+     620,
+     "instalações"
+    ],
+    [
+     "Ventiloconvectores (sala/jantar e suite), com condensados",
+     "un",
+     2,
+     1250,
+     "térmica: necessário na sala"
+    ],
+    [
+     "VMC de duplo fluxo 300 m³/h, η ≥ 90 %, com silenciadores",
+     "un",
+     1,
+     4300,
+     "instalações"
+    ],
+    [
+     "Conduta Ø75 semirrígida de VMC",
+     "m",
+     311,
+     7.5,
+     "instalações"
+    ],
+    [
+     "Conduta Ø160 isolada",
+     "m",
+     20,
+     34,
+     "instalações"
+    ],
+    [
+     "Bocas de insuflação e extração reguladas",
+     "un",
+     21,
+     48,
+     "instalações"
+    ]
+   ]
+  ],
+  [
+   "Permutador geotérmico da VMC",
+   [
+    [
+     "Tubo PEAD 32 mm em 2 circuitos de 60 m a 1,50 m, com vala partilhada",
+     "m",
+     120,
+     16.88,
+     "térmica"
+    ],
+    [
+     "Bateria água-ar com condensados",
+     "un",
+     1,
+     1125,
+     "térmica"
+    ],
+    [
+     "Bomba, vaso, glicol e controlo",
+     "vg",
+     1,
+     1350,
+     "térmica"
+    ]
+   ]
+  ],
+  [
+   "Fotovoltaico",
+   [
+    [
+     "Módulos fotovoltaicos 440 Wp",
+     "un",
+     14,
+     190,
+     "instalações"
+    ],
+    [
+     "Inversor híbrido trifásico 6 kW, estrutura, proteções e registo na DGEG",
+     "vg",
+     1,
+     4300,
+     "instalações"
+    ]
+   ]
+  ],
+  [
+   "Pérgola bioclimática",
+   [
+    [
+     "Pérgola autoportante 18,2×4,0 m, lâminas motorizadas, sensores e LED",
+     "m²",
+     73,
+     380,
+     "arquitetura"
+    ],
+    [
+     "Telas transparentes motorizadas com guia ZIP (7 panos, 2 guias amovíveis), sensor de vento e remate à fachada",
+     "un",
+     7,
+     3000,
+     "arquitetura; preço sem orçamento"
+    ],
+    [
+     "Lareira exterior elétrica de vapor de água e 2 aquecedores de infravermelhos",
+     "vg",
+     1,
+     4200,
+     "arquitetura; preço sem orçamento"
+    ]
+   ]
+  ],
+  [
+   "Exteriores da fase 1",
+   [
+    [
+     "Pátio e soleira da entrada (acabamentos)",
+     "vg",
+     1,
+     4200,
+     "arquitetura"
+    ],
+    [
+     "Pavimento do acesso automóvel em cubo de granito ou betuminoso",
+     "m²",
+     167,
+     58.33,
+     "implantação"
+    ],
+    [
+     "Terraço em deck sobre estrutura, com prolongamento a Nascente até à lavandaria",
+     "m²",
+     95,
+     102.74,
+     "arquitetura"
+    ],
+    [
+     "Portão de rua, muro de frente e vedações",
+     "vg",
+     1,
+     6200,
+     "implantação"
+    ],
+    [
+     "Churrasco: bancada em tijolo com tampo de granito preto, 3,60 × 0,75 m, campânula e chaminé com retentor de faúlhas",
+     "vg",
+     1,
+     4800,
+     "arquitetura; preço sem orçamento"
+    ],
+    [
+     "Churrasco: parrilla argentina 1,10 m em inox: grelha de perfis em V com manivela e brasero lateral",
+     "un",
+     1,
+     1900,
+     "arquitetura; preço sem orçamento"
+    ],
+    [
+     "Churrasco: frigorífico de encastrar para exterior, 60 cm",
+     "un",
+     1,
+     950,
+     "arquitetura; preço sem orçamento"
+    ],
+    [
+     "Churrasco: pavimento em lajetas sobre base de betão",
+     "m²",
+     17,
+     75,
+     "arquitetura; preço sem orçamento"
+    ],
+    [
+     "Churrasco: cobertura em chapa agrafada sobre estrutura de aço, 4 pilares, forro metálico, caleira, base armada e chaminé prolongada",
+     "m²",
+     21,
+     290,
+     "arquitetura; estabilidade MC1; preço sem orçamento"
+    ]
+   ]
+  ],
+  [
+   "Ensaios, comissionamento e entrega",
+   [
+    [
+     "Dois ensaios Blower Door (membrana à vista e fim da obra)",
+     "un",
+     2,
+     480,
+     "térmica"
+    ],
+    [
+     "Ensaios de placa, Proctor, betão e arranque de buchas",
+     "vg",
+     1,
+     2400,
+     "estabilidade"
+    ],
+    [
+     "Ensaio acústico de fachada, equilíbrio de caudais e do piso, telas finais e manuais",
+     "vg",
+     1,
+     1900,
+     "caderno"
+    ]
+   ]
+  ],
+  [
+   "Aquário do escritório",
+   [
+    [
+     "Armadura suplementar A500 NR na laje sob o aquário [por cotar, não incluído no total]",
+     "kg",
+     113,
+     0,
+     "estabilidade AQ1"
+    ],
+    [
+     "Base de aço SHS 80×80×4 S355 galvanizada, com chapas de pé [por cotar, não incluído no total]",
+     "kg",
+     165,
+     0,
+     "estabilidade AQ2"
+    ],
+    [
+     "Varões M12 químicos de ancoragem à laje, com ensaio [por cotar, não incluído no total]",
+     "un",
+     16,
+     0,
+     "estabilidade AQ2"
+    ],
+    [
+     "Aquário 2,85×0,56×1,34 m em vidro laminado, travessa superior, tampas, montagem e ensaio de estanquidade [por cotar, não incluído no total]",
+     "un",
+     1,
+     0,
+     "estabilidade AQ3"
+    ],
+    [
+     "Filtragem, aquecimento, UV, luz e controlo [por cotar, não incluído no total]",
+     "vg",
+     1,
+     0,
+     "aquário §4"
+    ],
+    [
+     "Móvel em carvalho do chão ao teto, 2,92 m, com portas [por cotar, não incluído no total]",
+     "vg",
+     1,
+     0,
+     "arquitetura"
+    ],
+    [
+     "Tabuleiro estanque com saída Ø50, sensores de fuga e eletroválvula geral [por cotar, não incluído no total]",
+     "vg",
+     1,
+     0,
+     "aquário §5"
+    ],
+    [
+     "Água Ø16 com corte e antirretorno, e esgoto Ø50 sifonado, a partir da lavandaria [por cotar, não incluído no total]",
+     "vg",
+     1,
+     0,
+     "aquário §5"
+    ],
+    [
+     "Circuito 3G2,5 com C16 e diferencial 30 mA tipo A, quatro tomadas IP44 [por cotar, não incluído no total]",
+     "vg",
+     1,
+     0,
+     "aquário §4"
+    ],
+    [
+     "Placa hidrófuga e barreira de vapor na parede y = 4,6, desvio do piso radiante e da boca I04 [por cotar, não incluído no total]",
+     "vg",
+     1,
+     0,
+     "aquário §2 e §3"
+    ]
+   ]
+  ]
+ ],
+ "F2": [
+  [
+   "Piscina 10×4 m em betão armado, eletrólise, cobertura de segurança, dreno e válvula de alívio",
+   "vg",
+   1,
+   48000
+  ],
+  [
+   "Canil: abrigo isolado de 6 m² e parque vedado de 70 m²",
+   "vg",
+   1,
+   9000
+  ],
+  [
+   "Pomar: 18 árvores plantadas",
+   "un",
+   18,
+   115
+  ],
+  [
+   "Latada de 14 m, com kiwi amarelo",
+   "vg",
+   1,
+   2200
+  ],
+  [
+   "Canteiros elevados 1,2×5,0 m",
+   "un",
+   7,
+   380
+  ],
+  [
+   "Estufa 40,5 m²",
+   "m²",
+   40.5,
+   145
+  ],
+  [
+   "Rega gota-a-gota com programador",
+   "vg",
+   1,
+   3200
+  ],
+  [
+   "Arrumos de jardim e compostores",
+   "vg",
+   1,
+   1800
+  ],
+  [
+   "Vedação da piscina, 1,20 m, com portão de fecho automático (preço estimado)",
+   "m",
+   42,
+   95
+  ],
+  [
+   "Galinheiro para 6 galinhas: casota de 3 m² com ninhos e poleiros, parque de 46 m² com rede de 1,80 m enterrada 0,30 m e rede por cima (preço estimado)",
+   "vg",
+   1,
+   2600
+  ]
+ ]
+}

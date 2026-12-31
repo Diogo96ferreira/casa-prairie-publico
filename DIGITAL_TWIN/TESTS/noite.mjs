@@ -1,0 +1,7 @@
+// Casa à noite com tudo aceso: node TESTS/noite.mjs <prefixo> [parte/total]
+import { abre } from './base.mjs'; const { p, nav, foto, fim } = await abre(), pre = process.argv[2] ?? 'nt', [k, n] = (process.argv[3] ?? '0/1').split('/').map(Number)
+await nav('Visita Virtual'); await p.waitForFunction(() => window.__visita?.S?.pronto, null, { timeout: 90000 }); await p.waitForTimeout(2000)
+await p.getByRole('button', { name: 'Noite', exact: true }).click(); await p.waitForTimeout(600); await p.getByRole('button', { name: 'Acender tudo' }).click(); await p.waitForTimeout(2500); await p.keyboard.press('h')
+const V = { corredor: [13.5, .3, 0, 13.5, 4.6, 1.3], cozinha: [2.7, 4.2, 0, 0, -1.2, 1.1], cozinha2: [.3, -.9, 0, 2, 4.4, 1.2], hall: [12.2, 3.1, 0, 6.4, -1.4, 1.5], hall2: [6.1, 3.1, 0, 12, -.8, 1.6], sala: [12.2, 7.9, 0, 7, 4.4, 1.8], sala2: [6.0, 3.7, 0, 11.2, 7.2, 1.5], jantar: [5.2, 4.9, 0, 0, 7.2, 1.2], suite: [16.6, 4.7, 3, 12.8, 6.8, 1.2], quarto2: [2.9, 3.9, 3, .2, .6, 1.2], corredor1: [4.3, 5.2, 3, 4.3, 1.5, 1.4], passadico: [12.2, 2.4, 3, 6, 2.2, 1.3], escritorio: [15.7, 8, 0, 15, 4.9, 1.3], garagem: [-1, -8.4, 0, 4, -.5, 1.2], is_rc: [14.6, .9, 0, 16.8, 1.7, 1.2], closet: [13.4, 3.8, 3, 13.6, .2, 1.4] }
+for (const [i, [q, v]] of Object.entries(V).entries()) { if (i % n !== k) continue; await p.evaluate(v => __visita.poe(...v), v); await p.waitForTimeout(700); await foto(`${pre}_${q}`) }
+await fim()

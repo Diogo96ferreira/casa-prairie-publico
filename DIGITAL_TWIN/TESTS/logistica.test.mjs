@@ -1,0 +1,16 @@
+/* Logística: estaleiro de exemplo e cada equipamento novo entram sem sobreposições; na casa pronta, a horta conta como obstáculo. uso: node logistica.test.mjs [pasta de imagens] */
+import { createRequire } from 'node:module'; import path from 'node:path'; import { fileURLToPath } from 'node:url'
+const A = path.dirname(fileURLToPath(import.meta.url)), { chromium } = createRequire(path.join(A, '../APPLICATION/package.json'))('playwright-core'), S = process.argv[2] ?? path.join(A, '../SCREENSHOTS')
+const b = await chromium.launch({ channel: 'chrome', headless: true, args: ['--use-angle=d3d11', '--enable-gpu', '--ignore-gpu-blocklist'] }), p = await (await b.newContext({ viewport: { width: 1600, height: 900 } })).newPage(), er = []; let mau = 0
+p.on('pageerror', e => er.push(e.message)); p.on('console', m => m.type() === 'error' && er.push(m.text())); const ok = (n, v, x = '') => { console.log(v ? 'ok  ' : 'FALHA', n, x); if (!v) mau++ }
+await p.goto((process.env.BASE ?? 'http://127.0.0.1:5200/')); await p.getByRole('button', { name: 'Ver o projeto' }).click(); await p.waitForTimeout(2000); const P = p.locator('.painel'), nav = n => p.locator('nav').getByRole('button', { name: n, exact: true }).click(), bt = n => P.getByRole('button', { name: n, exact: true }), rever = () => P.getByText('· rever').count()
+const cam = async (a, c) => { await p.evaluate(([a, c]) => { const k = window.__bim.ctl; k.setLookAt(a[0], a[2], a[1], c[0], c[2], c[1], false); k.update(1) }, [a, c]); await p.mouse.move(600 + Math.random() * 9, 500); await p.waitForTimeout(700) }, foto = n => p.screenshot({ path: `${S}/log_${n}.png` })
+await nav('Logística de Obra'); await p.waitForTimeout(800); await bt('Colocar estaleiro de exemplo').click(); await p.waitForTimeout(500)
+for (const f of ['Estrutura', 'Fachada']) { await bt(f).click(); await p.waitForTimeout(500); ok('exemplo sem conflitos: ' + f, await rever() === 0) }
+await cam([34, -30, 20], [13, -5, 0]); await foto('norte'); await bt('Estrutura').click(); await cam([36, 24, 20], [12, -2, 0]); await foto('nascente')
+await bt('Casa pronta').click(); await p.waitForTimeout(500); ok('casa pronta: só o andaime choca, com a pérgola', await P.getByText('· rever').count() === 1); await cam([40, 22, 18], [16, -3, 0]); await foto('pronta')
+for (const n of ['Camião de entrega', 'Autobomba de betão', 'Escavadora', 'Grua-torre', 'Zona de armazenamento', 'Contentor de estaleiro']) { await bt(n).first().click(); await p.waitForTimeout(400); ok('entra em lugar livre: ' + n, await P.getByText(/^(Sobreposto|Fora do lote|Tapa)/).count() === 0) }
+await cam([40, 22, 24], [14, -3, 0]); await foto('cheia')
+const x = P.getByLabel('x', { exact: true }), y = P.getByLabel('y', { exact: true }); await x.fill('27'); await x.press('Enter'); await y.fill('3'); await y.press('Enter'); await p.waitForTimeout(400); ok('em cima da horta avisa', await P.getByText(/Sobreposto a: .*canteiros/i).count() === 1)
+await nav('Especialidades'); await p.waitForTimeout(1500); ok('nome do ventiloconvector', await p.getByText('Ventiloconvector da sala').count() === 1); await cam([6, 14, 6], [11, 3, 1]); await foto('equipamentos')
+ok('sem erros de consola', !er.length, er[0] ?? ''); console.log(mau ? mau + ' falhas' : 'tudo certo'); await b.close(); process.exit(mau ? 1 : 0)

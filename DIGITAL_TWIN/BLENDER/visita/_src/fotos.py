@@ -1,0 +1,8 @@
+"""modo foto: panoramas de 360° em Cycles nos mesmos pontos da visita"""
+import bpy, sys, os, math
+A = sys.argv[sys.argv.index('--')+1:]; P3 = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sc = bpy.context.scene
+P = dict(entrada=((8.8, -1.85, 1.6), 1.0), sala=((5.95, 4.0, 1.6), .7), cozinha=((-.55, 3.95, 1.6), .8), jantar=((5.2, 7.7, 1.6), .8), suite=((16.35, 7.75, 4.6), .8), passadico=((6.05, 2.5, 4.6), 1.1), piscina=((1.8, 20.6, 1.45), .1), aerea=((27, 27, 17), .2))
+pr = bpy.context.preferences.addons['cycles'].preferences; pr.compute_device_type = 'OPTIX'; pr.get_devices(); [setattr(d, 'use', d.type == 'OPTIX') for d in pr.devices]; sc.render.engine = 'CYCLES'; cy = sc.cycles; cy.device = 'GPU'; cy.samples = int(os.environ.get('SPP', 192)); cy.use_adaptive_sampling = True; cy.adaptive_threshold = .015; cy.use_denoising = True; cy.denoiser = 'OPENIMAGEDENOISE'; cy.denoising_use_gpu = True
+W = int(os.environ.get('LARG', 8192)); d = bpy.data.cameras.new('foto'); d.type = 'PANO'; d.panorama_type = 'EQUIRECTANGULAR'; d.clip_start = .02; d.clip_end = 3000; o = bpy.data.objects.new('foto', d); sc.collection.objects.link(o); sc.camera = o; o.rotation_euler = (math.pi/2, 0, -math.pi/2); r = sc.render; r.resolution_x, r.resolution_y, r.resolution_percentage = W, W//2, 100; r.image_settings.file_format = 'JPEG'; r.image_settings.quality = 90
+for n in A:
+    (x, y, z), e = P[n]; o.location = (x, -y, z); v = sc.view_settings; v.exposure = e; v.use_white_balance = True; v.white_balance_temperature, v.white_balance_tint = (5900, -14) if n in ('piscina', 'aerea') else (4700, -14); r.filepath = os.path.join(P3, 'web', 'foto', n+'.jpg'); bpy.ops.render.render(write_still=True); print('FOTO', n, flush=True)

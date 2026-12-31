@@ -1,0 +1,114 @@
+# Mapa de materiais
+
+Gerado por `SCRIPTS/11_documentos.py`; não editar à mão.
+
+## Materiais do modelo BIM
+
+| Código | Material | Elementos |
+|---|---|---|
+| betao | Betão armado C30/37 | 50 |
+| betao_limpo | Betão de limpeza C12/15 | 3 |
+| betao_liso | Betonilha afagada | 2 |
+| betonilha | Betonilha | 20 |
+| xps | XPS 300 kPa | 3 |
+| eps | EPS grafite | 25 |
+| membrana | Membrana impermeável / subtelha | 12 |
+| barreira | Barreira de vapor | 16 |
+| la | Lã mineral | 69 |
+| osb | OSB/3 | 30 |
+| gesso | Gesso cartonado pintado | 79 |
+| forro | Ripado de cedro | 7 |
+| tijolo | Plaqueta de tijolo romano | 11 |
+| reboco | Reboco acrílico cor areia | 6 |
+| lsf | Aço enformado S350GD+Z275 | 168 |
+| aco | Aço laminado S355 | 33 |
+| zinco | Chapa agrafada antracite | 11 |
+| pedra | Betão revestido a pedra | 37 |
+| pedra_clara | Pedra natural | 10 |
+| travertino | Travertino | 2 |
+| carvalho | Carvalho | 111 |
+| gres | Grés porcelânico | 6 |
+| caixilho | Alumínio lacado escuro | 17 |
+| vidro | Vidro duplo 6+16Ar+44.2 | 23 |
+| preto | Metal lacado preto | 102 |
+| tela | Tela exterior | 5 |
+| louca | Loiça sanitária | 15 |
+| luminaria | Luminária | 28 |
+| pv | Módulo fotovoltaico | 1 |
+| cubo | Cubo de granito | 1 |
+| deck | Deck | 3 |
+| piscina | Piscina | 3 |
+| agua | Água | 1 |
+| madeira_ext | Madeira exterior | 32 |
+| estufa | Estrutura da estufa | 4 |
+| tecido | Tecido | 257 |
+| couro | Couro | 3 |
+| tapete | Tapete de juta | 6 |
+| planta | Vegetação | 21 |
+| courete | Courete | 8 |
+| ilum | Iluminação | 246 |
+| tomada | Tomadas e força | 181 |
+| quadros | Quadros e cabos principais | 6 |
+| terra | Terra e equipotencial | 1 |
+| fv | Fotovoltaico | 1 |
+| dados | Dados e segurança | 150 |
+| dorsal | Dorsal de dados | 5 |
+| agua_fria | Água fria | 40 |
+| agua_quente | Água quente | 12 |
+| retorno | Retorno de AQS | 1 |
+| esgoto | Esgoto doméstico | 55 |
+| pluvial | Pluviais | 26 |
+| vmc_ins | VMC insuflação | 23 |
+| vmc_ext | VMC extração | 23 |
+| vmc_ar | Ar novo e rejeição | 2 |
+| avac | Climatização e AQS | 18 |
+| radiante | Piso radiante | 19 |
+
+## Acabamentos e alternativas
+
+A primeira opção de cada grupo é a do projeto. As outras são **propostas** desta plataforma; os preços na aplicação são estimativas.
+
+| Zona | Acabamento | Artigo do orçamento | Projeto | Alternativas |
+|---|---|---|---|---|
+| Fachada | Rés do chão e garagem | 4.2 | Tijolo romano vermelho | Tijolo romano areia; Tijolo romano castanho; Tijolo romano cinza-escuro; Tijolo romano branco; Tijolo caiado; Tijolo de calcário; Tijolo burro antigo; Tijolo laranja; Tijolo ocre; Tijolo grafite; Tijolo preto; Pedra em lascas; Pedra irregular; Granito rústico; Pedra amarela; Granito em blocos; Xisto; Ardósia multicor; Madeira queimada; Tábuas envelhecidas; Tábuas de madeira avermelhada; Tábuas brancas; Betão aparente; Betão canelado; Reboco branco |
+| Fachada | Piso 1 | 4.3 | Reboco cor de areia | Reboco branco-cal; Reboco creme; Reboco cinza-pedra; Reboco greige; Reboco ocre; Reboco terracota; Reboco verde-salva; Reboco antracite; Cal à talocha; Madeira queimada; Tábuas envelhecidas; Tábuas de madeira avermelhada; Tábuas brancas; Tijolo caiado; Tijolo de calcário; Tijolo burro antigo; Tijolo laranja; Tijolo ocre; Tijolo grafite; Tijolo preto; Betão canelado |
+| Fachada | Forro dos beirados | 6.5 | Ripado de madeira | Madeira clara; Madeira escurecida; Madeira acinzentada; Madeira queimada; Lambrim branco; Placa lisa branca; Chapa antracite |
+| Fachada | Caixilharia | sem artigo próprio | Alumínio lacado preto | Lacado antracite; Lacado branco; Lacado cinza-claro; Lacado castanho; Lacado verde-escuro; Lacado azul-petróleo; Lacado bordéus; Anodizado bronze; Anodizado natural; Anodizado champanhe |
+| Fachada | Cobertura | 6.4 | Chapa agrafada antracite | Chapa preta; Chapa cinza-claro; Chapa castanha; Chapa verde-escura; Chapa cor de barro; Zinco natural; Zinco pré-patinado preto; Cobre; Cobre patinado; Alumínio natural |
+| Fachada | Guardas e corrimãos | 7.8 | Aço lacado a preto | Lacado branco; Lacado greige; Lacado antracite; Lacado verde-floresta; Lacado bordéus; Aço inoxidável escovado; Latão envelhecido; Bronze |
+| Fachada | Porta da rua e portão da garagem | 7.6 | Carvalho-mel | Nogueira americana; Carvalho cinza; Carvalho fumado; Carvalho tingido de preto; Teca; Mogno sapele; Lacado branco; Lacado creme; Lacado greige; Lacado cinza-claro; Lacado antracite; Lacado preto; Lacado verde-salva; Lacado verde-floresta; Lacado azul-petróleo; Lacado azul-marinho; Lacado barro; Lacado bordéus; Lacado rosa-velho |
+| Fachada | Peitoris e capeamentos | 4.5 | Travertino | Mármore branco de Estremoz; Lioz; Calcário Moleanos; Granito cinza; Granito amarelo; Granito preto; Ardósia; Basalto; Chapa lacada preta; Chapa lacada branca |
+| Pavimentos | Soalho | 8.2 | Carvalho natural | Carvalho claro; Carvalho escuro; Régua larga de carvalho claro; Régua larga de carvalho cinza; Régua larga fumada; Régua larga preta; Régua larga de nogueira; Régua larga de teca; Espinha de carvalho; Espinha de carvalho claro; Espinha cinza; Espinha de nogueira; Soalho rústico; Soalho recuperado; Pinho; Mármore Calacatta, placas 60×120; Mármore de Estremoz, placas 60×120; Mármore preto Marquina, placas 60×120; Mármore verde, placas 60×120; Mármore Emperador, placas 60×120; Calcário Moleanos, placas 60×120; Granito cinza, placas 60×120; Ardósia, placas 60×120; Basalto, placas 60×120; Terrazzo, placas 60×120; Travertino, placas 60×120; Travertino prateado, placas 60×120; Tijoleira de barro; Hexagonal claro; Xadrez em pedra; Grés com aspeto de pedra; Microcimento areia; Microcimento cinza; Microcimento branco; Microcimento antracite; Microcimento terracota; Grés claro |
+| Pavimentos | Cozinha, despensa e casas de banho | 8.3 | Grés claro 60×120 | Grés escuro; Grés areia; Tijoleira de barro; Hexagonal claro; Xadrez em pedra; Grés com aspeto de pedra; Mármore Calacatta, placas 60×120; Mármore de Estremoz, placas 60×120; Mármore preto Marquina, placas 60×120; Mármore verde, placas 60×120; Mármore Emperador, placas 60×120; Calcário Moleanos, placas 60×120; Granito cinza, placas 60×120; Ardósia, placas 60×120; Basalto, placas 60×120; Terrazzo, placas 60×120; Travertino, placas 60×120; Travertino prateado, placas 60×120; Azulejo de padrão azul; Azulejo de padrão verde; Azulejo de padrão ocre; Microcimento areia; Microcimento cinza; Microcimento branco; Microcimento antracite; Microcimento terracota; Régua larga de carvalho claro; Régua larga de nogueira; Espinha de carvalho |
+| Pavimentos | Garagem | 8.5 | Betão afagado | Epóxi cinza; Epóxi antracite; Epóxi verde; Epóxi cor de barro; Tijoleira de barro; Grés com aspeto de pedra; Microcimento areia; Microcimento cinza; Microcimento branco; Microcimento antracite; Microcimento terracota; Cubo de betão |
+| Pavimentos | Soleiras e base da lareira | 9.10 | Travertino | Mármore Calacatta; Mármore branco de Estremoz; Mármore rosa português; Mármore preto Marquina; Mármore verde; Mármore Emperador castanho; Lioz; Calcário Moleanos; Travertino prateado; Travertino noz; Granito cinza; Granito amarelo; Granito preto; Ardósia; Basalto; Quartzo compacto branco; Quartzo compacto cinza; Terrazzo claro; Terrazzo escuro |
+| Interior | Paredes | sem artigo próprio | Tinta branco-quente | Tinta branco-neve; Tinta areia; Tinta linho; Tinta greige; Tinta taupe; Tinta cinza-claro; Tinta cinza-médio; Tinta antracite; Tinta verde-salva; Tinta verde-oliva; Tinta verde-floresta; Tinta azul-névoa; Tinta azul-petróleo; Tinta azul-marinho; Tinta barro claro; Tinta terracota; Tinta ocre; Tinta amarelo-manteiga; Tinta rosa-pó; Tinta bordéus; Estuque fino branco; Cal à talocha; Cal areia; Cal barro; Cal verde-salva; Microcimento areia; Microcimento cinza; Microcimento branco; Microcimento antracite; Microcimento terracota; Betão aparente; Papel de linho cru; Papel de linho verde; Papel de linho azul; Papel de linho grafite; Papel de fibra natural; Lambrim branco; Ripado de carvalho; Ripado de carvalho claro; Ripado de nogueira; Ripado preto; Tijolo caiado; Tijolo de calcário; Tijolo burro antigo; Tijolo laranja; Tijolo ocre; Tijolo grafite; Tijolo preto; Pedra em lascas; Pedra irregular; Granito rústico; Pedra amarela; Granito em blocos; Xisto; Ardósia multicor; Mármore Calacatta, placas 60×120; Mármore de Estremoz, placas 60×120; Mármore preto Marquina, placas 60×120; Mármore verde, placas 60×120; Mármore Emperador, placas 60×120; Calcário Moleanos, placas 60×120; Granito cinza, placas 60×120; Ardósia, placas 60×120; Basalto, placas 60×120; Terrazzo, placas 60×120; Travertino, placas 60×120; Travertino prateado, placas 60×120; Zellige branco; Zellige areia; Zellige terracota; Zellige verde; Zellige azul; Zellige preto; Azulejo metro branco; Azulejo metro verde; Palito branco; Palito verde; Palito rosa; Azulejo de padrão azul; Azulejo de padrão verde; Azulejo de padrão ocre |
+| Interior | Paredes das casas de banho | 8.4 | Cerâmico do projeto | Zellige branco; Zellige areia; Zellige terracota; Zellige verde; Zellige azul; Zellige preto; Azulejo metro branco; Azulejo metro verde; Palito branco; Palito verde; Palito rosa; Azulejo de padrão azul; Azulejo de padrão verde; Azulejo de padrão ocre; Mármore Calacatta, placas 60×120; Mármore de Estremoz, placas 60×120; Mármore preto Marquina, placas 60×120; Mármore verde, placas 60×120; Mármore Emperador, placas 60×120; Calcário Moleanos, placas 60×120; Granito cinza, placas 60×120; Ardósia, placas 60×120; Basalto, placas 60×120; Terrazzo, placas 60×120; Travertino, placas 60×120; Travertino prateado, placas 60×120; Microcimento areia; Microcimento cinza; Microcimento branco; Microcimento antracite; Microcimento terracota; Tinta branco-neve; Tinta areia; Tinta antracite; Tinta verde-salva; Tinta azul-névoa; Tinta barro claro |
+| Interior | Tetos lisos | sem artigo próprio | Tinta branca | Tinta branco-neve; Tinta areia; Tinta linho; Tinta greige; Tinta antracite; Tinta verde-salva; Tinta azul-névoa; Tinta barro claro; Cal à talocha; Microcimento cinza; Ripado de carvalho; Ripado de carvalho claro; Ripado de nogueira; Ripado preto; Lambrim branco |
+| Interior | Tetos de madeira | sem artigo próprio | Ripado de madeira | Madeira clara; Madeira escura; Ripado de carvalho; Ripado de carvalho claro; Ripado de nogueira; Ripado preto; Lambrim branco; Nogueira americana; Carvalho branqueado; Carvalho cinza; Teca; Bambu; Teto liso pintado |
+| Interior | Painéis e frisos de madeira | sem artigo próprio | Carvalho-mel | Nogueira americana; Nogueira fumada; Carvalho branqueado; Carvalho cinza; Carvalho fumado; Carvalho tingido de preto; Teca; Cerejeira; Ácer; Bambu; Oliveira; Mogno sapele; Ulmo; Pau-santo; Mogno escuro; Lacado branco; Lacado creme; Lacado greige; Lacado cinza-claro; Lacado antracite; Lacado preto; Lacado verde-salva; Lacado verde-floresta; Lacado azul-petróleo; Lacado azul-marinho; Lacado barro; Lacado bordéus; Lacado rosa-velho; Ripado de carvalho; Ripado de carvalho claro; Ripado de nogueira; Ripado preto; Mármore Calacatta, placas 60×120; Mármore de Estremoz, placas 60×120; Mármore preto Marquina, placas 60×120; Mármore verde, placas 60×120; Mármore Emperador, placas 60×120; Calcário Moleanos, placas 60×120; Granito cinza, placas 60×120; Ardósia, placas 60×120; Basalto, placas 60×120; Terrazzo, placas 60×120; Travertino, placas 60×120; Travertino prateado, placas 60×120; Microcimento areia; Microcimento cinza; Microcimento branco; Microcimento antracite; Microcimento terracota; Tijolo caiado; Tijolo de calcário; Tijolo burro antigo; Tijolo laranja; Tijolo ocre; Tijolo grafite; Tijolo preto |
+| Interior | Portas interiores | 9.15 | Carvalho-mel | Nogueira americana; Nogueira fumada; Carvalho branqueado; Carvalho cinza; Carvalho fumado; Carvalho tingido de preto; Teca; Cerejeira; Ácer; Bambu; Oliveira; Mogno sapele; Ulmo; Pau-santo; Mogno escuro; Lacado branco; Lacado creme; Lacado greige; Lacado cinza-claro; Lacado antracite; Lacado preto; Lacado verde-salva; Lacado verde-floresta; Lacado azul-petróleo; Lacado azul-marinho; Lacado barro; Lacado bordéus; Lacado rosa-velho |
+| Interior | Rodapés | 8.7 | Carvalho-mel | Nogueira americana; Nogueira fumada; Carvalho branqueado; Carvalho cinza; Carvalho fumado; Carvalho tingido de preto; Teca; Cerejeira; Ácer; Bambu; Oliveira; Mogno sapele; Ulmo; Pau-santo; Mogno escuro; Lacado branco; Lacado creme; Lacado greige; Lacado cinza-claro; Lacado antracite; Lacado preto; Lacado verde-salva; Lacado verde-floresta; Lacado azul-petróleo; Lacado azul-marinho; Lacado barro; Lacado bordéus; Lacado rosa-velho |
+| Interior | Escada | 3.26 | Carvalho-mel | Nogueira americana; Nogueira fumada; Carvalho branqueado; Carvalho cinza; Carvalho fumado; Carvalho tingido de preto; Teca; Cerejeira; Ácer; Bambu; Oliveira; Mogno sapele; Ulmo; Pau-santo; Mogno escuro; Lacado branco; Lacado greige; Lacado antracite; Lacado preto; Mármore branco de Estremoz; Calcário Moleanos; Granito cinza; Ardósia; Terrazzo claro |
+| Interior | Bloco da lareira | 9.9 | Tijolo romano vermelho | Tijolo romano branco; Tijolo romano cinza-escuro; Tijolo caiado; Tijolo de calcário; Tijolo burro antigo; Tijolo laranja; Tijolo ocre; Tijolo grafite; Tijolo preto; Pedra em lascas; Pedra irregular; Granito rústico; Pedra amarela; Granito em blocos; Xisto; Ardósia multicor; Mármore Calacatta, placas 60×120; Mármore de Estremoz, placas 60×120; Mármore preto Marquina, placas 60×120; Mármore verde, placas 60×120; Mármore Emperador, placas 60×120; Calcário Moleanos, placas 60×120; Granito cinza, placas 60×120; Ardósia, placas 60×120; Basalto, placas 60×120; Terrazzo, placas 60×120; Travertino, placas 60×120; Travertino prateado, placas 60×120; Microcimento areia; Microcimento cinza; Microcimento branco; Microcimento antracite; Microcimento terracota; Mármore Calacatta em chapa; Mármore Marquina em chapa; Travertino noz em chapa; Chapa de aço corten; Chapa de aço escurecido |
+| Cozinha | Frentes dos armários | 9.13 | Carvalho-mel | Nogueira americana; Nogueira fumada; Carvalho branqueado; Carvalho cinza; Carvalho fumado; Carvalho tingido de preto; Teca; Cerejeira; Ácer; Bambu; Oliveira; Mogno sapele; Ulmo; Pau-santo; Mogno escuro; Lacado branco; Lacado creme; Lacado greige; Lacado cinza-claro; Lacado antracite; Lacado preto; Lacado verde-salva; Lacado verde-floresta; Lacado azul-petróleo; Lacado azul-marinho; Lacado barro; Lacado bordéus; Lacado rosa-velho; Lacado brilhante branco; Lacado brilhante creme; Lacado brilhante antracite; Lacado brilhante preto |
+| Cozinha | Bancada e ilha | 9.13 | Travertino | Mármore Calacatta; Mármore branco de Estremoz; Mármore rosa português; Mármore preto Marquina; Mármore verde; Mármore Emperador castanho; Lioz; Calcário Moleanos; Travertino prateado; Travertino noz; Granito cinza; Granito amarelo; Granito preto; Ardósia; Basalto; Quartzo compacto branco; Quartzo compacto cinza; Terrazzo claro; Terrazzo escuro; Microcimento areia; Microcimento cinza; Microcimento branco; Microcimento antracite; Microcimento terracota; Nogueira americana maciça; Teca maciça; Bambu maciça; Oliveira maciça; Aço inoxidável |
+| Casas de banho | Tampos dos lavatórios | sem artigo próprio | Travertino | Mármore Calacatta; Mármore branco de Estremoz; Mármore rosa português; Mármore preto Marquina; Mármore verde; Mármore Emperador castanho; Lioz; Calcário Moleanos; Travertino prateado; Travertino noz; Granito cinza; Granito amarelo; Granito preto; Ardósia; Basalto; Quartzo compacto branco; Quartzo compacto cinza; Terrazzo claro; Terrazzo escuro; Microcimento areia; Microcimento cinza; Microcimento branco; Microcimento antracite; Microcimento terracota |
+| Casas de banho | Móveis dos lavatórios | sem artigo próprio | Carvalho | Nogueira americana; Nogueira fumada; Carvalho branqueado; Carvalho cinza; Carvalho fumado; Carvalho tingido de preto; Teca; Cerejeira; Ácer; Bambu; Oliveira; Mogno sapele; Ulmo; Pau-santo; Mogno escuro; Lacado branco; Lacado creme; Lacado greige; Lacado cinza-claro; Lacado antracite; Lacado preto; Lacado verde-salva; Lacado verde-floresta; Lacado azul-petróleo; Lacado azul-marinho; Lacado barro; Lacado bordéus; Lacado rosa-velho |
+| Casas de banho | Torneiras e ferragens | sem artigo próprio | Latão escovado | Cromado; Inox escovado; Níquel escovado; Preto mate; Grafite; Bronze envelhecido; Cobre; Dourado polido |
+| Casas de banho | Louças | sem artigo próprio | Branco | Branco mate; Creme mate; Cinza mate; Verde-salva mate; Barro mate; Preto mate |
+| Roupeiros | Roupeiros e closet | 9.14 | Carvalho | Nogueira americana; Nogueira fumada; Carvalho branqueado; Carvalho cinza; Carvalho fumado; Carvalho tingido de preto; Teca; Cerejeira; Ácer; Bambu; Oliveira; Mogno sapele; Ulmo; Pau-santo; Mogno escuro; Lacado branco; Lacado creme; Lacado greige; Lacado cinza-claro; Lacado antracite; Lacado preto; Lacado verde-salva; Lacado verde-floresta; Lacado azul-petróleo; Lacado azul-marinho; Lacado barro; Lacado bordéus; Lacado rosa-velho; Forrado a linho |
+| Roupeiros | Móvel do aquário | sem artigo próprio | Carvalho | Nogueira americana; Nogueira fumada; Carvalho branqueado; Carvalho cinza; Carvalho fumado; Carvalho tingido de preto; Teca; Cerejeira; Ácer; Bambu; Oliveira; Mogno sapele; Ulmo; Pau-santo; Mogno escuro; Lacado branco; Lacado creme; Lacado greige; Lacado cinza-claro; Lacado antracite; Lacado preto; Lacado verde-salva; Lacado verde-floresta; Lacado azul-petróleo; Lacado azul-marinho; Lacado barro; Lacado bordéus; Lacado rosa-velho |
+| Mobiliário | Madeira dos móveis | sem artigo próprio | Carvalho | Nogueira americana; Nogueira fumada; Carvalho branqueado; Carvalho cinza; Carvalho fumado; Carvalho tingido de preto; Teca; Cerejeira; Ácer; Bambu; Oliveira; Mogno sapele; Ulmo; Pau-santo; Mogno escuro; Lacado branco; Lacado creme; Lacado greige; Lacado preto; Lacado verde-floresta; Lacado azul-petróleo |
+| Mobiliário | Sofás da sala | sem artigo próprio | Linho cru | Linho cru; Linho areia; Linho cinza; Linho grafite; Linho verde-azeitona; Linho verde-floresta; Linho azul-petróleo; Linho terracota; Linho mostarda; Linho bordéus; Veludo cru; Veludo areia; Veludo cinza; Veludo grafite; Veludo verde-azeitona; Veludo verde-floresta; Veludo azul-petróleo; Veludo terracota; Veludo mostarda; Veludo bordéus; Bouclé cru; Bouclé areia; Bouclé cinza; Bouclé grafite; Bouclé verde-azeitona; Bouclé terracota; Bombazine areia; Bombazine grafite; Bombazine verde-azeitona; Bombazine azul-petróleo; Bombazine terracota; Bombazine mostarda; Pele conhaque; Pele chocolate; Pele preta; Pele creme; Lã em xadrez |
+| Mobiliário | Sofá da televisão e sofá-cama | sem artigo próprio | Linho areia | Linho cru; Linho areia; Linho cinza; Linho grafite; Linho verde-azeitona; Linho verde-floresta; Linho azul-petróleo; Linho terracota; Linho mostarda; Linho bordéus; Veludo cru; Veludo areia; Veludo cinza; Veludo grafite; Veludo verde-azeitona; Veludo verde-floresta; Veludo azul-petróleo; Veludo terracota; Veludo mostarda; Veludo bordéus; Bouclé cru; Bouclé areia; Bouclé cinza; Bouclé grafite; Bouclé verde-azeitona; Bouclé terracota; Bombazine areia; Bombazine grafite; Bombazine verde-azeitona; Bombazine azul-petróleo; Bombazine terracota; Bombazine mostarda; Pele conhaque; Pele chocolate; Pele preta; Pele creme; Lã em xadrez |
+| Mobiliário | Assentos das cadeiras | sem artigo próprio | Pele natural | Linho cru; Linho areia; Linho cinza; Linho grafite; Linho verde-azeitona; Linho verde-floresta; Linho azul-petróleo; Linho terracota; Linho mostarda; Linho bordéus; Veludo cru; Veludo areia; Veludo cinza; Veludo grafite; Veludo verde-azeitona; Veludo verde-floresta; Veludo azul-petróleo; Veludo terracota; Veludo mostarda; Veludo bordéus; Bouclé cru; Bouclé areia; Bouclé cinza; Bouclé grafite; Bouclé verde-azeitona; Bouclé terracota; Bombazine areia; Bombazine grafite; Bombazine verde-azeitona; Bombazine azul-petróleo; Bombazine terracota; Bombazine mostarda; Pele conhaque; Pele chocolate; Pele preta; Pele creme; Lã em xadrez |
+| Mobiliário | Tapetes | sem artigo próprio | Lã clara | Lã areia; Lã cinza; Lã grafite; Lã barro; Lã verde-azeitona; Lã azul; Lã bordéus; Lã ocre; Juta; Sisal; Lã em xadrez; Pelo alto cru |
+| Mobiliário | Cortinas | sem artigo próprio | Linho leve cru | Linho branco; Linho areia; Linho cinza; Linho verde-azeitona; Linho barro; Linho azul; Linho grafite |
+| Exterior | Terraço | 17.3 | Deck de madeira | Deck de compósito cinza; Deck de compósito castanho; Pinho termotratado; Ipê; Teca; Mármore Calacatta, placas 60×120; Mármore de Estremoz, placas 60×120; Mármore preto Marquina, placas 60×120; Mármore verde, placas 60×120; Mármore Emperador, placas 60×120; Calcário Moleanos, placas 60×120; Granito cinza, placas 60×120; Ardósia, placas 60×120; Basalto, placas 60×120; Terrazzo, placas 60×120; Travertino, placas 60×120; Travertino prateado, placas 60×120; Tijoleira de barro; Hexagonal claro; Xadrez em pedra; Grés com aspeto de pedra; Microcimento exterior areia |
+| Exterior | Pátio e percursos | sem artigo próprio | Lajeta clara | Lajeta escura; Lajeta areia; Mármore Calacatta, placas 60×120; Mármore de Estremoz, placas 60×120; Mármore preto Marquina, placas 60×120; Mármore verde, placas 60×120; Mármore Emperador, placas 60×120; Calcário Moleanos, placas 60×120; Granito cinza, placas 60×120; Ardósia, placas 60×120; Basalto, placas 60×120; Terrazzo, placas 60×120; Travertino, placas 60×120; Travertino prateado, placas 60×120; Calçada de granito; Cubo pequeno; Bloco de betão; Hexagonal de betão; Tijoleira de barro; Seixo lavado; Betão escovado |
+| Exterior | Acesso dos carros | 17.2 | Como no projeto | Calçada de granito; Cubo pequeno; Bloco de betão; Hexagonal de betão; Seixo lavado; Betuminoso; Betão escovado |
+| Exterior | Muros | 1.10 | Pedra em blocos | Pedra em lascas; Pedra irregular; Granito rústico; Pedra amarela; Granito em blocos; Xisto; Ardósia multicor; Tijolo caiado; Tijolo de calcário; Tijolo burro antigo; Tijolo laranja; Tijolo ocre; Tijolo grafite; Tijolo preto; Betão aparente; Betão canelado; Reboco branco; Reboco areia |
+| Exterior | Interior da piscina | sem artigo próprio | Revestimento azul-claro | Pastilha azul; Pastilha verde; Pastilha branca; Pastilha escura; Microcimento areia; Microcimento cinza; Calcário Moleanos, placas 60×120; Granito cinza, placas 60×120; Ardósia, placas 60×120; Basalto, placas 60×120; Tela armada areia; Tela armada cinza; Tela armada branca |
+| Exterior | Bordo da piscina e degraus | sem artigo próprio | Travertino | Mármore branco de Estremoz; Lioz; Calcário Moleanos; Travertino prateado; Travertino noz; Granito cinza; Granito amarelo; Granito preto; Ardósia; Basalto |
+| Exterior | Canteiros, arrumos e portões | sem artigo próprio | Cedro natural | Madeira escurecida; Madeira envelhecida; Madeira queimada; Pintado branco; Pintado greige; Pintado antracite; Pintado verde-floresta; Pintado azul-petróleo |

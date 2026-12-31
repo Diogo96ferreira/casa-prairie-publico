@@ -1,0 +1,312 @@
+[
+ {
+  "plano": "01",
+  "nome": "Aproximação aérea",
+  "dist_min_m": null,
+  "fotograma": 0,
+  "objeto": "",
+  "travessias": [],
+  "vel_max_ms": 5.51,
+  "ok": true
+ },
+ {
+  "plano": "02",
+  "nome": "Fachada sul e piscina",
+  "dist_min_m": null,
+  "fotograma": 0,
+  "objeto": "",
+  "travessias": [],
+  "vel_max_ms": 2.86,
+  "ok": true
+ },
+ {
+  "plano": "03",
+  "nome": "Beirado, pérgola e tijolo",
+  "dist_min_m": null,
+  "fotograma": 0,
+  "objeto": "",
+  "travessias": [],
+  "vel_max_ms": 0.53,
+  "ok": true
+ },
+ {
+  "plano": "04",
+  "nome": "Fachada norte e pátio",
+  "dist_min_m": null,
+  "fotograma": 0,
+  "objeto": "",
+  "travessias": [],
+  "vel_max_ms": 0.96,
+  "ok": true
+ },
+ {
+  "plano": "05",
+  "nome": "Chegada, porta e hall",
+  "dist_min_m": 0.439,
+  "fotograma": 264,
+  "objeto": "aro porta de entrada",
+  "travessias": [],
+  "vel_max_ms": 1.44,
+  "ok": true
+ },
+ {
+  "plano": "06",
+  "nome": "Lareira de quatro faces",
+  "dist_min_m": 0.837,
+  "fotograma": 118,
+  "objeto": "painel de carvalho do hall",
+  "travessias": [],
+  "vel_max_ms": 1.44,
+  "ok": true
+ },
+ {
+  "plano": "07",
+  "nome": "Sala de pé-direito duplo",
+  "dist_min_m": 0.34,
+  "fotograma": 0,
+  "objeto": "casa parede",
+  "travessias": [],
+  "vel_max_ms": 0.23,
+  "ok": true
+ },
+ {
+  "plano": "08",
+  "nome": "Sala: lareira e passadiço",
+  "dist_min_m": 0.334,
+  "fotograma": 38,
+  "objeto": "cortina",
+  "travessias": [],
+  "vel_max_ms": 0.26,
+  "ok": true
+ },
+ {
+  "plano": "09",
+  "nome": "Jantar, aberto para a cozinha",
+  "dist_min_m": 0.24,
+  "fotograma": 0,
+  "objeto": "casa parede",
+  "travessias": [],
+  "vel_max_ms": 0.14,
+  "ok": true
+ },
+ {
+  "plano": "10",
+  "nome": "Cozinha: bancada em L e ilha",
+  "dist_min_m": 0.3,
+  "fotograma": 0,
+  "objeto": "casa parede",
+  "travessias": [],
+  "vel_max_ms": 0.27,
+  "ok": true
+ },
+ {
+  "plano": "11",
+  "nome": "Escritório",
+  "dist_min_m": 0.368,
+  "fotograma": 0,
+  "objeto": "vidro Vidraça escritório",
+  "travessias": [],
+  "vel_max_ms": 0.26,
+  "ok": true
+ },
+ {
+  "plano": "12",
+  "nome": "Subida da escada",
+  "dist_min_m": 0.497,
+  "fotograma": 198,
+  "objeto": "casa carvalho_casa",
+  "travessias": [],
+  "vel_max_ms": 1.27,
+  "ok": true
+ },
+ {
+  "plano": "13",
+  "nome": "Passadiço sobre a sala",
+  "dist_min_m": 0.778,
+  "fotograma": 138,
+  "objeto": "casa parede",
+  "travessias": [],
+  "vel_max_ms": 0.39,
+  "ok": true
+ },
+ {
+  "plano": "14",
+  "nome": "Suite principal",
+  "dist_min_m": 0.4,
+  "fotograma": 0,
+  "objeto": "casa parede",
+  "travessias": [],
+  "vel_max_ms": 0.54,
+  "ok": true
+ },
+ {
+  "plano": "15",
+  "nome": "Casa de banho da suite",
+  "dist_min_m": 0.19,
+  "fotograma": 0,
+  "objeto": "casa parede",
+  "travessias": [],
+  "vel_max_ms": 0.18,
+  "ok": true
+ },
+ {
+  "plano": "16",
+  "nome": "Closet",
+  "dist_min_m": 0.28,
+  "fotograma": 0,
+  "objeto": "porta.011",
+  "travessias": [],
+  "vel_max_ms": 0.3,
+  "ok": true
+ },
+ {
+  "plano": "17",
+  "nome": "Quarto 2",
+  "dist_min_m": 0.24,
+  "fotograma": 0,
+  "objeto": "casa parede",
+  "travessias": [],
+  "vel_max_ms": 0.21,
+  "ok": true
+ },
+ {
+  "plano": "18",
+  "nome": "Quarto 3",
+  "dist_min_m": 0.19,
+  "fotograma": 0,
+  "objeto": "casa parede",
+  "travessias": [],
+  "vel_max_ms": 0.08,
+  "ok": true
+ },
+ {
+  "plano": "19",
+  "nome": "Casa de banho do piso 1",
+  "dist_min_m": 0.19,
+  "fotograma": 0,
+  "objeto": "casa parede",
+  "travessias": [],
+  "vel_max_ms": 0.19,
+  "ok": true
+ },
+ {
+  "plano": "20",
+  "nome": "Cozinha, vista da porta da garagem",
+  "dist_min_m": 0.33,
+  "fotograma": 0,
+  "objeto": "porta",
+  "travessias": [],
+  "vel_max_ms": 0.21,
+  "ok": true
+ },
+ {
+  "plano": "21",
+  "nome": "Lavandaria",
+  "dist_min_m": 0.14,
+  "fotograma": 0,
+  "objeto": "casa parede",
+  "travessias": [],
+  "vel_max_ms": 0.15,
+  "ok": true
+ },
+ {
+  "plano": "22",
+  "nome": "Garagem: casacos e duche dos cães",
+  "dist_min_m": 1.15,
+  "fotograma": 0,
+  "objeto": "casa teto",
+  "travessias": [],
+  "vel_max_ms": 0.34,
+  "ok": true
+ },
+ {
+  "plano": "23",
+  "nome": "Terraço coberto",
+  "dist_min_m": 0.206,
+  "fotograma": 120,
+  "objeto": "pérgola estrutura",
+  "travessias": [],
+  "vel_max_ms": 0.89,
+  "ok": true
+ },
+ {
+  "plano": "24",
+  "nome": "Espaço dos cães",
+  "dist_min_m": null,
+  "fotograma": 0,
+  "objeto": "",
+  "travessias": [],
+  "vel_max_ms": 0.56,
+  "ok": true
+ },
+ {
+  "plano": "25",
+  "nome": "Horta e estufa",
+  "dist_min_m": null,
+  "fotograma": 0,
+  "objeto": "",
+  "travessias": [],
+  "vel_max_ms": 1.04,
+  "ok": true
+ },
+ {
+  "plano": "26",
+  "nome": "Hora dourada na piscina",
+  "dist_min_m": null,
+  "fotograma": 0,
+  "objeto": "",
+  "travessias": [],
+  "vel_max_ms": 1.07,
+  "ok": true
+ },
+ {
+  "plano": "27",
+  "nome": "Fim de tarde na sala",
+  "dist_min_m": 0.383,
+  "fotograma": 66,
+  "objeto": "televisão",
+  "travessias": [],
+  "vel_max_ms": 0.18,
+  "ok": true
+ },
+ {
+  "plano": "28",
+  "nome": "Hora azul",
+  "dist_min_m": null,
+  "fotograma": 0,
+  "objeto": "",
+  "travessias": [],
+  "vel_max_ms": 0.96,
+  "ok": true
+ },
+ {
+  "plano": "29",
+  "nome": "Entrada iluminada",
+  "dist_min_m": null,
+  "fotograma": 0,
+  "objeto": "",
+  "travessias": [],
+  "vel_max_ms": 0.75,
+  "ok": true
+ },
+ {
+  "plano": "30",
+  "nome": "Fogo aceso",
+  "dist_min_m": 0.59,
+  "fotograma": 0,
+  "objeto": "casa parede",
+  "travessias": [],
+  "vel_max_ms": 0.21,
+  "ok": true
+ },
+ {
+  "plano": "31",
+  "nome": "Afastamento aéreo final",
+  "dist_min_m": null,
+  "fotograma": 0,
+  "objeto": "",
+  "travessias": [],
+  "vel_max_ms": 4.93,
+  "ok": true
+ }
+]

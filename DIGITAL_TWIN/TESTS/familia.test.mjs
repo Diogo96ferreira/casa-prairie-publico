@@ -1,0 +1,14 @@
+/* Pacote da família: só a visita e o filme, sem preços. uso: BASE=http://127.0.0.1:5299/ node familia.test.mjs */
+import { createRequire } from 'node:module'; import path from 'node:path'; import { fileURLToPath } from 'node:url'
+const A = path.dirname(fileURLToPath(import.meta.url)), { chromium } = createRequire(path.join(A, '../APPLICATION/package.json'))('playwright-core'), B = process.env.BASE; let mau = 0
+const b = await chromium.launch({ channel: 'chrome', headless: true, args: ['--use-angle=d3d11', '--enable-gpu', '--ignore-gpu-blocklist'] }), p = await (await b.newContext({ viewport: { width: 1366, height: 768 } })).newPage(), er = [], fora = []
+const ok = (n, v, x = '') => { console.log(v ? 'ok  ' : 'FALHA', n, x); if (!v) mau++ }
+p.on('pageerror', e => er.push(e.message)); p.on('console', m => m.type() === 'error' && er.push(m.text() + ' ' + m.location().url)); p.on('request', r => { if (!/^(blob|data):/.test(r.url()) && !r.url().startsWith(B)) fora.push(r.url()) })
+await p.goto(B); await p.getByRole('button', { name: 'Entrar em casa' }).waitFor(); await p.waitForTimeout(1500); await p.screenshot({ path: path.join(A, '../SCREENSHOTS/familia_1.png') }); ok('sem ecrãs técnicos no início', !await p.getByRole('button', { name: 'Ver o projeto' }).count())
+await p.getByRole('button', { name: 'Entrar em casa' }).click(); await p.waitForFunction(() => window.__visita?.S?.pronto, null, { timeout: 60000 }); await p.waitForTimeout(1500)
+const nav = await p.locator('nav button.i').allInnerTexts(); ok('menu só com visita e filme', nav.filter(x => /Visita|Vídeos/.test(x)).length === 2 && nav.length === 3, nav.join(', '))
+const a = await p.evaluate(() => __visita.pes.toArray()); await p.keyboard.down('ArrowUp'); await p.waitForTimeout(1500); await p.keyboard.up('ArrowUp'); const c = await p.evaluate(() => __visita.pes.toArray()); ok('anda com as setas', Math.hypot(a[0] - c[0], a[2] - c[2]) > .5)
+await p.getByRole('button', { name: 'Escritório', exact: true }).click(); await p.waitForTimeout(2000); await p.screenshot({ path: path.join(A, '../SCREENSHOTS/familia_2.png') })
+ok('sem preços', !/€/.test(await p.locator('body').innerText()))
+await p.locator('nav').getByRole('button', { name: 'Vídeos' }).click(); await p.waitForFunction(() => document.querySelector('video')?.readyState > 1, null, { timeout: 15000 }); ok('o filme toca', await p.evaluate(async () => { const v = document.querySelector('video'); v.muted = true; await v.play(); await new Promise(r => setTimeout(r, 1200)); return v.currentTime > .5 })); await p.screenshot({ path: path.join(A, '../SCREENSHOTS/familia_3.png') })
+ok('nada sai para a internet', !fora.length, fora[0] ?? ''); ok('sem erros de consola', !er.length, er[0] ?? ''); console.log(mau ? mau + ' falhas' : 'tudo certo'); await b.close(); process.exit(mau ? 1 : 0)

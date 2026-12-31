@@ -1,0 +1,62 @@
+{
+ "CASA_WALKTHROUGH_PREVIEW.mp4": {
+  "ok": true,
+  "largura": 1280,
+  "altura": 720,
+  "fotogramas": 4836,
+  "fps": 24,
+  "duracao": 201.5,
+  "MB": 88.5,
+  "codec": "h264",
+  "erros": "",
+  "quando": "2026-12-26T21:08:58"
+ },
+ "CASA_CONSTRUCAO_4D.mp4": {
+  "ok": true,
+  "largura": 1920,
+  "altura": 1080,
+  "fotogramas": 1896,
+  "fps": 24,
+  "duracao": 79.0,
+  "MB": 56.1,
+  "codec": "h264",
+  "erros": "",
+  "quando": "2026-12-26T16:52:43"
+ },
+ "CASA_CONSTRUCAO_4D_CLEAN.mp4": {
+  "ok": true,
+  "largura": 1920,
+  "altura": 1080,
+  "fotogramas": 1896,
+  "fps": 24,
+  "duracao": 79.0,
+  "MB": 62.1,
+  "codec": "h264",
+  "erros": "",
+  "quando": "2026-12-26T16:52:55"
+ },
+ "CASA_WALKTHROUGH_1080P.mp4": {
+  "ok": true,
+  "largura": 1920,
+  "altura": 1080,
+  "fotogramas": 4836,
+  "fps": 24,
+  "duracao": 201.5,
+  "MB": 451.9,
+  "codec": "h264",
+  "erros": "",
+  "quando": "2026-12-26T21:07:15"
+ },
+ "CASA_WALKTHROUGH_1080P_COM_SOM.mp4": {
+  "ok": true,
+  "largura": 1920,
+  "altura": 1080,
+  "fotogramas": 4836,
+  "fps": 24,
+  "duracao": 201.5,
+  "MB": 458.4,
+  "codec": "h264",
+  "erros": "",
+  "quando": "2026-12-26T21:08:07"
+ }
+}

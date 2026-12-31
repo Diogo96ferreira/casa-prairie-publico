@@ -1,0 +1,9435 @@
+{
+ "POS": [
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Entrada",
+   "tag": "L01",
+   "elem": "Ponto de luz: encastrável reforçado",
+   "x": 6.4,
+   "y": -1.05,
+   "z": "teto",
+   "espec": "LED 18 W, 1800 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Entrada",
+   "tag": "L02",
+   "elem": "Ponto de luz: encastrável reforçado",
+   "x": 8.2,
+   "y": -1.05,
+   "z": "teto",
+   "espec": "LED 18 W, 1800 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Entrada",
+   "tag": "L03",
+   "elem": "Ponto de luz: encastrável reforçado",
+   "x": 10.0,
+   "y": -1.05,
+   "z": "teto",
+   "espec": "LED 18 W, 1800 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Entrada",
+   "tag": "L04",
+   "elem": "Ponto de luz: aplique de degrau",
+   "x": 10.6,
+   "y": -1.93,
+   "z": "parede",
+   "espec": "LED 2 W, 80 lm",
+   "obs": "comando b"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Entrada",
+   "tag": "L05",
+   "elem": "Ponto de luz: aplique de degrau",
+   "x": 12.33,
+   "y": -0.2,
+   "z": "parede",
+   "espec": "LED 2 W, 80 lm",
+   "obs": "comando b"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Hall",
+   "tag": "L06",
+   "elem": "Ponto de luz: encastrável",
+   "x": 6.15,
+   "y": 2.45,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Hall",
+   "tag": "L07",
+   "elem": "Ponto de luz: encastrável",
+   "x": 7.85,
+   "y": 2.45,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Hall",
+   "tag": "L08",
+   "elem": "Ponto de luz: encastrável",
+   "x": 9.25,
+   "y": 2.55,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Hall",
+   "tag": "L09",
+   "elem": "Ponto de luz: encastrável",
+   "x": 10.6,
+   "y": 2.45,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Hall",
+   "tag": "L10",
+   "elem": "Ponto de luz: encastrável",
+   "x": 11.95,
+   "y": 2.45,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Hall",
+   "tag": "L11",
+   "elem": "Ponto de luz: pendente no vazio",
+   "x": 7.4,
+   "y": 0.75,
+   "z": "teto",
+   "espec": "LED 15 W, 1200 lm",
+   "obs": "comando b"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Hall",
+   "tag": "L12",
+   "elem": "Ponto de luz: pendente no vazio",
+   "x": 9.6,
+   "y": 0.75,
+   "z": "teto",
+   "espec": "LED 15 W, 1200 lm",
+   "obs": "comando b"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Sala",
+   "tag": "L13",
+   "elem": "Ponto de luz: projetor",
+   "x": 6.8,
+   "y": 4.66,
+   "z": "+5,65",
+   "espec": "LED 28 W, 2900 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Sala",
+   "tag": "L14",
+   "elem": "Ponto de luz: projetor",
+   "x": 6.8,
+   "y": 7.05,
+   "z": "+5,65",
+   "espec": "LED 28 W, 2900 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Sala",
+   "tag": "L15",
+   "elem": "Ponto de luz: projetor",
+   "x": 9.1,
+   "y": 4.75,
+   "z": "+5,65",
+   "espec": "LED 28 W, 2900 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Sala",
+   "tag": "L16",
+   "elem": "Ponto de luz: projetor",
+   "x": 9.1,
+   "y": 7.05,
+   "z": "+5,65",
+   "espec": "LED 28 W, 2900 lm",
+   "obs": "comando b"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Sala",
+   "tag": "L17",
+   "elem": "Ponto de luz: projetor",
+   "x": 11.4,
+   "y": 4.66,
+   "z": "+5,65",
+   "espec": "LED 28 W, 2900 lm",
+   "obs": "comando b"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Sala",
+   "tag": "L18",
+   "elem": "Ponto de luz: projetor",
+   "x": 11.4,
+   "y": 7.05,
+   "z": "+5,65",
+   "espec": "LED 28 W, 2900 lm",
+   "obs": "comando b"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Sala",
+   "tag": "L19",
+   "elem": "Ponto de luz: lanterna de madeira suspensa",
+   "x": 7.0,
+   "y": 5.7,
+   "z": "+5,65",
+   "espec": "LED 15 W, 1200 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Sala",
+   "tag": "L20",
+   "elem": "Ponto de luz: lanterna de madeira suspensa",
+   "x": 10.6,
+   "y": 6.1,
+   "z": "+5,65",
+   "espec": "LED 15 W, 1200 lm",
+   "obs": "comando b"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Cozinha",
+   "tag": "L21",
+   "elem": "Ponto de luz: pendente comprido da ilha",
+   "x": 1.27,
+   "y": 1.85,
+   "z": "teto",
+   "espec": "LED 24 W, 2000 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Cozinha",
+   "tag": "L22",
+   "elem": "Ponto de luz: réguas LED sob as prateleiras, um só transformador",
+   "x": 0.4,
+   "y": -1.65,
+   "z": "teto",
+   "espec": "LED 20 W, 1800 lm",
+   "obs": "comando c"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Cozinha",
+   "tag": "L23",
+   "elem": "Ponto de luz: encastrável reforçado",
+   "x": -0.3,
+   "y": -0.9,
+   "z": "teto",
+   "espec": "LED 18 W, 1800 lm",
+   "obs": "comando d"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Cozinha",
+   "tag": "L24",
+   "elem": "Ponto de luz: encastrável reforçado",
+   "x": -0.3,
+   "y": 0.55,
+   "z": "teto",
+   "espec": "LED 18 W, 1800 lm",
+   "obs": "comando d"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Cozinha",
+   "tag": "L25",
+   "elem": "Ponto de luz: encastrável reforçado",
+   "x": -0.3,
+   "y": 2.1,
+   "z": "teto",
+   "espec": "LED 18 W, 1800 lm",
+   "obs": "comando d"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Cozinha",
+   "tag": "L26",
+   "elem": "Ponto de luz: encastrável reforçado",
+   "x": -0.3,
+   "y": 3.5,
+   "z": "teto",
+   "espec": "LED 18 W, 1800 lm",
+   "obs": "comando d"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Cozinha",
+   "tag": "L27",
+   "elem": "Ponto de luz: encastrável reforçado",
+   "x": 1.3,
+   "y": -0.6,
+   "z": "teto",
+   "espec": "LED 18 W, 1800 lm",
+   "obs": "comando d"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Cozinha",
+   "tag": "L28",
+   "elem": "Ponto de luz: encastrável reforçado",
+   "x": 2.62,
+   "y": 0.6,
+   "z": "teto",
+   "espec": "LED 18 W, 1800 lm",
+   "obs": "comando d"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Cozinha",
+   "tag": "L29",
+   "elem": "Ponto de luz: encastrável reforçado",
+   "x": 2.62,
+   "y": 2.1,
+   "z": "teto",
+   "espec": "LED 18 W, 1800 lm",
+   "obs": "comando d"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Cozinha",
+   "tag": "L30",
+   "elem": "Ponto de luz: encastrável reforçado",
+   "x": 2.62,
+   "y": 3.5,
+   "z": "teto",
+   "espec": "LED 18 W, 1800 lm",
+   "obs": "comando d"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Jantar",
+   "tag": "L31",
+   "elem": "Ponto de luz: pendente da mesa",
+   "x": 2.0,
+   "y": 6.35,
+   "z": "teto",
+   "espec": "LED 24 W, 2000 lm",
+   "obs": "comando b"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Jantar",
+   "tag": "L32",
+   "elem": "Ponto de luz: encastrável",
+   "x": -0.4,
+   "y": 4.85,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Jantar",
+   "tag": "L33",
+   "elem": "Ponto de luz: encastrável",
+   "x": 1.6,
+   "y": 4.85,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Jantar",
+   "tag": "L34",
+   "elem": "Ponto de luz: encastrável",
+   "x": 3.7,
+   "y": 4.85,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Jantar",
+   "tag": "L35",
+   "elem": "Ponto de luz: encastrável",
+   "x": -0.4,
+   "y": 7.8,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Jantar",
+   "tag": "L36",
+   "elem": "Ponto de luz: encastrável",
+   "x": 1.6,
+   "y": 7.8,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Jantar",
+   "tag": "L37",
+   "elem": "Ponto de luz: encastrável",
+   "x": 3.7,
+   "y": 7.8,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Jantar",
+   "tag": "L38",
+   "elem": "Ponto de luz: encastrável",
+   "x": 4.85,
+   "y": 6.35,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Jantar, recanto",
+   "tag": "L39",
+   "elem": "Ponto de luz: encastrável",
+   "x": 4.3,
+   "y": 3.85,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Despensa",
+   "tag": "L40",
+   "elem": "Ponto de luz: régua LED",
+   "x": 3.7,
+   "y": 2.1,
+   "z": "teto",
+   "espec": "LED 22 W, 2400 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Despensa",
+   "tag": "L41",
+   "elem": "Ponto de luz: régua LED",
+   "x": 4.9,
+   "y": 2.1,
+   "z": "teto",
+   "espec": "LED 22 W, 2400 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Corredor r/c",
+   "tag": "L42",
+   "elem": "Ponto de luz: encastrável",
+   "x": 13.5,
+   "y": 0.9,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Corredor r/c",
+   "tag": "L43",
+   "elem": "Ponto de luz: encastrável",
+   "x": 13.5,
+   "y": 2.35,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Corredor r/c",
+   "tag": "L44",
+   "elem": "Ponto de luz: encastrável",
+   "x": 13.5,
+   "y": 3.8,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "I.S. r/c",
+   "tag": "L45",
+   "elem": "Ponto de luz: encastrável IP44",
+   "x": 14.95,
+   "y": 1.3,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "I.S. r/c",
+   "tag": "L46",
+   "elem": "Ponto de luz: encastrável IP44",
+   "x": 15.75,
+   "y": 1.3,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "I.S. r/c",
+   "tag": "L47",
+   "elem": "Ponto de luz: encastrável IP44",
+   "x": 16.55,
+   "y": 1.3,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "I.S. r/c",
+   "tag": "L48",
+   "elem": "Ponto de luz: aplique do espelho IP44",
+   "x": 16.75,
+   "y": 2.1,
+   "z": "parede",
+   "espec": "LED 8 W, 700 lm",
+   "obs": "comando b"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Lavandaria",
+   "tag": "L49",
+   "elem": "Ponto de luz: régua LED IP44",
+   "x": 15.1,
+   "y": 3.4,
+   "z": "teto",
+   "espec": "LED 22 W, 2400 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Lavandaria",
+   "tag": "L50",
+   "elem": "Ponto de luz: régua LED IP44",
+   "x": 16.3,
+   "y": 3.4,
+   "z": "teto",
+   "espec": "LED 22 W, 2400 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Escritório",
+   "tag": "L51",
+   "elem": "Ponto de luz: encastrável",
+   "x": 13.1,
+   "y": 5.5,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Escritório",
+   "tag": "L52",
+   "elem": "Ponto de luz: encastrável",
+   "x": 15.6,
+   "y": 5.5,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Escritório",
+   "tag": "L53",
+   "elem": "Ponto de luz: encastrável",
+   "x": 13.1,
+   "y": 7.7,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Escritório",
+   "tag": "L54",
+   "elem": "Ponto de luz: encastrável",
+   "x": 14.8,
+   "y": 7.7,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Escritório",
+   "tag": "L55",
+   "elem": "Ponto de luz: encastrável",
+   "x": 16.5,
+   "y": 7.7,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Escritório",
+   "tag": "L56",
+   "elem": "Ponto de luz: encastrável sobre a secretária",
+   "x": 16.5,
+   "y": 6.5,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando b"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Escritório",
+   "tag": "L57",
+   "elem": "Ponto de luz: lanterna de madeira suspensa",
+   "x": 14.8,
+   "y": 6.4,
+   "z": "teto",
+   "espec": "LED 15 W, 1200 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Garagem",
+   "tag": "L58",
+   "elem": "Ponto de luz: régua LED estanque IP65",
+   "x": 0.38,
+   "y": -7.57,
+   "z": "teto",
+   "espec": "LED 36 W, 4300 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Garagem",
+   "tag": "L59",
+   "elem": "Ponto de luz: régua LED estanque IP65",
+   "x": 3.63,
+   "y": -7.57,
+   "z": "teto",
+   "espec": "LED 36 W, 4300 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Garagem",
+   "tag": "L60",
+   "elem": "Ponto de luz: régua LED estanque IP65",
+   "x": 0.38,
+   "y": -5.4,
+   "z": "teto",
+   "espec": "LED 36 W, 4300 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Garagem",
+   "tag": "L61",
+   "elem": "Ponto de luz: régua LED estanque IP65",
+   "x": 3.63,
+   "y": -5.4,
+   "z": "teto",
+   "espec": "LED 36 W, 4300 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Garagem",
+   "tag": "L62",
+   "elem": "Ponto de luz: régua LED estanque IP65",
+   "x": 0.38,
+   "y": -3.23,
+   "z": "teto",
+   "espec": "LED 36 W, 4300 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Garagem",
+   "tag": "L63",
+   "elem": "Ponto de luz: régua LED estanque IP65",
+   "x": 3.63,
+   "y": -3.23,
+   "z": "teto",
+   "espec": "LED 36 W, 4300 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Garagem, recanto",
+   "tag": "L64",
+   "elem": "Ponto de luz: régua LED estanque IP65",
+   "x": 4.2,
+   "y": -1.3,
+   "z": "teto",
+   "espec": "LED 36 W, 4300 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Quarto 2",
+   "tag": "L65",
+   "elem": "Ponto de luz: lanterna de madeira suspensa",
+   "x": 1.1,
+   "y": 2.45,
+   "z": "teto",
+   "espec": "LED 15 W, 1200 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Quarto 2",
+   "tag": "L66",
+   "elem": "Ponto de luz: encastrável",
+   "x": -0.55,
+   "y": 0.9,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Quarto 2",
+   "tag": "L67",
+   "elem": "Ponto de luz: encastrável junto ao roupeiro",
+   "x": 2.2,
+   "y": 0.9,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Quarto 2",
+   "tag": "L68",
+   "elem": "Ponto de luz: encastrável",
+   "x": 2.7,
+   "y": 2.7,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Quarto 2",
+   "tag": "L69",
+   "elem": "Ponto de luz: encastrável",
+   "x": -0.55,
+   "y": 3.75,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Quarto 2",
+   "tag": "L70",
+   "elem": "Ponto de luz: encastrável sobre a secretária",
+   "x": 1.2,
+   "y": 3.75,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando b"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Quarto 2",
+   "tag": "L71",
+   "elem": "Ponto de luz: encastrável",
+   "x": 2.6,
+   "y": 3.75,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Quarto 3",
+   "tag": "L72",
+   "elem": "Ponto de luz: lanterna de madeira suspensa",
+   "x": 1.1,
+   "y": 6.6,
+   "z": "teto",
+   "espec": "LED 15 W, 1200 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Quarto 3",
+   "tag": "L73",
+   "elem": "Ponto de luz: encastrável",
+   "x": -0.55,
+   "y": 5.0,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Quarto 3",
+   "tag": "L74",
+   "elem": "Ponto de luz: encastrável",
+   "x": 2.6,
+   "y": 4.85,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Quarto 3",
+   "tag": "L75",
+   "elem": "Ponto de luz: encastrável sobre a secretária",
+   "x": -0.5,
+   "y": 7.0,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando b"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Quarto 3",
+   "tag": "L76",
+   "elem": "Ponto de luz: encastrável",
+   "x": -0.3,
+   "y": 7.9,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Quarto 3",
+   "tag": "L77",
+   "elem": "Ponto de luz: encastrável",
+   "x": 1.5,
+   "y": 7.9,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Quarto 3",
+   "tag": "L78",
+   "elem": "Ponto de luz: encastrável junto ao roupeiro",
+   "x": 2.43,
+   "y": 6.7,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Suite",
+   "tag": "L79",
+   "elem": "Ponto de luz: lanterna de madeira suspensa",
+   "x": 14.6,
+   "y": 6.4,
+   "z": "teto",
+   "espec": "LED 15 W, 1200 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Suite",
+   "tag": "L80",
+   "elem": "Ponto de luz: encastrável",
+   "x": 13.3,
+   "y": 4.7,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Suite",
+   "tag": "L81",
+   "elem": "Ponto de luz: encastrável",
+   "x": 15.1,
+   "y": 4.7,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Suite",
+   "tag": "L82",
+   "elem": "Ponto de luz: encastrável",
+   "x": 16.5,
+   "y": 4.7,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Suite",
+   "tag": "L83",
+   "elem": "Ponto de luz: encastrável",
+   "x": 13.2,
+   "y": 7.8,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Suite",
+   "tag": "L84",
+   "elem": "Ponto de luz: encastrável",
+   "x": 14.9,
+   "y": 7.8,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando b"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Suite",
+   "tag": "L85",
+   "elem": "Ponto de luz: encastrável",
+   "x": 16.5,
+   "y": 7.8,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando b"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Suite",
+   "tag": "L86",
+   "elem": "Ponto de luz: encastrável",
+   "x": 16.5,
+   "y": 6.25,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Rouparia",
+   "tag": "L87",
+   "elem": "Ponto de luz: régua LED com sensor",
+   "x": 4.0,
+   "y": 0.9,
+   "z": "teto",
+   "espec": "LED 22 W, 2400 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Corredor p1",
+   "tag": "L88",
+   "elem": "Ponto de luz: encastrável",
+   "x": 4.4,
+   "y": 2.1,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Corredor p1",
+   "tag": "L89",
+   "elem": "Ponto de luz: encastrável",
+   "x": 4.4,
+   "y": 3.45,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Corredor p1",
+   "tag": "L90",
+   "elem": "Ponto de luz: encastrável",
+   "x": 4.4,
+   "y": 5.0,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "I.S. quartos",
+   "tag": "L91",
+   "elem": "Ponto de luz: encastrável IP44",
+   "x": 3.9,
+   "y": 5.95,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "I.S. quartos",
+   "tag": "L92",
+   "elem": "Ponto de luz: encastrável IP44",
+   "x": 4.9,
+   "y": 6.6,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "I.S. quartos",
+   "tag": "L93",
+   "elem": "Ponto de luz: encastrável IP65 no duche",
+   "x": 4.0,
+   "y": 7.8,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "I.S. quartos",
+   "tag": "L94",
+   "elem": "Ponto de luz: aplique do espelho IP44",
+   "x": 3.36,
+   "y": 6.1,
+   "z": "parede",
+   "espec": "LED 8 W, 700 lm",
+   "obs": "comando b"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Passadiço",
+   "tag": "L95",
+   "elem": "Ponto de luz: encastrável",
+   "x": 6.5,
+   "y": 2.45,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Passadiço",
+   "tag": "L96",
+   "elem": "Ponto de luz: encastrável",
+   "x": 8.2,
+   "y": 2.45,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Passadiço",
+   "tag": "L97",
+   "elem": "Ponto de luz: encastrável",
+   "x": 9.95,
+   "y": 2.45,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Passadiço",
+   "tag": "L98",
+   "elem": "Ponto de luz: encastrável",
+   "x": 11.7,
+   "y": 2.45,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Closet",
+   "tag": "L99",
+   "elem": "Ponto de luz: encastrável + fita nos roupeiros",
+   "x": 13.6,
+   "y": 0.7,
+   "z": "teto",
+   "espec": "LED 18 W, 1800 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Closet",
+   "tag": "L100",
+   "elem": "Ponto de luz: encastrável + fita nos roupeiros",
+   "x": 13.6,
+   "y": 2.0,
+   "z": "teto",
+   "espec": "LED 18 W, 1800 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Closet",
+   "tag": "L101",
+   "elem": "Ponto de luz: encastrável + fita nos roupeiros",
+   "x": 13.6,
+   "y": 3.3,
+   "z": "teto",
+   "espec": "LED 18 W, 1800 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "I.S. suite",
+   "tag": "L102",
+   "elem": "Ponto de luz: encastrável IP44",
+   "x": 15.3,
+   "y": 0.8,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "I.S. suite",
+   "tag": "L103",
+   "elem": "Ponto de luz: encastrável IP44",
+   "x": 16.3,
+   "y": 0.8,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "I.S. suite",
+   "tag": "L104",
+   "elem": "Ponto de luz: encastrável IP44",
+   "x": 15.8,
+   "y": 2.0,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "I.S. suite",
+   "tag": "L105",
+   "elem": "Ponto de luz: encastrável IP65",
+   "x": 15.76,
+   "y": 3.39,
+   "z": "teto",
+   "espec": "LED 15 W, 1500 lm",
+   "obs": "comando a"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "I.S. suite",
+   "tag": "L106",
+   "elem": "Ponto de luz: aplique do espelho IP44",
+   "x": 16.75,
+   "y": 1.43,
+   "z": "parede",
+   "espec": "LED 8 W, 700 lm",
+   "obs": "comando b"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "I.S. suite",
+   "tag": "L107",
+   "elem": "Ponto de luz: aplique do espelho IP44",
+   "x": 16.75,
+   "y": 2.17,
+   "z": "parede",
+   "espec": "LED 8 W, 700 lm",
+   "obs": "comando b"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Entrada",
+   "tag": "B01",
+   "elem": "Botoneira de 4 teclas",
+   "x": 9.58,
+   "y": -1.95,
+   "z": "1,10 do chão",
+   "espec": "pulsadores 24 V",
+   "obs": "entrada (a) · escada (b) · luz exterior · desligar tudo"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Hall",
+   "tag": "B02",
+   "elem": "Botoneira de 2 teclas",
+   "x": 5.76,
+   "y": 1.45,
+   "z": "1,10 do chão",
+   "espec": "pulsadores 24 V",
+   "obs": "hall (a) · pendentes (b)"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Hall",
+   "tag": "B03",
+   "elem": "Botoneira de 2 teclas",
+   "x": 12.44,
+   "y": 3.2,
+   "z": "1,10 do chão",
+   "espec": "pulsadores 24 V",
+   "obs": "hall (a) · corredor"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Sala",
+   "tag": "B04",
+   "elem": "Botoneira de 2 teclas",
+   "x": 5.76,
+   "y": 3.7,
+   "z": "1,10 do chão",
+   "espec": "pulsadores 24 V",
+   "obs": "zona de estar (a) · zona da TV (b)"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Sala",
+   "tag": "B05",
+   "elem": "Botoneira de 2 teclas",
+   "x": 12.44,
+   "y": 4.9,
+   "z": "1,10 do chão",
+   "espec": "pulsadores 24 V",
+   "obs": "zona da TV (b) · telas"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Sala",
+   "tag": "B06",
+   "elem": "Botoneira de 3 teclas",
+   "x": 5.76,
+   "y": 7.8,
+   "z": "1,10 do chão",
+   "espec": "pulsadores 24 V",
+   "obs": "terraço · telas da sala · pérgola"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Cozinha",
+   "tag": "B07",
+   "elem": "Botoneira de 2 teclas",
+   "x": 2.15,
+   "y": -1.75,
+   "z": "1,10 do chão",
+   "espec": "pulsadores 24 V",
+   "obs": "geral (d) · garagem"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Cozinha",
+   "tag": "B08",
+   "elem": "Botoneira de 2 teclas",
+   "x": 2.88,
+   "y": 2.35,
+   "z": "1,10 do chão",
+   "espec": "pulsadores 24 V",
+   "obs": "geral (d) · despensa"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Cozinha",
+   "tag": "B09",
+   "elem": "Botoneira de 3 teclas",
+   "x": 0.25,
+   "y": 4.18,
+   "z": "1,10 do chão",
+   "espec": "pulsadores 24 V",
+   "obs": "ilha (a) · bancada (c) · geral (d)"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Jantar",
+   "tag": "B10",
+   "elem": "Botoneira de 2 teclas",
+   "x": 2.4,
+   "y": 4.5,
+   "z": "1,10 do chão",
+   "espec": "pulsadores 24 V",
+   "obs": "mesa (b) · geral (a)"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Jantar",
+   "tag": "B11",
+   "elem": "Botoneira de 3 teclas",
+   "x": 5.0,
+   "y": 7.95,
+   "z": "1,10 do chão",
+   "espec": "pulsadores 24 V",
+   "obs": "mesa (b) · terraço · estores"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Jantar, recanto",
+   "tag": "B12",
+   "elem": "Botoneira de 2 teclas",
+   "x": 5.44,
+   "y": 3.72,
+   "z": "1,10 do chão",
+   "espec": "pulsadores 24 V",
+   "obs": "mesa (b) · geral (a)"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Despensa",
+   "tag": "B13",
+   "elem": "Botoneira de 1 tecla",
+   "x": 3.2,
+   "y": 2.35,
+   "z": "1,10 do chão",
+   "espec": "pulsadores 24 V",
+   "obs": "despensa (a)"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Corredor r/c",
+   "tag": "B14",
+   "elem": "Botoneira de 1 tecla",
+   "x": 12.76,
+   "y": 1.5,
+   "z": "1,10 do chão",
+   "espec": "pulsadores 24 V",
+   "obs": "corredor (a)"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Corredor r/c",
+   "tag": "B15",
+   "elem": "Botoneira de 1 tecla",
+   "x": 13.78,
+   "y": 4.44,
+   "z": "1,10 do chão",
+   "espec": "pulsadores 24 V",
+   "obs": "corredor (a)"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Corredor r/c",
+   "tag": "B16",
+   "elem": "Botoneira de 2 teclas",
+   "x": 14.24,
+   "y": 1.78,
+   "z": "1,10 do chão",
+   "espec": "pulsadores 24 V",
+   "obs": "I.S. (a) · espelho (b)"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Lavandaria",
+   "tag": "B17",
+   "elem": "Botoneira de 1 tecla",
+   "x": 14.56,
+   "y": 3.95,
+   "z": "1,10 do chão",
+   "espec": "pulsadores 24 V",
+   "obs": "lavandaria (a)"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Lavandaria",
+   "tag": "B18",
+   "elem": "Botoneira de 2 teclas",
+   "x": 16.75,
+   "y": 3.76,
+   "z": "1,10 do chão",
+   "espec": "pulsadores 24 V",
+   "obs": "exterior · lavandaria (a)"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Escritório",
+   "tag": "B19",
+   "elem": "Botoneira de 3 teclas",
+   "x": 13.8,
+   "y": 4.76,
+   "z": "1,10 do chão",
+   "espec": "pulsadores 24 V",
+   "obs": "geral (a) · secretária (b) · estores"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Garagem",
+   "tag": "B20",
+   "elem": "Botoneira de 1 tecla",
+   "x": 2.25,
+   "y": -2.25,
+   "z": "1,10 do chão",
+   "espec": "pulsadores 24 V",
+   "obs": "garagem (a)"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Garagem",
+   "tag": "B21",
+   "elem": "Botoneira de 2 teclas",
+   "x": 5.15,
+   "y": -8.2,
+   "z": "1,10 do chão",
+   "espec": "pulsadores 24 V",
+   "obs": "garagem (a) · portão"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Quarto 2",
+   "tag": "B22",
+   "elem": "Botoneira de 3 teclas",
+   "x": 3.04,
+   "y": 3.4,
+   "z": "1,10 do chão",
+   "espec": "pulsadores 24 V",
+   "obs": "geral (a) · secretária (b) · estore"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Quarto 2",
+   "tag": "B23",
+   "elem": "Botoneira de 2 teclas",
+   "x": 2.4,
+   "y": 0.25,
+   "z": "0,80 do chão",
+   "espec": "pulsadores 24 V",
+   "obs": "geral (a) · estore"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Quarto 3",
+   "tag": "B24",
+   "elem": "Botoneira de 3 teclas",
+   "x": 3.04,
+   "y": 5.4,
+   "z": "1,10 do chão",
+   "espec": "pulsadores 24 V",
+   "obs": "geral (a) · secretária (b) · estores"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Quarto 3",
+   "tag": "B25",
+   "elem": "Botoneira de 2 teclas",
+   "x": 2.4,
+   "y": 4.36,
+   "z": "0,80 do chão",
+   "espec": "pulsadores 24 V",
+   "obs": "geral (a) · estores"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Suite",
+   "tag": "B26",
+   "elem": "Botoneira de 3 teclas",
+   "x": 14.0,
+   "y": 4.16,
+   "z": "1,10 do chão",
+   "espec": "pulsadores 24 V",
+   "obs": "geral (a) · janela (b) · estores"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Suite",
+   "tag": "B27",
+   "elem": "Botoneira de 3 teclas",
+   "x": 12.76,
+   "y": 4.92,
+   "z": "0,80 do chão",
+   "espec": "pulsadores 24 V",
+   "obs": "geral (a) · janela (b) · estores"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Suite",
+   "tag": "B28",
+   "elem": "Botoneira de 2 teclas",
+   "x": 12.76,
+   "y": 8.08,
+   "z": "0,80 do chão",
+   "espec": "pulsadores 24 V",
+   "obs": "geral (a) · janela (b)"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Corredor p1",
+   "tag": "B29",
+   "elem": "Botoneira de 2 teclas",
+   "x": 5.44,
+   "y": 3.5,
+   "z": "1,10 do chão",
+   "espec": "pulsadores 24 V",
+   "obs": "corredor (a) · passadiço"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Corredor p1",
+   "tag": "B30",
+   "elem": "Botoneira de 1 tecla",
+   "x": 3.36,
+   "y": 3.95,
+   "z": "1,10 do chão",
+   "espec": "pulsadores 24 V",
+   "obs": "corredor (a)"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Corredor p1",
+   "tag": "B31",
+   "elem": "Botoneira de 2 teclas",
+   "x": 5.18,
+   "y": 5.24,
+   "z": "1,10 do chão",
+   "espec": "pulsadores 24 V",
+   "obs": "I.S. (a) · espelho (b)"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Corredor p1",
+   "tag": "B32",
+   "elem": "Botoneira de 1 tecla",
+   "x": 5.18,
+   "y": 1.66,
+   "z": "1,10 do chão",
+   "espec": "pulsadores 24 V",
+   "obs": "rouparia"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Passadiço",
+   "tag": "B33",
+   "elem": "Botoneira de 3 teclas",
+   "x": 12.44,
+   "y": 1.8,
+   "z": "1,10 do chão",
+   "espec": "pulsadores 24 V",
+   "obs": "passadiço (a) · escada · hall"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Passadiço",
+   "tag": "B34",
+   "elem": "Botoneira de 1 tecla",
+   "x": 12.44,
+   "y": 3.0,
+   "z": "1,10 do chão",
+   "espec": "pulsadores 24 V",
+   "obs": "closet"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Closet",
+   "tag": "B35",
+   "elem": "Botoneira de 1 tecla",
+   "x": 13.98,
+   "y": 3.84,
+   "z": "1,10 do chão",
+   "espec": "pulsadores 24 V",
+   "obs": "closet (a)"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "p1",
+   "div": "Closet",
+   "tag": "B36",
+   "elem": "Botoneira de 2 teclas",
+   "x": 14.44,
+   "y": 1.97,
+   "z": "1,10 do chão",
+   "espec": "pulsadores 24 V",
+   "obs": "I.S. (a) · espelho (b)"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Entrada",
+   "tag": "T01",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": 7.2,
+   "y": -1.95,
+   "z": "0,30 do chão",
+   "espec": "3G2,5",
+   "obs": "aspirador, candeeiro"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Entrada",
+   "tag": "T02",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": 5.65,
+   "y": -0.9,
+   "z": "0,60 do chão",
+   "espec": "3G2,5",
+   "obs": "carregar telemóveis, no banco"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Hall",
+   "tag": "T03",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": 5.76,
+   "y": 2.4,
+   "z": "0,30 do chão",
+   "espec": "3G2,5",
+   "obs": "aspirador, consola"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Hall",
+   "tag": "T04",
+   "elem": "Tomada simples 16 A Schuko",
+   "x": 12.44,
+   "y": 3.2,
+   "z": "0,30 do chão",
+   "espec": "3G2,5",
+   "obs": "aspirador"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Sala",
+   "tag": "T05",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": 12.44,
+   "y": 5.2,
+   "z": "0,30 do chão",
+   "espec": "3G2,5",
+   "obs": "móvel da TV"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Sala",
+   "tag": "T06",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": 12.44,
+   "y": 5.8,
+   "z": "1,20 do chão",
+   "espec": "3G2,5",
+   "obs": "atrás da TV"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Sala",
+   "tag": "T07",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": 12.44,
+   "y": 6.8,
+   "z": "0,30 do chão",
+   "espec": "3G2,5",
+   "obs": "móvel da TV: box, som, consola"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Sala",
+   "tag": "T08",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": 12.44,
+   "y": 7.75,
+   "z": "0,30 do chão",
+   "espec": "3G2,5",
+   "obs": "candeeiro, aspirador"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Sala",
+   "tag": "T09",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": 5.76,
+   "y": 7.85,
+   "z": "0,30 do chão",
+   "espec": "3G2,5",
+   "obs": "candeeiro do sofá"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Sala",
+   "tag": "T10",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": 7.9,
+   "y": 7.0,
+   "z": "no chão",
+   "espec": "3G2,5",
+   "obs": "caixa de pavimento sob o sofá"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Sala",
+   "tag": "T11",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": 9.55,
+   "y": 7.45,
+   "z": "no chão",
+   "espec": "3G2,5",
+   "obs": "caixa de pavimento sob a chaise longue"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Sala",
+   "tag": "T12",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": 10.2,
+   "y": 4.5,
+   "z": "0,30 do chão",
+   "espec": "3G2,5",
+   "obs": "costas da lareira"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Cozinha",
+   "tag": "T13",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": 0.3,
+   "y": -1.75,
+   "z": "1,10 do chão",
+   "espec": "3G2,5",
+   "obs": "bancada Norte: café, torradeira"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Cozinha",
+   "tag": "T14",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": -0.75,
+   "y": -1.2,
+   "z": "1,10 do chão",
+   "espec": "3G2,5",
+   "obs": "bancada poente, canto"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Cozinha",
+   "tag": "T15",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": -0.75,
+   "y": 0.4,
+   "z": "1,10 do chão",
+   "espec": "3G2,5",
+   "obs": "bancada poente: robô de cozinha"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Cozinha",
+   "tag": "T16",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": -0.75,
+   "y": 3.85,
+   "z": "1,10 do chão",
+   "espec": "3G2,5",
+   "obs": "bancada poente, lado do jantar"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Cozinha",
+   "tag": "T17",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": 1.27,
+   "y": 0.51,
+   "z": "0,60 do chão",
+   "espec": "3G2,5",
+   "obs": "ilha, topo Norte"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Cozinha",
+   "tag": "T18",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": 1.27,
+   "y": 3.19,
+   "z": "0,60 do chão",
+   "espec": "3G2,5",
+   "obs": "ilha, topo Sul"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Cozinha",
+   "tag": "T19",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": 2.88,
+   "y": 3.4,
+   "z": "0,30 do chão",
+   "espec": "3G2,5",
+   "obs": "aspirador, geral"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Jantar",
+   "tag": "T20",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": -0.75,
+   "y": 6.0,
+   "z": "0,30 do chão",
+   "espec": "3G2,5",
+   "obs": "aparador, sob a janela"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Jantar",
+   "tag": "T21",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": 2.7,
+   "y": 4.5,
+   "z": "0,30 do chão",
+   "espec": "3G2,5",
+   "obs": "geral, aspirador"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Jantar",
+   "tag": "T22",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": 5.0,
+   "y": 7.95,
+   "z": "0,30 do chão",
+   "espec": "3G2,5",
+   "obs": "junto ao terraço, na face da courete"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Jantar, recanto",
+   "tag": "T23",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": 5.44,
+   "y": 3.72,
+   "z": "0,30 do chão",
+   "espec": "3G2,5",
+   "obs": "geral"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Despensa",
+   "tag": "T24",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": 3.2,
+   "y": 2.7,
+   "z": "1,10 do chão",
+   "espec": "3G2,5",
+   "obs": "pequenos eletrodomésticos"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Despensa",
+   "tag": "T25",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": 5.44,
+   "y": 1.3,
+   "z": "0,30 do chão",
+   "espec": "3G2,5",
+   "obs": "aspirador, carregador"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Corredor r/c",
+   "tag": "T26",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": 12.76,
+   "y": 3.6,
+   "z": "0,30 do chão",
+   "espec": "3G2,5",
+   "obs": "aspirador"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Corredor r/c",
+   "tag": "T27",
+   "elem": "Tomada simples 16 A Schuko",
+   "x": 13.5,
+   "y": 0.25,
+   "z": "0,30 do chão",
+   "espec": "3G2,5",
+   "obs": "candeeiro"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "I.S. r/c",
+   "tag": "T28",
+   "elem": "Tomada dupla 16 A Schuko IP44",
+   "x": 16.5,
+   "y": 2.44,
+   "z": "1,10 do chão",
+   "espec": "3G2,5",
+   "obs": "junto ao lavatório"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Lavandaria",
+   "tag": "T29",
+   "elem": "Tomada dupla 16 A Schuko IP44",
+   "x": 15.35,
+   "y": 4.44,
+   "z": "1,10 do chão",
+   "espec": "3G2,5",
+   "obs": "bancada: ferro"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Lavandaria",
+   "tag": "T30",
+   "elem": "Tomada dupla 16 A Schuko IP44",
+   "x": 16.75,
+   "y": 3.78,
+   "z": "0,30 do chão",
+   "espec": "3G2,5",
+   "obs": "aspirador vertical"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Escritório",
+   "tag": "T31",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": 16.75,
+   "y": 6.1,
+   "z": "0,30 do chão",
+   "espec": "3G2,5",
+   "obs": "secretária, sob a janela"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Escritório",
+   "tag": "T32",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": 16.75,
+   "y": 7.95,
+   "z": "0,30 do chão",
+   "espec": "3G2,5",
+   "obs": "impressora"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Escritório",
+   "tag": "T33",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": 12.76,
+   "y": 5.65,
+   "z": "0,30 do chão",
+   "espec": "3G2,5",
+   "obs": "sofá-cama, lado Norte"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Escritório",
+   "tag": "T34",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": 12.76,
+   "y": 7.9,
+   "z": "0,30 do chão",
+   "espec": "3G2,5",
+   "obs": "sofá-cama, lado Sul"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Garagem",
+   "tag": "T35",
+   "elem": "Tomada dupla 16 A Schuko IP44",
+   "x": 5.15,
+   "y": -6.8,
+   "z": "1,10 do chão",
+   "espec": "3G2,5",
+   "obs": "ferramentas"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Garagem",
+   "tag": "T36",
+   "elem": "Tomada simples 16 A Schuko IP44",
+   "x": -1.15,
+   "y": -7.2,
+   "z": "1,10 do chão",
+   "espec": "3G2,5",
+   "obs": "carro 1"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Garagem",
+   "tag": "T37",
+   "elem": "Tomada simples 16 A Schuko IP44",
+   "x": -1.15,
+   "y": -2.6,
+   "z": "1,10 do chão",
+   "espec": "3G2,5",
+   "obs": "aspirador"
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Garagem, recanto",
+   "tag": "T38",
+   "elem": "Tomada dupla 16 A Schuko IP44",
+   "x": 5.15,
+   "y": -1.8,
+   "z": "1,10 do chão",
+   "espec": "3G2,5",
+   "obs": "secador de botas e cães, caixa saliente"
+  },
+  {
+   "sp": "TOM",
+   "piso": "p1",
+   "div": "Quarto 2",
+   "tag": "T39",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": 0.16,
+   "y": 0.25,
+   "z": "0,60 do chão",
+   "espec": "3G2,5",
+   "obs": "cabeceira esquerda"
+  },
+  {
+   "sp": "TOM",
+   "piso": "p1",
+   "div": "Quarto 2",
+   "tag": "T40",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": 2.04,
+   "y": 0.25,
+   "z": "0,60 do chão",
+   "espec": "3G2,5",
+   "obs": "cabeceira direita"
+  },
+  {
+   "sp": "TOM",
+   "piso": "p1",
+   "div": "Quarto 2",
+   "tag": "T41",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": 0.85,
+   "y": 4.04,
+   "z": "0,30 do chão",
+   "espec": "3G2,5",
+   "obs": "secretária"
+  },
+  {
+   "sp": "TOM",
+   "piso": "p1",
+   "div": "Quarto 2",
+   "tag": "T42",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": 2.6,
+   "y": 4.04,
+   "z": "0,30 do chão",
+   "espec": "3G2,5",
+   "obs": "geral, TV"
+  },
+  {
+   "sp": "TOM",
+   "piso": "p1",
+   "div": "Quarto 2",
+   "tag": "T43",
+   "elem": "Tomada simples 16 A Schuko",
+   "x": -0.75,
+   "y": 3.75,
+   "z": "0,30 do chão",
+   "espec": "3G2,5",
+   "obs": "aspirador, candeeiro"
+  },
+  {
+   "sp": "TOM",
+   "piso": "p1",
+   "div": "Quarto 3",
+   "tag": "T44",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": 0.16,
+   "y": 4.36,
+   "z": "0,60 do chão",
+   "espec": "3G2,5",
+   "obs": "cabeceira esquerda"
+  },
+  {
+   "sp": "TOM",
+   "piso": "p1",
+   "div": "Quarto 3",
+   "tag": "T45",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": 2.04,
+   "y": 4.36,
+   "z": "0,60 do chão",
+   "espec": "3G2,5",
+   "obs": "cabeceira direita"
+  },
+  {
+   "sp": "TOM",
+   "piso": "p1",
+   "div": "Quarto 3",
+   "tag": "T46",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": -0.75,
+   "y": 6.7,
+   "z": "0,30 do chão",
+   "espec": "3G2,5",
+   "obs": "secretária, sob a janela"
+  },
+  {
+   "sp": "TOM",
+   "piso": "p1",
+   "div": "Quarto 3",
+   "tag": "T47",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": 3.04,
+   "y": 5.75,
+   "z": "0,30 do chão",
+   "espec": "3G2,5",
+   "obs": "geral"
+  },
+  {
+   "sp": "TOM",
+   "piso": "p1",
+   "div": "Quarto 3",
+   "tag": "T48",
+   "elem": "Tomada simples 16 A Schuko",
+   "x": -0.75,
+   "y": 8.0,
+   "z": "0,30 do chão",
+   "espec": "3G2,5",
+   "obs": "aspirador, candeeiro"
+  },
+  {
+   "sp": "TOM",
+   "piso": "p1",
+   "div": "Suite",
+   "tag": "T49",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": 12.76,
+   "y": 5.27,
+   "z": "0,60 do chão",
+   "espec": "3G2,5",
+   "obs": "cabeceira Norte"
+  },
+  {
+   "sp": "TOM",
+   "piso": "p1",
+   "div": "Suite",
+   "tag": "T50",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": 12.76,
+   "y": 7.72,
+   "z": "0,60 do chão",
+   "espec": "3G2,5",
+   "obs": "cabeceira Sul"
+  },
+  {
+   "sp": "TOM",
+   "piso": "p1",
+   "div": "Suite",
+   "tag": "T51",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": 15.2,
+   "y": 4.16,
+   "z": "0,30 do chão",
+   "espec": "3G2,5",
+   "obs": "móvel da TV"
+  },
+  {
+   "sp": "TOM",
+   "piso": "p1",
+   "div": "Suite",
+   "tag": "T52",
+   "elem": "Tomada simples 16 A Schuko",
+   "x": 14.45,
+   "y": 4.16,
+   "z": "0,30 do chão",
+   "espec": "3G2,5",
+   "obs": "aspirador"
+  },
+  {
+   "sp": "TOM",
+   "piso": "p1",
+   "div": "Suite",
+   "tag": "T53",
+   "elem": "Tomada simples 16 A Schuko",
+   "x": 16.75,
+   "y": 8.0,
+   "z": "0,30 do chão",
+   "espec": "3G2,5",
+   "obs": "candeeiro"
+  },
+  {
+   "sp": "TOM",
+   "piso": "p1",
+   "div": "Rouparia",
+   "tag": "T54",
+   "elem": "Tomada simples 16 A Schuko",
+   "x": 3.36,
+   "y": 0.8,
+   "z": "1,10 do chão",
+   "espec": "3G2,5",
+   "obs": "aspirador vertical"
+  },
+  {
+   "sp": "TOM",
+   "piso": "p1",
+   "div": "Corredor p1",
+   "tag": "T55",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": 5.44,
+   "y": 4.8,
+   "z": "0,30 do chão",
+   "espec": "3G2,5",
+   "obs": "aspirador"
+  },
+  {
+   "sp": "TOM",
+   "piso": "p1",
+   "div": "Corredor p1",
+   "tag": "T56",
+   "elem": "Tomada simples 16 A Schuko",
+   "x": 3.36,
+   "y": 3.8,
+   "z": "0,30 do chão",
+   "espec": "3G2,5",
+   "obs": "luz de presença"
+  },
+  {
+   "sp": "TOM",
+   "piso": "p1",
+   "div": "I.S. quartos",
+   "tag": "T57",
+   "elem": "Tomada dupla 16 A Schuko IP44",
+   "x": 3.36,
+   "y": 5.68,
+   "z": "1,10 do chão",
+   "espec": "3G2,5",
+   "obs": "junto ao lavatório"
+  },
+  {
+   "sp": "TOM",
+   "piso": "p1",
+   "div": "Passadiço",
+   "tag": "T58",
+   "elem": "Tomada simples 16 A Schuko",
+   "x": 12.44,
+   "y": 3.12,
+   "z": "0,30 do chão",
+   "espec": "3G2,5",
+   "obs": "aspirador"
+  },
+  {
+   "sp": "TOM",
+   "piso": "p1",
+   "div": "Closet",
+   "tag": "T59",
+   "elem": "Tomada dupla 16 A Schuko",
+   "x": 13.6,
+   "y": 0.25,
+   "z": "1,10 do chão",
+   "espec": "3G2,5",
+   "obs": "ferro, vaporizador"
+  },
+  {
+   "sp": "TOM",
+   "piso": "p1",
+   "div": "Closet",
+   "tag": "T60",
+   "elem": "Tomada simples 16 A Schuko",
+   "x": 14.44,
+   "y": 3.3,
+   "z": "0,30 do chão",
+   "espec": "3G2,5",
+   "obs": "aspirador"
+  },
+  {
+   "sp": "TOM",
+   "piso": "p1",
+   "div": "I.S. suite",
+   "tag": "T61",
+   "elem": "Tomada dupla 16 A Schuko IP44",
+   "x": 16.75,
+   "y": 0.95,
+   "z": "1,10 do chão",
+   "espec": "3G2,5",
+   "obs": "lavatório 1"
+  },
+  {
+   "sp": "TOM",
+   "piso": "p1",
+   "div": "I.S. suite",
+   "tag": "T62",
+   "elem": "Tomada dupla 16 A Schuko IP44",
+   "x": 16.75,
+   "y": 1.8,
+   "z": "1,10 do chão",
+   "espec": "3G2,5",
+   "obs": "entre lavatórios"
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "L108",
+   "elem": "Beirado da entrada",
+   "x": 7.4,
+   "y": -2.95,
+   "z": "+2,40",
+   "espec": "IP65, 8 W",
+   "obs": ""
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "L109",
+   "elem": "Beirado da entrada",
+   "x": 8.8,
+   "y": -2.95,
+   "z": "+2,40",
+   "espec": "IP65, 8 W",
+   "obs": ""
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "L110",
+   "elem": "Beirado da entrada",
+   "x": 10.4,
+   "y": -2.95,
+   "z": "+2,40",
+   "espec": "IP65, 8 W",
+   "obs": ""
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "L111",
+   "elem": "Aplique nascente da entrada",
+   "x": 12.95,
+   "y": -1.2,
+   "z": "+2,40",
+   "espec": "IP65, 8 W",
+   "obs": ""
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "L112",
+   "elem": "Aplique da porta da lavandaria",
+   "x": 17.3,
+   "y": 2.45,
+   "z": "+2,40",
+   "espec": "IP65, 8 W",
+   "obs": ""
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "L113",
+   "elem": "Aplique do churrasco",
+   "x": -3.95,
+   "y": 10.8,
+   "z": "+2,40",
+   "espec": "IP65, 8 W",
+   "obs": ""
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "L114",
+   "elem": "Cobertura do churrasco",
+   "x": -3.2,
+   "y": 9.6,
+   "z": "+2,40",
+   "espec": "IP65, 8 W",
+   "obs": ""
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "L115",
+   "elem": "Cobertura do churrasco",
+   "x": -3.2,
+   "y": 12.0,
+   "z": "+2,40",
+   "espec": "IP65, 8 W",
+   "obs": ""
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "L116",
+   "elem": "Terraço, na pérgola",
+   "x": 1,
+   "y": 9.2,
+   "z": "+2,40",
+   "espec": "IP65, 8 W",
+   "obs": ""
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "L117",
+   "elem": "Terraço, na pérgola",
+   "x": 5,
+   "y": 9.2,
+   "z": "+2,40",
+   "espec": "IP65, 8 W",
+   "obs": ""
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "L118",
+   "elem": "Terraço, na pérgola",
+   "x": 9,
+   "y": 9.2,
+   "z": "+2,40",
+   "espec": "IP65, 8 W",
+   "obs": ""
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "L119",
+   "elem": "Terraço, na pérgola",
+   "x": 13,
+   "y": 9.2,
+   "z": "+2,40",
+   "espec": "IP65, 8 W",
+   "obs": ""
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "L120",
+   "elem": "Aplique da garagem",
+   "x": -0.9,
+   "y": -9.15,
+   "z": "+2,40",
+   "espec": "IP65, 8 W",
+   "obs": ""
+  },
+  {
+   "sp": "LUZ",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "L121",
+   "elem": "Aplique da garagem",
+   "x": 4.9,
+   "y": -9.15,
+   "z": "+2,40",
+   "espec": "IP65, 8 W",
+   "obs": ""
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "T63",
+   "elem": "Tomada exterior IP55",
+   "x": 5.5,
+   "y": 8.68,
+   "z": "+0,60",
+   "espec": "3G2,5",
+   "obs": ""
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "T64",
+   "elem": "Tomada exterior IP55",
+   "x": 12.6,
+   "y": 8.68,
+   "z": "+0,60",
+   "espec": "3G2,5",
+   "obs": ""
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "T65",
+   "elem": "Tomada exterior IP55",
+   "x": 16.8,
+   "y": 8.68,
+   "z": "+0,60",
+   "espec": "3G2,5",
+   "obs": ""
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "T66",
+   "elem": "Tomada exterior IP55",
+   "x": 10.2,
+   "y": -2.47,
+   "z": "+0,60",
+   "espec": "3G2,5",
+   "obs": ""
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Cozinha",
+   "tag": "F01",
+   "elem": "Placa de indução com extração integrada (ilha)",
+   "x": 1.11,
+   "y": 1.48,
+   "z": "",
+   "espec": "7,4 kW · 5G4",
+   "obs": ""
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Cozinha",
+   "tag": "F02",
+   "elem": "Forno",
+   "x": 2.6,
+   "y": -0.95,
+   "z": "",
+   "espec": "3,5 kW · 3G2,5",
+   "obs": ""
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Cozinha",
+   "tag": "F03",
+   "elem": "Micro-ondas",
+   "x": 2.6,
+   "y": -0.8,
+   "z": "",
+   "espec": "1,5 kW · 3G2,5",
+   "obs": ""
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Cozinha",
+   "tag": "F04",
+   "elem": "Máquina de lavar loiça",
+   "x": -0.55,
+   "y": 1.35,
+   "z": "",
+   "espec": "2,0 kW · 3G2,5",
+   "obs": ""
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Cozinha",
+   "tag": "F05",
+   "elem": "Frigorífico / congelador",
+   "x": 2.6,
+   "y": -1.55,
+   "z": "",
+   "espec": "0,3 kW · 3G2,5",
+   "obs": ""
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Lavandaria",
+   "tag": "F06",
+   "elem": "Torre LG WashTower: lavar",
+   "x": 16.05,
+   "y": 4.25,
+   "z": "",
+   "espec": "2,2 kW · 3G2,5",
+   "obs": ""
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Lavandaria",
+   "tag": "F07",
+   "elem": "Torre LG WashTower: secar (reserva, se a torre só tiver uma ficha)",
+   "x": 15.9,
+   "y": 4.25,
+   "z": "",
+   "espec": "0,9 kW · 3G2,5",
+   "obs": ""
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "F08",
+   "elem": "Bomba de calor 8 kW",
+   "x": -2.12,
+   "y": -7.9,
+   "z": "",
+   "espec": "3,8 kW · 3G6",
+   "obs": ""
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Despensa",
+   "tag": "F09",
+   "elem": "Módulo hidráulico + AQS + bombas",
+   "x": 3.5,
+   "y": 0.52,
+   "z": "",
+   "espec": "0,3 kW · 3G2,5",
+   "obs": ""
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Despensa",
+   "tag": "F10",
+   "elem": "Resistência de apoio AQS (bloqueada na ponta)",
+   "x": 3.8,
+   "y": 0.52,
+   "z": "",
+   "espec": "2,0 kW · 3G2,5",
+   "obs": ""
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Despensa",
+   "tag": "F11",
+   "elem": "VMC + bateria e bomba geotérmica",
+   "x": 4.25,
+   "y": 0.52,
+   "z": "",
+   "espec": "0,2 kW · 3G2,5",
+   "obs": ""
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Garagem",
+   "tag": "F12",
+   "elem": "Wallbox VE 11 kW (gerida)",
+   "x": -1.15,
+   "y": -2.9,
+   "z": "",
+   "espec": "11,0 kW · 5G6",
+   "obs": ""
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Garagem",
+   "tag": "F13",
+   "elem": "Portão da garagem",
+   "x": 2.0,
+   "y": -8.3,
+   "z": "",
+   "espec": "0,4 kW · 3G2,5",
+   "obs": ""
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Lavandaria",
+   "tag": "F14",
+   "elem": "Bastidor, ATI e Home Assistant (UPS)",
+   "x": 16.55,
+   "y": 2.8,
+   "z": "",
+   "espec": "0,4 kW · 3G2,5",
+   "obs": ""
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Sala",
+   "tag": "F15",
+   "elem": "Telas da sala (3) e estores do jantar (3)",
+   "x": 5.85,
+   "y": 8.1,
+   "z": "",
+   "espec": "1,4 kW · 3G1,5",
+   "obs": ""
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Escritório",
+   "tag": "F16",
+   "elem": "Estores do escritório + pérgola",
+   "x": 16.75,
+   "y": 8.05,
+   "z": "",
+   "espec": "0,8 kW · 3G1,5",
+   "obs": ""
+  },
+  {
+   "sp": "TOM",
+   "piso": "p1",
+   "div": "Suite",
+   "tag": "F17",
+   "elem": "Estores piso 1 (6)",
+   "x": 16.75,
+   "y": 8.15,
+   "z": "",
+   "espec": "1,0 kW · 3G1,5",
+   "obs": ""
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Sala",
+   "tag": "F18",
+   "elem": "Ventiloconvectores sala e suite",
+   "x": 12.44,
+   "y": 3.56,
+   "z": "",
+   "espec": "0,1 kW · 3G2,5",
+   "obs": ""
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Escritório",
+   "tag": "F19",
+   "elem": "Aquário: aquecimento, bombas e luz (dentro do móvel, IP44)",
+   "x": 15.4,
+   "y": 4.8,
+   "z": "",
+   "espec": "0,9 kW · 3G2,5",
+   "obs": ""
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Sala",
+   "tag": "F20",
+   "elem": "Lareira a lenha: ventilação, pressostato e CO",
+   "x": 9.45,
+   "y": 4.22,
+   "z": "",
+   "espec": "0,2 kW · 3G2,5",
+   "obs": ""
+  },
+  {
+   "sp": "TOM",
+   "piso": "p1",
+   "div": "I.S. quartos",
+   "tag": "F21",
+   "elem": "Toalheiros (3 × 0,3)",
+   "x": 5.4,
+   "y": 6.2,
+   "z": "",
+   "espec": "0,9 kW · 3G2,5",
+   "obs": ""
+  },
+  {
+   "sp": "TOM",
+   "piso": "lote",
+   "div": "Exterior",
+   "tag": "F22",
+   "elem": "Bomba de rega (reservatório)",
+   "x": 23.0,
+   "y": 11.85,
+   "z": "",
+   "espec": "0,8 kW · 3G4",
+   "obs": ""
+  },
+  {
+   "sp": "TOM",
+   "piso": "lote",
+   "div": "Exterior",
+   "tag": "F23",
+   "elem": "Telas transparentes da pérgola (7 motores)",
+   "x": 5.5,
+   "y": 12.3,
+   "z": "",
+   "espec": "1,0 kW · 3G2,5",
+   "obs": ""
+  },
+  {
+   "sp": "TOM",
+   "piso": "lote",
+   "div": "Exterior",
+   "tag": "F24",
+   "elem": "Pérgola: 2 aquecedores e lareira de vapor (bloqueados na ponta)",
+   "x": 9.05,
+   "y": 12.2,
+   "z": "",
+   "espec": "4,4 kW · 3G4",
+   "obs": ""
+  },
+  {
+   "sp": "TOM",
+   "piso": "lote",
+   "div": "Exterior",
+   "tag": "F25",
+   "elem": "Churrasco: frigorífico e tomada",
+   "x": -4.4,
+   "y": 9.2,
+   "z": "",
+   "espec": "0,5 kW · 3G2,5",
+   "obs": ""
+  },
+  {
+   "sp": "TOM",
+   "piso": "lote",
+   "div": "Exterior",
+   "tag": "F26",
+   "elem": "Piscina: quadro QP (fase 2)",
+   "x": 18.1,
+   "y": 26.5,
+   "z": "",
+   "espec": "1,3 kW · 3G6",
+   "obs": ""
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "I.S. r/c",
+   "tag": "F27",
+   "elem": "Toalheiro elétrico",
+   "x": 15.6,
+   "y": 0.25,
+   "z": "0,60 do chão",
+   "espec": "0,3 kW · 3G2,5",
+   "obs": ""
+  },
+  {
+   "sp": "TOM",
+   "piso": "p1",
+   "div": "I.S. suite",
+   "tag": "F28",
+   "elem": "Toalheiro elétrico",
+   "x": 14.72,
+   "y": 2.2,
+   "z": "0,60 do chão",
+   "espec": "0,3 kW · 3G2,5",
+   "obs": ""
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Lavandaria",
+   "tag": "QE",
+   "elem": "Quadro elétrico QE",
+   "x": 15.75,
+   "y": 2.76,
+   "z": "+1,60",
+   "espec": "180 módulos, IP40",
+   "obs": "eixo a 0,3 m do teto de portas livres; à frente 1,1 m livres"
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Lavandaria",
+   "tag": "ATI",
+   "elem": "ATI + bastidor 12U",
+   "x": 16.55,
+   "y": 2.8,
+   "z": "+1,50",
+   "espec": "600 × 450",
+   "obs": ""
+  },
+  {
+   "sp": "TOM",
+   "piso": "lote",
+   "div": "Exterior",
+   "tag": "PC",
+   "elem": "Portinhola + contador",
+   "x": 35.7,
+   "y": -10.6,
+   "z": "muro",
+   "espec": "17,25 kVA, 3 × 25 A",
+   "obs": ""
+  },
+  {
+   "sp": "TOM",
+   "piso": "rc",
+   "div": "Garagem",
+   "tag": "INV",
+   "elem": "Inversor FV 6 kW trifásico",
+   "x": 5.12,
+   "y": -2.6,
+   "z": "+1,60",
+   "espec": "2 strings × 7",
+   "obs": ""
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Sala",
+   "tag": "D01",
+   "elem": "Tomada 2 × RJ45",
+   "x": 12.44,
+   "y": 5.5,
+   "z": "1,20 do chão",
+   "espec": "Cat6A U/FTP",
+   "obs": "atrás da TV"
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Sala",
+   "tag": "D02",
+   "elem": "Tomada 2 × RJ45",
+   "x": 12.44,
+   "y": 6.45,
+   "z": "0,30 do chão",
+   "espec": "Cat6A U/FTP",
+   "obs": "móvel da TV"
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Escritório",
+   "tag": "D03",
+   "elem": "Tomada 2 × RJ45",
+   "x": 16.75,
+   "y": 6.7,
+   "z": "0,30 do chão",
+   "espec": "Cat6A U/FTP",
+   "obs": "secretária, sob a janela"
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Escritório",
+   "tag": "D04",
+   "elem": "Tomada 2 × RJ45",
+   "x": 16.75,
+   "y": 7.9,
+   "z": "0,55 do chão",
+   "espec": "Cat6A U/FTP",
+   "obs": "impressora"
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Jantar",
+   "tag": "D05",
+   "elem": "Tomada 2 × RJ45",
+   "x": -0.75,
+   "y": 6.4,
+   "z": "0,30 do chão",
+   "espec": "Cat6A U/FTP",
+   "obs": "aparador"
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Garagem",
+   "tag": "D06",
+   "elem": "Tomada 2 × RJ45",
+   "x": 5.15,
+   "y": -3.4,
+   "z": "1,40 do chão",
+   "espec": "Cat6A U/FTP",
+   "obs": "inversor e gestão de energia"
+  },
+  {
+   "sp": "DAD",
+   "piso": "p1",
+   "div": "Quarto 2",
+   "tag": "D07",
+   "elem": "Tomada 2 × RJ45",
+   "x": 1.45,
+   "y": 4.04,
+   "z": "0,30 do chão",
+   "espec": "Cat6A U/FTP",
+   "obs": "secretária"
+  },
+  {
+   "sp": "DAD",
+   "piso": "p1",
+   "div": "Quarto 3",
+   "tag": "D08",
+   "elem": "Tomada 2 × RJ45",
+   "x": -0.75,
+   "y": 7.25,
+   "z": "0,30 do chão",
+   "espec": "Cat6A U/FTP",
+   "obs": "secretária, sob a janela"
+  },
+  {
+   "sp": "DAD",
+   "piso": "p1",
+   "div": "Suite",
+   "tag": "D09",
+   "elem": "Tomada 2 × RJ45",
+   "x": 15.6,
+   "y": 4.16,
+   "z": "0,30 do chão",
+   "espec": "Cat6A U/FTP",
+   "obs": "móvel da TV"
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Sala",
+   "tag": "TV01",
+   "elem": "Tomada coaxial TV",
+   "x": 12.44,
+   "y": 6.1,
+   "z": "1,20 do chão",
+   "espec": "Coaxial RG6 T100",
+   "obs": ""
+  },
+  {
+   "sp": "DAD",
+   "piso": "p1",
+   "div": "Suite",
+   "tag": "TV02",
+   "elem": "Tomada coaxial TV",
+   "x": 16.0,
+   "y": 4.16,
+   "z": "0,30 do chão",
+   "espec": "Coaxial RG6 T100",
+   "obs": ""
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Hall",
+   "tag": "AP01",
+   "elem": "Ponto de acesso Wi-Fi 7 PoE",
+   "x": 7.4,
+   "y": 2.6,
+   "z": "teto",
+   "espec": "Cat6A U/FTP",
+   "obs": ""
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Escritório",
+   "tag": "AP02",
+   "elem": "Ponto de acesso Wi-Fi 7 PoE",
+   "x": 13.9,
+   "y": 6.8,
+   "z": "teto",
+   "espec": "Cat6A U/FTP",
+   "obs": ""
+  },
+  {
+   "sp": "DAD",
+   "piso": "p1",
+   "div": "Corredor p1",
+   "tag": "AP03",
+   "elem": "Ponto de acesso Wi-Fi 7 PoE",
+   "x": 4.4,
+   "y": 4.6,
+   "z": "teto",
+   "espec": "Cat6A U/FTP",
+   "obs": ""
+  },
+  {
+   "sp": "DAD",
+   "piso": "p1",
+   "div": "Suite",
+   "tag": "AP04",
+   "elem": "Ponto de acesso Wi-Fi 7 PoE",
+   "x": 14.8,
+   "y": 5.4,
+   "z": "teto",
+   "espec": "Cat6A U/FTP",
+   "obs": ""
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "AP05",
+   "elem": "Ponto de acesso exterior PoE",
+   "x": 6.4,
+   "y": 9.0,
+   "z": "+2,60",
+   "espec": "Cat6A U/FTP",
+   "obs": ""
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Hall",
+   "tag": "F29",
+   "elem": "Detetor interligado (ótico de fumo)",
+   "x": 9.2,
+   "y": 2.0,
+   "z": "teto",
+   "espec": "Zigbee",
+   "obs": "autónomo com pilha de 10 anos + relé para HA"
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Corredor r/c",
+   "tag": "F30",
+   "elem": "Detetor interligado (ótico de fumo)",
+   "x": 13.5,
+   "y": 1.6,
+   "z": "teto",
+   "espec": "Zigbee",
+   "obs": "autónomo com pilha de 10 anos + relé para HA"
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Cozinha",
+   "tag": "F31",
+   "elem": "Detetor interligado (térmico)",
+   "x": 1.8,
+   "y": 3.6,
+   "z": "teto",
+   "espec": "Zigbee",
+   "obs": "autónomo com pilha de 10 anos + relé para HA"
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Jantar",
+   "tag": "F32",
+   "elem": "Detetor interligado (ótico de fumo)",
+   "x": 3.0,
+   "y": 5.0,
+   "z": "teto",
+   "espec": "Zigbee",
+   "obs": "autónomo com pilha de 10 anos + relé para HA"
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Garagem",
+   "tag": "F33",
+   "elem": "Detetor interligado (térmico + CO)",
+   "x": 2.0,
+   "y": -5.4,
+   "z": "teto",
+   "espec": "Zigbee",
+   "obs": "autónomo com pilha de 10 anos + relé para HA"
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Sala",
+   "tag": "F34",
+   "elem": "Detetor interligado (ótico de fumo)",
+   "x": 9.9,
+   "y": 6.2,
+   "z": "teto",
+   "espec": "Zigbee",
+   "obs": "autónomo com pilha de 10 anos + relé para HA"
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Escritório",
+   "tag": "F35",
+   "elem": "Detetor interligado (ótico de fumo)",
+   "x": 14.8,
+   "y": 5.4,
+   "z": "teto",
+   "espec": "Zigbee",
+   "obs": "autónomo com pilha de 10 anos + relé para HA"
+  },
+  {
+   "sp": "DAD",
+   "piso": "p1",
+   "div": "Corredor p1",
+   "tag": "F36",
+   "elem": "Detetor interligado (ótico de fumo)",
+   "x": 4.4,
+   "y": 2.85,
+   "z": "teto",
+   "espec": "Zigbee",
+   "obs": "autónomo com pilha de 10 anos + relé para HA"
+  },
+  {
+   "sp": "DAD",
+   "piso": "p1",
+   "div": "Passadiço",
+   "tag": "F37",
+   "elem": "Detetor interligado (ótico de fumo)",
+   "x": 9.1,
+   "y": 2.2,
+   "z": "teto",
+   "espec": "Zigbee",
+   "obs": "autónomo com pilha de 10 anos + relé para HA"
+  },
+  {
+   "sp": "DAD",
+   "piso": "p1",
+   "div": "Suite",
+   "tag": "F38",
+   "elem": "Detetor interligado (ótico de fumo)",
+   "x": 14.6,
+   "y": 6.0,
+   "z": "teto",
+   "espec": "Zigbee",
+   "obs": "autónomo com pilha de 10 anos + relé para HA"
+  },
+  {
+   "sp": "DAD",
+   "piso": "p1",
+   "div": "Quarto 2",
+   "tag": "F39",
+   "elem": "Detetor interligado (ótico de fumo)",
+   "x": 1.7,
+   "y": 1.9,
+   "z": "teto",
+   "espec": "Zigbee",
+   "obs": "autónomo com pilha de 10 anos + relé para HA"
+  },
+  {
+   "sp": "DAD",
+   "piso": "p1",
+   "div": "Quarto 3",
+   "tag": "F40",
+   "elem": "Detetor interligado (ótico de fumo)",
+   "x": 1.7,
+   "y": 6.2,
+   "z": "teto",
+   "espec": "Zigbee",
+   "obs": "autónomo com pilha de 10 anos + relé para HA"
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Entrada",
+   "tag": "P01",
+   "elem": "Sensor de presença",
+   "x": 8.17,
+   "y": -0.79,
+   "z": "teto",
+   "espec": "Zigbee",
+   "obs": "Zigbee; nas I.S. mede também humidade (reforço da VMC)"
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Hall",
+   "tag": "P02",
+   "elem": "Sensor de presença",
+   "x": 8.27,
+   "y": 2.08,
+   "z": "teto",
+   "espec": "Zigbee",
+   "obs": "Zigbee; nas I.S. mede também humidade (reforço da VMC)"
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Corredor r/c",
+   "tag": "P03",
+   "elem": "Sensor de presença",
+   "x": 13.3,
+   "y": 2.87,
+   "z": "teto",
+   "espec": "Zigbee",
+   "obs": "Zigbee; nas I.S. mede também humidade (reforço da VMC)"
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "I.S. r/c",
+   "tag": "P04",
+   "elem": "Sensor de presença",
+   "x": 15.37,
+   "y": 1.63,
+   "z": "teto",
+   "espec": "Zigbee",
+   "obs": "Zigbee; nas I.S. mede também humidade (reforço da VMC)"
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Lavandaria",
+   "tag": "P05",
+   "elem": "Sensor de presença",
+   "x": 15.37,
+   "y": 3.83,
+   "z": "teto",
+   "espec": "Zigbee",
+   "obs": "Zigbee; nas I.S. mede também humidade (reforço da VMC)"
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Despensa",
+   "tag": "P06",
+   "elem": "Sensor de presença",
+   "x": 4.03,
+   "y": 2.13,
+   "z": "teto",
+   "espec": "Zigbee",
+   "obs": "Zigbee; nas I.S. mede também humidade (reforço da VMC)"
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Garagem",
+   "tag": "P07",
+   "elem": "Sensor de presença",
+   "x": 1.22,
+   "y": -4.62,
+   "z": "teto",
+   "espec": "Zigbee",
+   "obs": "Zigbee; nas I.S. mede também humidade (reforço da VMC)"
+  },
+  {
+   "sp": "DAD",
+   "piso": "p1",
+   "div": "Corredor p1",
+   "tag": "P08",
+   "elem": "Sensor de presença",
+   "x": 4.13,
+   "y": 3.9,
+   "z": "teto",
+   "espec": "Zigbee",
+   "obs": "Zigbee; nas I.S. mede também humidade (reforço da VMC)"
+  },
+  {
+   "sp": "DAD",
+   "piso": "p1",
+   "div": "I.S. quartos",
+   "tag": "P09",
+   "elem": "Sensor de presença",
+   "x": 4.13,
+   "y": 7.19,
+   "z": "teto",
+   "espec": "Zigbee",
+   "obs": "Zigbee; nas I.S. mede também humidade (reforço da VMC)"
+  },
+  {
+   "sp": "DAD",
+   "piso": "p1",
+   "div": "Passadiço",
+   "tag": "P10",
+   "elem": "Sensor de presença",
+   "x": 8.27,
+   "y": 2.66,
+   "z": "teto",
+   "espec": "Zigbee",
+   "obs": "Zigbee; nas I.S. mede também humidade (reforço da VMC)"
+  },
+  {
+   "sp": "DAD",
+   "piso": "p1",
+   "div": "Closet",
+   "tag": "P11",
+   "elem": "Sensor de presença",
+   "x": 13.37,
+   "y": 2.5,
+   "z": "teto",
+   "espec": "Zigbee",
+   "obs": "Zigbee; nas I.S. mede também humidade (reforço da VMC)"
+  },
+  {
+   "sp": "DAD",
+   "piso": "p1",
+   "div": "I.S. suite",
+   "tag": "P12",
+   "elem": "Sensor de presença",
+   "x": 15.49,
+   "y": 2.5,
+   "z": "teto",
+   "espec": "Zigbee",
+   "obs": "Zigbee; nas I.S. mede também humidade (reforço da VMC)"
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Cozinha",
+   "tag": "W01",
+   "elem": "Sensor de fuga de água",
+   "x": -0.4,
+   "y": 1.8,
+   "z": "pavimento",
+   "espec": "Zigbee",
+   "obs": "fecha a electroválvula geral"
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Lavandaria",
+   "tag": "W02",
+   "elem": "Sensor de fuga de água",
+   "x": 15.3,
+   "y": 4.4,
+   "z": "pavimento",
+   "espec": "Zigbee",
+   "obs": "fecha a electroválvula geral"
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Despensa",
+   "tag": "W03",
+   "elem": "Sensor de fuga de água",
+   "x": 4.6,
+   "y": 0.75,
+   "z": "pavimento",
+   "espec": "Zigbee",
+   "obs": "fecha a electroválvula geral"
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "I.S. r/c",
+   "tag": "W04",
+   "elem": "Sensor de fuga de água",
+   "x": 16.4,
+   "y": 1.2,
+   "z": "pavimento",
+   "espec": "Zigbee",
+   "obs": "fecha a electroválvula geral"
+  },
+  {
+   "sp": "DAD",
+   "piso": "p1",
+   "div": "I.S. quartos",
+   "tag": "W05",
+   "elem": "Sensor de fuga de água",
+   "x": 3.6,
+   "y": 6.7,
+   "z": "pavimento",
+   "espec": "Zigbee",
+   "obs": "fecha a electroválvula geral"
+  },
+  {
+   "sp": "DAD",
+   "piso": "p1",
+   "div": "I.S. suite",
+   "tag": "W06",
+   "elem": "Sensor de fuga de água",
+   "x": 16.5,
+   "y": 1.4,
+   "z": "pavimento",
+   "espec": "Zigbee",
+   "obs": "fecha a electroválvula geral"
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Jantar",
+   "tag": "M01",
+   "elem": "Motor de estore/tela (vidraça jantar, pano 1)",
+   "x": 0.95,
+   "y": 8.18,
+   "z": "caixa exterior, +2,50",
+   "espec": "4G1,5 motores",
+   "obs": "2,70 × 2,50 m"
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Jantar",
+   "tag": "M02",
+   "elem": "Motor de estore/tela (vidraça jantar, pano 2)",
+   "x": 3.65,
+   "y": 8.18,
+   "z": "caixa exterior, +2,50",
+   "espec": "4G1,5 motores",
+   "obs": "2,70 × 2,50 m"
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Sala",
+   "tag": "M03",
+   "elem": "Motor de estore/tela (vidraça sala (pé-direito duplo), pano 1)",
+   "x": 7.03,
+   "y": 8.18,
+   "z": "caixa exterior, +5,40",
+   "espec": "4G1,5 motores",
+   "obs": "2,07 × 5,40 m"
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Sala",
+   "tag": "M04",
+   "elem": "Motor de estore/tela (vidraça sala (pé-direito duplo), pano 2)",
+   "x": 9.1,
+   "y": 8.18,
+   "z": "caixa exterior, +5,40",
+   "espec": "4G1,5 motores",
+   "obs": "2,07 × 5,40 m"
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Sala",
+   "tag": "M05",
+   "elem": "Motor de estore/tela (vidraça sala (pé-direito duplo), pano 3)",
+   "x": 11.17,
+   "y": 8.18,
+   "z": "caixa exterior, +5,40",
+   "espec": "4G1,5 motores",
+   "obs": "2,07 × 5,40 m"
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Escritório",
+   "tag": "M06",
+   "elem": "Motor de estore/tela (vidraça escritório)",
+   "x": 14.8,
+   "y": 8.18,
+   "z": "caixa exterior, +2,50",
+   "espec": "4G1,5 motores",
+   "obs": "3,60 × 2,50 m"
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Jantar",
+   "tag": "M07",
+   "elem": "Motor de estore/tela (janela jantar)",
+   "x": -0.78,
+   "y": 5.9,
+   "z": "caixa exterior, +2,20",
+   "espec": "4G1,5 motores",
+   "obs": "3,00 × 1,15 m"
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Escritório",
+   "tag": "M08",
+   "elem": "Motor de estore/tela (janela escritório)",
+   "x": 16.78,
+   "y": 6.7,
+   "z": "caixa exterior, +2,20",
+   "espec": "4G1,5 motores",
+   "obs": "2,20 × 1,30 m"
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Cozinha",
+   "tag": "M09",
+   "elem": "Motor de estore/tela (janela cozinha)",
+   "x": -0.78,
+   "y": 2.2,
+   "z": "caixa exterior, +2,20",
+   "espec": "4G1,5 motores",
+   "obs": "2,40 × 1,15 m"
+  },
+  {
+   "sp": "DAD",
+   "piso": "p1",
+   "div": "Quarto 3",
+   "tag": "M10",
+   "elem": "Motor de estore/tela (vidraça quarto 3)",
+   "x": 1.1,
+   "y": 8.18,
+   "z": "caixa exterior, +5,50",
+   "espec": "4G1,5 motores",
+   "obs": "3,40 × 2,50 m"
+  },
+  {
+   "sp": "DAD",
+   "piso": "p1",
+   "div": "Suite",
+   "tag": "M11",
+   "elem": "Motor de estore/tela (vidraça suite)",
+   "x": 14.8,
+   "y": 8.18,
+   "z": "caixa exterior, +5,50",
+   "espec": "4G1,5 motores",
+   "obs": "3,60 × 2,50 m"
+  },
+  {
+   "sp": "DAD",
+   "piso": "p1",
+   "div": "Quarto 2",
+   "tag": "M12",
+   "elem": "Motor de estore/tela (janela quarto 2)",
+   "x": -0.78,
+   "y": 2.2,
+   "z": "caixa exterior, +5,20",
+   "espec": "4G1,5 motores",
+   "obs": "2,40 × 1,30 m"
+  },
+  {
+   "sp": "DAD",
+   "piso": "p1",
+   "div": "Quarto 3",
+   "tag": "M13",
+   "elem": "Motor de estore/tela (janela quarto 3)",
+   "x": -0.78,
+   "y": 6.3,
+   "z": "caixa exterior, +5,20",
+   "espec": "4G1,5 motores",
+   "obs": "2,60 × 1,30 m"
+  },
+  {
+   "sp": "DAD",
+   "piso": "p1",
+   "div": "Suite",
+   "tag": "M14",
+   "elem": "Motor de estore/tela (janela suite)",
+   "x": 16.78,
+   "y": 6.4,
+   "z": "caixa exterior, +5,20",
+   "espec": "4G1,5 motores",
+   "obs": "2,80 × 1,30 m"
+  },
+  {
+   "sp": "DAD",
+   "piso": "p1",
+   "div": "I.S. quartos",
+   "tag": "M15",
+   "elem": "Motor de estore/tela (janela i.s. quartos)",
+   "x": 4.1,
+   "y": 8.18,
+   "z": "caixa exterior, +5,20",
+   "espec": "4G1,5 motores",
+   "obs": "1,00 × 0,80 m"
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "M16",
+   "elem": "Motor da pérgola (lâminas)",
+   "x": 16.6,
+   "y": 9.0,
+   "z": "+2,60",
+   "espec": "4G1,5 motores",
+   "obs": "sensores de vento e chuva; recolhe/abre acima de 60 km/h conforme fabricante"
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "C01",
+   "elem": "Videoporteiro PoE",
+   "x": 9.65,
+   "y": -2.42,
+   "z": "+1,20",
+   "espec": "Cat6A U/FTP",
+   "obs": ""
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "C02",
+   "elem": "Câmara PoE (garagem/acesso)",
+   "x": 5.0,
+   "y": -9.05,
+   "z": "+2,70",
+   "espec": "Cat6A U/FTP",
+   "obs": ""
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "C03",
+   "elem": "Câmara PoE (jardim)",
+   "x": 12.6,
+   "y": 8.75,
+   "z": "+2,70",
+   "espec": "Cat6A U/FTP",
+   "obs": ""
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "C04",
+   "elem": "Câmara PoE (canil e horta)",
+   "x": 17.3,
+   "y": 0.6,
+   "z": "+2,70",
+   "espec": "Cat6A U/FTP",
+   "obs": ""
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Hall",
+   "tag": "C05",
+   "elem": "Painel Home Assistant PoE",
+   "x": 5.74,
+   "y": 1.1,
+   "z": "+1,45",
+   "espec": "Cat6A U/FTP",
+   "obs": ""
+  },
+  {
+   "sp": "DAD",
+   "piso": "p1",
+   "div": "Corredor p1",
+   "tag": "C06",
+   "elem": "Painel Home Assistant PoE",
+   "x": 5.42,
+   "y": 4.3,
+   "z": "+4,45",
+   "espec": "Cat6A U/FTP",
+   "obs": ""
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Sala",
+   "tag": "TH01",
+   "elem": "Termóstato com sonda de humidade",
+   "x": 5.76,
+   "y": 3.7,
+   "z": "1,45 do chão",
+   "espec": "Comando (J-Y(St)Y 2×2×0,8)",
+   "obs": ""
+  },
+  {
+   "sp": "DAD",
+   "piso": "p1",
+   "div": "Suite",
+   "tag": "TH02",
+   "elem": "Termóstato com sonda de humidade",
+   "x": 14.0,
+   "y": 4.16,
+   "z": "1,45 do chão",
+   "espec": "Comando (J-Y(St)Y 2×2×0,8)",
+   "obs": ""
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Cozinha",
+   "tag": "TH03",
+   "elem": "Termóstato com sonda de humidade",
+   "x": 0.25,
+   "y": 4.18,
+   "z": "1,45 do chão",
+   "espec": "Comando (J-Y(St)Y 2×2×0,8)",
+   "obs": ""
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Jantar",
+   "tag": "TH04",
+   "elem": "Termóstato com sonda de humidade",
+   "x": 2.4,
+   "y": 4.5,
+   "z": "1,45 do chão",
+   "espec": "Comando (J-Y(St)Y 2×2×0,8)",
+   "obs": ""
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "Escritório",
+   "tag": "TH05",
+   "elem": "Termóstato com sonda de humidade",
+   "x": 13.8,
+   "y": 4.76,
+   "z": "1,45 do chão",
+   "espec": "Comando (J-Y(St)Y 2×2×0,8)",
+   "obs": ""
+  },
+  {
+   "sp": "DAD",
+   "piso": "p1",
+   "div": "Quarto 2",
+   "tag": "TH06",
+   "elem": "Termóstato com sonda de humidade",
+   "x": 3.04,
+   "y": 3.4,
+   "z": "1,45 do chão",
+   "espec": "Comando (J-Y(St)Y 2×2×0,8)",
+   "obs": ""
+  },
+  {
+   "sp": "DAD",
+   "piso": "p1",
+   "div": "Quarto 3",
+   "tag": "TH07",
+   "elem": "Termóstato com sonda de humidade",
+   "x": 3.04,
+   "y": 5.4,
+   "z": "1,45 do chão",
+   "espec": "Comando (J-Y(St)Y 2×2×0,8)",
+   "obs": ""
+  },
+  {
+   "sp": "DAD",
+   "piso": "p1",
+   "div": "I.S. suite",
+   "tag": "TH08",
+   "elem": "Termóstato com sonda de humidade",
+   "x": 14.76,
+   "y": 1.95,
+   "z": "1,45 do chão",
+   "espec": "Comando (J-Y(St)Y 2×2×0,8)",
+   "obs": ""
+  },
+  {
+   "sp": "DAD",
+   "piso": "p1",
+   "div": "I.S. quartos",
+   "tag": "TH09",
+   "elem": "Termóstato com sonda de humidade",
+   "x": 5.2,
+   "y": 5.56,
+   "z": "1,45 do chão",
+   "espec": "Comando (J-Y(St)Y 2×2×0,8)",
+   "obs": ""
+  },
+  {
+   "sp": "DAD",
+   "piso": "rc",
+   "div": "I.S. r/c",
+   "tag": "TH10",
+   "elem": "Termóstato com sonda de humidade",
+   "x": 16.75,
+   "y": 1.55,
+   "z": "1,45 do chão",
+   "espec": "Comando (J-Y(St)Y 2×2×0,8)",
+   "obs": ""
+  },
+  {
+   "sp": "AGU",
+   "piso": "rc",
+   "div": "I.S. r/c",
+   "tag": "A01",
+   "elem": "Lavatório",
+   "x": 16.75,
+   "y": 2.1,
+   "z": "0,55",
+   "espec": "AF 0,10 · AQ 0,10 l/s",
+   "obs": ""
+  },
+  {
+   "sp": "AGU",
+   "piso": "rc",
+   "div": "I.S. r/c",
+   "tag": "A02",
+   "elem": "Sanita",
+   "x": 16.65,
+   "y": 0.95,
+   "z": "0,20",
+   "espec": "AF 0,10 l/s",
+   "obs": ""
+  },
+  {
+   "sp": "AGU",
+   "piso": "rc",
+   "div": "I.S. r/c",
+   "tag": "A03",
+   "elem": "Duche",
+   "x": 15.15,
+   "y": 2.15,
+   "z": "1,10",
+   "espec": "AF 0,15 · AQ 0,15 l/s",
+   "obs": ""
+  },
+  {
+   "sp": "AGU",
+   "piso": "p1",
+   "div": "I.S. quartos",
+   "tag": "A04",
+   "elem": "Lavatório",
+   "x": 3.5,
+   "y": 6.1,
+   "z": "3,55",
+   "espec": "AF 0,10 · AQ 0,10 l/s",
+   "obs": ""
+  },
+  {
+   "sp": "AGU",
+   "piso": "p1",
+   "div": "I.S. quartos",
+   "tag": "A05",
+   "elem": "Sanita",
+   "x": 5.22,
+   "y": 6.85,
+   "z": "3,20",
+   "espec": "AF 0,10 l/s",
+   "obs": ""
+  },
+  {
+   "sp": "AGU",
+   "piso": "p1",
+   "div": "I.S. quartos",
+   "tag": "A06",
+   "elem": "Duche",
+   "x": 4.1,
+   "y": 7.9,
+   "z": "4,10",
+   "espec": "AF 0,15 · AQ 0,15 l/s",
+   "obs": ""
+  },
+  {
+   "sp": "AGU",
+   "piso": "p1",
+   "div": "I.S. suite",
+   "tag": "A07",
+   "elem": "Lavatório 1",
+   "x": 16.7,
+   "y": 1.43,
+   "z": "3,55",
+   "espec": "AF 0,10 · AQ 0,10 l/s",
+   "obs": ""
+  },
+  {
+   "sp": "AGU",
+   "piso": "p1",
+   "div": "I.S. suite",
+   "tag": "A08",
+   "elem": "Lavatório 2",
+   "x": 16.7,
+   "y": 2.17,
+   "z": "3,55",
+   "espec": "AF 0,10 · AQ 0,10 l/s",
+   "obs": ""
+  },
+  {
+   "sp": "AGU",
+   "piso": "p1",
+   "div": "I.S. suite",
+   "tag": "A09",
+   "elem": "Sanita",
+   "x": 16.05,
+   "y": 0.23,
+   "z": "3,20",
+   "espec": "AF 0,10 l/s",
+   "obs": ""
+  },
+  {
+   "sp": "AGU",
+   "piso": "p1",
+   "div": "I.S. suite",
+   "tag": "A10",
+   "elem": "Bidé",
+   "x": 15.15,
+   "y": 0.3,
+   "z": "3,55",
+   "espec": "AF 0,10 · AQ 0,10 l/s",
+   "obs": ""
+  },
+  {
+   "sp": "AGU",
+   "piso": "p1",
+   "div": "I.S. suite",
+   "tag": "A11",
+   "elem": "Duche 1",
+   "x": 15.21,
+   "y": 3.8,
+   "z": "4,10",
+   "espec": "AF 0,15 · AQ 0,15 l/s",
+   "obs": ""
+  },
+  {
+   "sp": "AGU",
+   "piso": "p1",
+   "div": "I.S. suite",
+   "tag": "A12",
+   "elem": "Duche 2",
+   "x": 16.3,
+   "y": 3.8,
+   "z": "4,10",
+   "espec": "AF 0,15 · AQ 0,15 l/s",
+   "obs": ""
+  },
+  {
+   "sp": "AGU",
+   "piso": "rc",
+   "div": "Cozinha",
+   "tag": "A13",
+   "elem": "Lava-loiça",
+   "x": -0.55,
+   "y": 2.2,
+   "z": "0,55",
+   "espec": "AF 0,20 · AQ 0,20 l/s",
+   "obs": ""
+  },
+  {
+   "sp": "AGU",
+   "piso": "rc",
+   "div": "Cozinha",
+   "tag": "A14",
+   "elem": "Máquina de lavar loiça",
+   "x": -0.55,
+   "y": 1.35,
+   "z": "0,55",
+   "espec": "AF 0,15 l/s",
+   "obs": ""
+  },
+  {
+   "sp": "AGU",
+   "piso": "rc",
+   "div": "Lavandaria",
+   "tag": "A15",
+   "elem": "Máquina de lavar roupa",
+   "x": 16.05,
+   "y": 4.3,
+   "z": "0,55",
+   "espec": "AF 0,20 l/s",
+   "obs": ""
+  },
+  {
+   "sp": "AGU",
+   "piso": "rc",
+   "div": "Lavandaria",
+   "tag": "A16",
+   "elem": "Tanque",
+   "x": 14.95,
+   "y": 4.25,
+   "z": "0,55",
+   "espec": "AF 0,20 · AQ 0,20 l/s",
+   "obs": ""
+  },
+  {
+   "sp": "AGU",
+   "piso": "rc",
+   "div": "Garagem, recanto",
+   "tag": "A17",
+   "elem": "Duche dos cães",
+   "x": 4.8,
+   "y": -0.6,
+   "z": "1,10",
+   "espec": "AF 0,20 · AQ 0,20 l/s",
+   "obs": ""
+  },
+  {
+   "sp": "AGU",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "A18",
+   "elem": "Boca de lavagem N",
+   "x": 5.62,
+   "y": -3.0,
+   "z": "+0,50",
+   "espec": "AF 0,30 l/s, válvula antipoluição",
+   "obs": ""
+  },
+  {
+   "sp": "AGU",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "A19",
+   "elem": "Boca de lavagem S",
+   "x": 5.5,
+   "y": 8.72,
+   "z": "+0,50",
+   "espec": "AF 0,30 l/s, válvula antipoluição",
+   "obs": ""
+  },
+  {
+   "sp": "AGU",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "A20",
+   "elem": "Boca de lavagem canil",
+   "x": 23.0,
+   "y": -9.9,
+   "z": "+0,50",
+   "espec": "AF 0,30 l/s, válvula antipoluição",
+   "obs": ""
+  },
+  {
+   "sp": "AGU",
+   "piso": "lote",
+   "div": "Exterior",
+   "tag": "A21",
+   "elem": "Contador de água",
+   "x": 35.7,
+   "y": -11.0,
+   "z": "muro",
+   "espec": "DN20",
+   "obs": ""
+  },
+  {
+   "sp": "AGU",
+   "piso": "rc",
+   "div": "Despensa",
+   "tag": "CL1",
+   "elem": "Coletor CL1",
+   "x": 5.2,
+   "y": 0.45,
+   "z": "+0,60",
+   "espec": "AF+AQ+ret.",
+   "obs": "corte geral, filtro, redutor 3 bar, electroválvula"
+  },
+  {
+   "sp": "AGU",
+   "piso": "rc",
+   "div": "Lavandaria",
+   "tag": "CL2",
+   "elem": "Coletor CL2",
+   "x": 14.75,
+   "y": 4.3,
+   "z": "+0,50",
+   "espec": "AF+AQ",
+   "obs": "no móvel da lavandaria"
+  },
+  {
+   "sp": "AGU",
+   "piso": "rc",
+   "div": "Despensa",
+   "tag": "AQS",
+   "elem": "Depósito AQS 300 L",
+   "x": 3.5,
+   "y": 0.52,
+   "z": "0,00",
+   "espec": "Ø650 × 1 700",
+   "obs": ""
+  },
+  {
+   "sp": "ESG",
+   "piso": "rc",
+   "div": "I.S. r/c",
+   "tag": "E01",
+   "elem": "Lavatório",
+   "x": 16.75,
+   "y": 2.1,
+   "z": "",
+   "espec": "ramal Ø40 · 30 l/min",
+   "obs": ""
+  },
+  {
+   "sp": "ESG",
+   "piso": "rc",
+   "div": "I.S. r/c",
+   "tag": "E02",
+   "elem": "Sanita",
+   "x": 16.65,
+   "y": 0.95,
+   "z": "",
+   "espec": "ramal Ø110 · 90 l/min",
+   "obs": ""
+  },
+  {
+   "sp": "ESG",
+   "piso": "rc",
+   "div": "I.S. r/c",
+   "tag": "E03",
+   "elem": "Duche",
+   "x": 15.15,
+   "y": 2.15,
+   "z": "",
+   "espec": "ramal Ø50 · 30 l/min",
+   "obs": ""
+  },
+  {
+   "sp": "ESG",
+   "piso": "p1",
+   "div": "I.S. quartos",
+   "tag": "E04",
+   "elem": "Lavatório",
+   "x": 3.5,
+   "y": 6.1,
+   "z": "",
+   "espec": "ramal Ø40 · 30 l/min",
+   "obs": ""
+  },
+  {
+   "sp": "ESG",
+   "piso": "p1",
+   "div": "I.S. quartos",
+   "tag": "E05",
+   "elem": "Sanita",
+   "x": 5.22,
+   "y": 6.85,
+   "z": "",
+   "espec": "ramal Ø110 · 90 l/min",
+   "obs": ""
+  },
+  {
+   "sp": "ESG",
+   "piso": "p1",
+   "div": "I.S. quartos",
+   "tag": "E06",
+   "elem": "Duche",
+   "x": 4.1,
+   "y": 7.9,
+   "z": "",
+   "espec": "ramal Ø50 · 30 l/min",
+   "obs": ""
+  },
+  {
+   "sp": "ESG",
+   "piso": "p1",
+   "div": "I.S. suite",
+   "tag": "E07",
+   "elem": "Lavatório 1",
+   "x": 16.7,
+   "y": 1.43,
+   "z": "",
+   "espec": "ramal Ø40 · 30 l/min",
+   "obs": ""
+  },
+  {
+   "sp": "ESG",
+   "piso": "p1",
+   "div": "I.S. suite",
+   "tag": "E08",
+   "elem": "Lavatório 2",
+   "x": 16.7,
+   "y": 2.17,
+   "z": "",
+   "espec": "ramal Ø40 · 30 l/min",
+   "obs": ""
+  },
+  {
+   "sp": "ESG",
+   "piso": "p1",
+   "div": "I.S. suite",
+   "tag": "E09",
+   "elem": "Sanita",
+   "x": 16.05,
+   "y": 0.23,
+   "z": "",
+   "espec": "ramal Ø110 · 90 l/min",
+   "obs": ""
+  },
+  {
+   "sp": "ESG",
+   "piso": "p1",
+   "div": "I.S. suite",
+   "tag": "E10",
+   "elem": "Bidé",
+   "x": 15.15,
+   "y": 0.3,
+   "z": "",
+   "espec": "ramal Ø40 · 30 l/min",
+   "obs": ""
+  },
+  {
+   "sp": "ESG",
+   "piso": "p1",
+   "div": "I.S. suite",
+   "tag": "E11",
+   "elem": "Duche 1",
+   "x": 15.21,
+   "y": 3.8,
+   "z": "",
+   "espec": "ramal Ø50 · 30 l/min",
+   "obs": ""
+  },
+  {
+   "sp": "ESG",
+   "piso": "p1",
+   "div": "I.S. suite",
+   "tag": "E12",
+   "elem": "Duche 2",
+   "x": 16.3,
+   "y": 3.8,
+   "z": "",
+   "espec": "ramal Ø50 · 30 l/min",
+   "obs": ""
+  },
+  {
+   "sp": "ESG",
+   "piso": "rc",
+   "div": "Cozinha",
+   "tag": "E13",
+   "elem": "Lava-loiça",
+   "x": -0.55,
+   "y": 2.2,
+   "z": "",
+   "espec": "ramal Ø50 · 30 l/min",
+   "obs": ""
+  },
+  {
+   "sp": "ESG",
+   "piso": "rc",
+   "div": "Cozinha",
+   "tag": "E14",
+   "elem": "Máquina de lavar loiça",
+   "x": -0.55,
+   "y": 1.35,
+   "z": "",
+   "espec": "ramal Ø50 · 60 l/min",
+   "obs": ""
+  },
+  {
+   "sp": "ESG",
+   "piso": "rc",
+   "div": "Lavandaria",
+   "tag": "E15",
+   "elem": "Máquina de lavar roupa",
+   "x": 16.05,
+   "y": 4.3,
+   "z": "",
+   "espec": "ramal Ø50 · 60 l/min",
+   "obs": ""
+  },
+  {
+   "sp": "ESG",
+   "piso": "rc",
+   "div": "Lavandaria",
+   "tag": "E16",
+   "elem": "Tanque",
+   "x": 14.95,
+   "y": 4.25,
+   "z": "",
+   "espec": "ramal Ø50 · 30 l/min",
+   "obs": ""
+  },
+  {
+   "sp": "ESG",
+   "piso": "rc",
+   "div": "Garagem, recanto",
+   "tag": "E17",
+   "elem": "Duche dos cães",
+   "x": 4.8,
+   "y": -0.6,
+   "z": "",
+   "espec": "ramal Ø50 · 30 l/min",
+   "obs": ""
+  },
+  {
+   "sp": "ESG",
+   "piso": "lote",
+   "div": "Exterior",
+   "tag": "CV0",
+   "elem": "Caixa de visita CV0",
+   "x": -1.75,
+   "y": 2.9,
+   "z": "−0,85",
+   "espec": "0,60 × 0,60",
+   "obs": "soleira à cota 171,65"
+  },
+  {
+   "sp": "ESG",
+   "piso": "lote",
+   "div": "Exterior",
+   "tag": "CV1",
+   "elem": "Caixa de visita CV1",
+   "x": -1.75,
+   "y": 5.9,
+   "z": "−0,91",
+   "espec": "0,60 × 0,60",
+   "obs": "soleira à cota 171,59"
+  },
+  {
+   "sp": "ESG",
+   "piso": "lote",
+   "div": "Exterior",
+   "tag": "CV2",
+   "elem": "Caixa de visita CV2",
+   "x": -1.75,
+   "y": 9.3,
+   "z": "−0,98",
+   "espec": "0,60 × 0,60",
+   "obs": "soleira à cota 171,52"
+  },
+  {
+   "sp": "ESG",
+   "piso": "lote",
+   "div": "Exterior",
+   "tag": "CV3",
+   "elem": "Caixa de visita CV3",
+   "x": 5.25,
+   "y": 9.3,
+   "z": "−1,12",
+   "espec": "0,60 × 0,60",
+   "obs": "soleira à cota 171,38"
+  },
+  {
+   "sp": "ESG",
+   "piso": "lote",
+   "div": "Exterior",
+   "tag": "CV4",
+   "elem": "Caixa de visita CV4",
+   "x": 18.2,
+   "y": 9.3,
+   "z": "−1,38",
+   "espec": "0,60 × 0,60",
+   "obs": "soleira à cota 171,12"
+  },
+  {
+   "sp": "ESG",
+   "piso": "lote",
+   "div": "Exterior",
+   "tag": "CV5",
+   "elem": "Caixa de visita CV5",
+   "x": 18.2,
+   "y": 2.4,
+   "z": "−1,51",
+   "espec": "0,60 × 0,60",
+   "obs": "soleira à cota 170,99"
+  },
+  {
+   "sp": "ESG",
+   "piso": "lote",
+   "div": "Exterior",
+   "tag": "CV6",
+   "elem": "Caixa de visita CV6",
+   "x": 18.2,
+   "y": -3.2,
+   "z": "−1,63",
+   "espec": "Ø1,00",
+   "obs": "soleira à cota 170,87"
+  },
+  {
+   "sp": "ESG",
+   "piso": "lote",
+   "div": "Exterior",
+   "tag": "CV7",
+   "elem": "Caixa de visita CV7",
+   "x": 27.0,
+   "y": -3.2,
+   "z": "−1,80",
+   "espec": "Ø1,00",
+   "obs": "soleira à cota 170,70"
+  },
+  {
+   "sp": "ESG",
+   "piso": "lote",
+   "div": "Exterior",
+   "tag": "CRL",
+   "elem": "Caixa de ramal de ligação",
+   "x": 35.6,
+   "y": -3.2,
+   "z": "−1,97",
+   "espec": "0,60 × 0,60",
+   "obs": "soleira à cota 170,53"
+  },
+  {
+   "sp": "ESG",
+   "piso": "rc",
+   "div": "Jantar",
+   "tag": "TQ1",
+   "elem": "Tubo de queda TQ1 (piso)",
+   "x": 5.25,
+   "y": 7.9,
+   "z": "prumada",
+   "espec": "PVC-U Ø110 insonorizado",
+   "obs": ""
+  },
+  {
+   "sp": "ESG",
+   "piso": "p1",
+   "div": "I.S. quartos",
+   "tag": "TQ1",
+   "elem": "Tubo de queda TQ1 (piso)",
+   "x": 5.25,
+   "y": 7.9,
+   "z": "prumada",
+   "espec": "PVC-U Ø110 insonorizado",
+   "obs": ""
+  },
+  {
+   "sp": "ESG",
+   "piso": "cob",
+   "div": "Cobertura",
+   "tag": "V1",
+   "elem": "Ventilação primária TQ1",
+   "x": 5.25,
+   "y": 7.9,
+   "z": "+0,50 acima da cobertura",
+   "espec": "Ø110",
+   "obs": ""
+  },
+  {
+   "sp": "ESG",
+   "piso": "rc",
+   "div": "I.S. r/c",
+   "tag": "TQ2",
+   "elem": "Tubo de queda TQ2 (piso)",
+   "x": 14.73,
+   "y": 0.23,
+   "z": "prumada",
+   "espec": "PVC-U Ø110 insonorizado",
+   "obs": ""
+  },
+  {
+   "sp": "ESG",
+   "piso": "p1",
+   "div": "I.S. suite",
+   "tag": "TQ2",
+   "elem": "Tubo de queda TQ2 (piso)",
+   "x": 14.73,
+   "y": 0.23,
+   "z": "prumada",
+   "espec": "PVC-U Ø110 insonorizado",
+   "obs": ""
+  },
+  {
+   "sp": "ESG",
+   "piso": "cob",
+   "div": "Cobertura",
+   "tag": "V2",
+   "elem": "Ventilação primária TQ2",
+   "x": 14.73,
+   "y": 0.23,
+   "z": "+0,50 acima da cobertura",
+   "espec": "Ø110",
+   "obs": ""
+  },
+  {
+   "sp": "PLU",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "TP1",
+   "elem": "Tubo de queda pluvial TP1",
+   "x": -1.28,
+   "y": 0.45,
+   "z": "exterior",
+   "espec": "Ø90 · 59 m² · 118 l/min",
+   "obs": ""
+  },
+  {
+   "sp": "PLU",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "TP2",
+   "elem": "Tubo de queda pluvial TP2",
+   "x": -1.28,
+   "y": 8.54,
+   "z": "exterior",
+   "espec": "Ø90 · 59 m² · 118 l/min",
+   "obs": ""
+  },
+  {
+   "sp": "PLU",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "TP3",
+   "elem": "Tubo de queda pluvial TP3",
+   "x": 17.28,
+   "y": 8.54,
+   "z": "exterior",
+   "espec": "Ø90 · 59 m² · 118 l/min",
+   "obs": ""
+  },
+  {
+   "sp": "PLU",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "TP4",
+   "elem": "Tubo de queda pluvial TP4",
+   "x": 17.28,
+   "y": -0.28,
+   "z": "exterior",
+   "espec": "Ø90 · 59 m² · 118 l/min",
+   "obs": ""
+  },
+  {
+   "sp": "PLU",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "TP5",
+   "elem": "Tubo de queda pluvial TP5",
+   "x": -1.28,
+   "y": -0.45,
+   "z": "exterior",
+   "espec": "Ø90 · 45 m² · 91 l/min",
+   "obs": ""
+  },
+  {
+   "sp": "PLU",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "TP6",
+   "elem": "Tubo de queda pluvial TP6",
+   "x": 5.68,
+   "y": -8.6,
+   "z": "exterior",
+   "espec": "Ø90 · 45 m² · 91 l/min",
+   "obs": ""
+  },
+  {
+   "sp": "PLU",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "TP7",
+   "elem": "Tubo de queda pluvial TP7",
+   "x": 12.9,
+   "y": -2.5,
+   "z": "exterior",
+   "espec": "Ø90 · 26 m² · 52 l/min",
+   "obs": ""
+  },
+  {
+   "sp": "PLU",
+   "piso": "lote",
+   "div": "Exterior",
+   "tag": "PA",
+   "elem": "Caixa pluvial PA",
+   "x": -2.45,
+   "y": -0.45,
+   "z": "−0,55",
+   "espec": "0,40 × 0,40 com areeiro",
+   "obs": ""
+  },
+  {
+   "sp": "PLU",
+   "piso": "lote",
+   "div": "Exterior",
+   "tag": "PB",
+   "elem": "Caixa pluvial PB",
+   "x": -2.45,
+   "y": 0.45,
+   "z": "−0,56",
+   "espec": "0,40 × 0,40 com areeiro",
+   "obs": ""
+  },
+  {
+   "sp": "PLU",
+   "piso": "lote",
+   "div": "Exterior",
+   "tag": "PC",
+   "elem": "Caixa pluvial PC",
+   "x": -2.45,
+   "y": 10.0,
+   "z": "−0,65",
+   "espec": "0,40 × 0,40 com areeiro",
+   "obs": ""
+  },
+  {
+   "sp": "PLU",
+   "piso": "lote",
+   "div": "Exterior",
+   "tag": "PD",
+   "elem": "Caixa pluvial PD",
+   "x": 17.3,
+   "y": 10.0,
+   "z": "−0,85",
+   "espec": "0,40 × 0,40 com areeiro",
+   "obs": ""
+  },
+  {
+   "sp": "PLU",
+   "piso": "lote",
+   "div": "Exterior",
+   "tag": "PE",
+   "elem": "Caixa pluvial PE",
+   "x": 18.9,
+   "y": 10.0,
+   "z": "−0,87",
+   "espec": "0,40 × 0,40 com areeiro",
+   "obs": ""
+  },
+  {
+   "sp": "PLU",
+   "piso": "lote",
+   "div": "Exterior",
+   "tag": "PN1",
+   "elem": "Caixa pluvial PN1",
+   "x": 5.68,
+   "y": -8.6,
+   "z": "−0,55",
+   "espec": "0,40 × 0,40 com areeiro",
+   "obs": ""
+  },
+  {
+   "sp": "PLU",
+   "piso": "lote",
+   "div": "Exterior",
+   "tag": "PN2",
+   "elem": "Caixa pluvial PN2",
+   "x": 5.68,
+   "y": -3.0,
+   "z": "−0,61",
+   "espec": "0,40 × 0,40 com areeiro",
+   "obs": ""
+  },
+  {
+   "sp": "PLU",
+   "piso": "lote",
+   "div": "Exterior",
+   "tag": "PN3",
+   "elem": "Caixa pluvial PN3",
+   "x": 18.9,
+   "y": -3.0,
+   "z": "−0,74",
+   "espec": "0,40 × 0,40 com areeiro",
+   "obs": ""
+  },
+  {
+   "sp": "VMC",
+   "piso": "rc",
+   "div": "Sala",
+   "tag": "I01",
+   "elem": "Boca de insuflação",
+   "x": 6.6,
+   "y": 3.55,
+   "z": "parede alta / teto",
+   "espec": "50 m³/h",
+   "obs": ""
+  },
+  {
+   "sp": "VMC",
+   "piso": "rc",
+   "div": "Sala",
+   "tag": "I02",
+   "elem": "Boca de insuflação",
+   "x": 11.6,
+   "y": 3.55,
+   "z": "parede alta / teto",
+   "espec": "50 m³/h",
+   "obs": ""
+  },
+  {
+   "sp": "VMC",
+   "piso": "rc",
+   "div": "Escritório",
+   "tag": "I03",
+   "elem": "Boca de insuflação",
+   "x": 13.2,
+   "y": 4.8,
+   "z": "parede alta / teto",
+   "espec": "20 m³/h",
+   "obs": ""
+  },
+  {
+   "sp": "VMC",
+   "piso": "rc",
+   "div": "Escritório",
+   "tag": "I04",
+   "elem": "Boca de insuflação",
+   "x": 16.4,
+   "y": 5.42,
+   "z": "parede alta / teto",
+   "espec": "20 m³/h",
+   "obs": ""
+  },
+  {
+   "sp": "VMC",
+   "piso": "p1",
+   "div": "Suite",
+   "tag": "I05",
+   "elem": "Boca de insuflação",
+   "x": 12.95,
+   "y": 4.15,
+   "z": "parede alta / teto",
+   "espec": "30 m³/h",
+   "obs": ""
+  },
+  {
+   "sp": "VMC",
+   "piso": "p1",
+   "div": "Suite",
+   "tag": "I06",
+   "elem": "Boca de insuflação",
+   "x": 14.2,
+   "y": 4.15,
+   "z": "parede alta / teto",
+   "espec": "30 m³/h",
+   "obs": ""
+  },
+  {
+   "sp": "VMC",
+   "piso": "p1",
+   "div": "Quarto 2",
+   "tag": "I07",
+   "elem": "Boca de insuflação",
+   "x": 3.05,
+   "y": 2.0,
+   "z": "parede alta / teto",
+   "espec": "25 m³/h",
+   "obs": ""
+  },
+  {
+   "sp": "VMC",
+   "piso": "p1",
+   "div": "Quarto 2",
+   "tag": "I08",
+   "elem": "Boca de insuflação",
+   "x": 3.05,
+   "y": 3.8,
+   "z": "parede alta / teto",
+   "espec": "25 m³/h",
+   "obs": ""
+  },
+  {
+   "sp": "VMC",
+   "piso": "p1",
+   "div": "Quarto 3",
+   "tag": "I09",
+   "elem": "Boca de insuflação",
+   "x": 3.05,
+   "y": 4.35,
+   "z": "parede alta / teto",
+   "espec": "25 m³/h",
+   "obs": ""
+  },
+  {
+   "sp": "VMC",
+   "piso": "p1",
+   "div": "Quarto 3",
+   "tag": "I10",
+   "elem": "Boca de insuflação",
+   "x": 3.05,
+   "y": 5.3,
+   "z": "parede alta / teto",
+   "espec": "25 m³/h",
+   "obs": ""
+  },
+  {
+   "sp": "VMC",
+   "piso": "rc",
+   "div": "Cozinha",
+   "tag": "X01",
+   "elem": "Boca de extração",
+   "x": 1.3,
+   "y": 0.5,
+   "z": "parede alta / teto",
+   "espec": "35 m³/h",
+   "obs": ""
+  },
+  {
+   "sp": "VMC",
+   "piso": "rc",
+   "div": "Cozinha",
+   "tag": "X02",
+   "elem": "Boca de extração",
+   "x": 1.3,
+   "y": 3.2,
+   "z": "parede alta / teto",
+   "espec": "35 m³/h",
+   "obs": ""
+  },
+  {
+   "sp": "VMC",
+   "piso": "rc",
+   "div": "Cozinha",
+   "tag": "X03",
+   "elem": "Boca de extração",
+   "x": -0.2,
+   "y": 1.6,
+   "z": "parede alta / teto",
+   "espec": "35 m³/h",
+   "obs": ""
+  },
+  {
+   "sp": "VMC",
+   "piso": "rc",
+   "div": "I.S. r/c",
+   "tag": "X04",
+   "elem": "Boca de extração",
+   "x": 15.3,
+   "y": 1.9,
+   "z": "parede alta / teto",
+   "espec": "22 m³/h",
+   "obs": ""
+  },
+  {
+   "sp": "VMC",
+   "piso": "rc",
+   "div": "I.S. r/c",
+   "tag": "X05",
+   "elem": "Boca de extração",
+   "x": 16.4,
+   "y": 0.6,
+   "z": "parede alta / teto",
+   "espec": "22 m³/h",
+   "obs": ""
+  },
+  {
+   "sp": "VMC",
+   "piso": "rc",
+   "div": "Lavandaria",
+   "tag": "X06",
+   "elem": "Boca de extração",
+   "x": 15.4,
+   "y": 3.6,
+   "z": "parede alta / teto",
+   "espec": "30 m³/h",
+   "obs": ""
+  },
+  {
+   "sp": "VMC",
+   "piso": "p1",
+   "div": "I.S. suite",
+   "tag": "X07",
+   "elem": "Boca de extração",
+   "x": 14.8,
+   "y": 2.2,
+   "z": "parede alta / teto",
+   "espec": "28 m³/h",
+   "obs": ""
+  },
+  {
+   "sp": "VMC",
+   "piso": "p1",
+   "div": "I.S. suite",
+   "tag": "X08",
+   "elem": "Boca de extração",
+   "x": 14.8,
+   "y": 3.0,
+   "z": "parede alta / teto",
+   "espec": "28 m³/h",
+   "obs": ""
+  },
+  {
+   "sp": "VMC",
+   "piso": "p1",
+   "div": "I.S. quartos",
+   "tag": "X09",
+   "elem": "Boca de extração",
+   "x": 4.4,
+   "y": 7.0,
+   "z": "parede alta / teto",
+   "espec": "25 m³/h",
+   "obs": ""
+  },
+  {
+   "sp": "VMC",
+   "piso": "p1",
+   "div": "I.S. quartos",
+   "tag": "X10",
+   "elem": "Boca de extração",
+   "x": 4.4,
+   "y": 7.8,
+   "z": "parede alta / teto",
+   "espec": "25 m³/h",
+   "obs": ""
+  },
+  {
+   "sp": "VMC",
+   "piso": "rc",
+   "div": "Despensa",
+   "tag": "X11",
+   "elem": "Boca de extração",
+   "x": 3.7,
+   "y": 2.4,
+   "z": "parede alta / teto",
+   "espec": "15 m³/h",
+   "obs": ""
+  },
+  {
+   "sp": "VMC",
+   "piso": "cob",
+   "div": "Cobertura",
+   "tag": "V01",
+   "elem": "Tomada de ar novo",
+   "x": 4.0,
+   "y": 1.1,
+   "z": "cobertura, água Norte",
+   "espec": "Ø160 isolada 50 mm",
+   "obs": ""
+  },
+  {
+   "sp": "VMC",
+   "piso": "cob",
+   "div": "Cobertura",
+   "tag": "V02",
+   "elem": "Rejeição",
+   "x": 7.6,
+   "y": 0.7,
+   "z": "cobertura, água Norte",
+   "espec": "Ø160 isolada 50 mm",
+   "obs": ""
+  },
+  {
+   "sp": "VMC",
+   "piso": "rc",
+   "div": "Despensa",
+   "tag": "VMC",
+   "elem": "Unidade VMC 300 m³/h + bateria geotérmica",
+   "x": 4.25,
+   "y": 0.52,
+   "z": "+1,20",
+   "espec": "contracorrente ≥ 90 %",
+   "obs": "acesso frontal a filtros; sifão de condensados"
+  },
+  {
+   "sp": "PRA",
+   "piso": "rc",
+   "div": "Despensa",
+   "tag": "CR1",
+   "elem": "Coletor CR1",
+   "x": 4.75,
+   "y": 0.45,
+   "z": "0,50",
+   "espec": "armário técnico",
+   "obs": ""
+  },
+  {
+   "sp": "PRA",
+   "piso": "rc",
+   "div": "Corredor r/c",
+   "tag": "CR2",
+   "elem": "Coletor CR2",
+   "x": 14.22,
+   "y": 2.02,
+   "z": "0,50",
+   "espec": "corredor, parede da I.S., entre portas",
+   "obs": ""
+  },
+  {
+   "sp": "PRA",
+   "piso": "p1",
+   "div": "Rouparia",
+   "tag": "CR3",
+   "elem": "Coletor CR3",
+   "x": 3.4,
+   "y": 0.8,
+   "z": "3,50",
+   "espec": "rouparia, parede do quarto 2",
+   "obs": ""
+  },
+  {
+   "sp": "PRA",
+   "piso": "p1",
+   "div": "Closet",
+   "tag": "CR4",
+   "elem": "Coletor CR4",
+   "x": 12.78,
+   "y": 1.2,
+   "z": "3,50",
+   "espec": "closet, parede do hall",
+   "obs": ""
+  },
+  {
+   "sp": "PRA",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "BC",
+   "elem": "Bomba de calor R290 8 kW",
+   "x": -2.12,
+   "y": -7.9,
+   "z": "maciço +0,15",
+   "espec": "1,10 × 0,45 m",
+   "obs": "a 0,34 m da parede; zona de segurança R290 de 1 m sem vãos, ralos nem caixas"
+  },
+  {
+   "sp": "PRA",
+   "piso": "rc",
+   "div": "Despensa",
+   "tag": "AQS",
+   "elem": "Depósito AQS 300 L",
+   "x": 3.5,
+   "y": 0.52,
+   "z": "0,00",
+   "espec": "serpentina ≥ 2,5 m²",
+   "obs": ""
+  },
+  {
+   "sp": "PRA",
+   "piso": "rc",
+   "div": "Sala",
+   "tag": "LAR",
+   "elem": "Recuperador estanque a lenha ≤ 8 kW",
+   "x": 9.45,
+   "y": 3.75,
+   "z": "+0,45 a +1,10",
+   "espec": "boca 1,10 × 0,65 m virada para a entrada, com massa de acumulação",
+   "obs": ""
+  },
+  {
+   "sp": "PRA",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "AR",
+   "elem": "Grelha de ar da lareira",
+   "x": 9.75,
+   "y": -2.35,
+   "z": "+0,30",
+   "espec": "Ø125 com rede e registo",
+   "obs": "ao lado da porta; não tapar"
+  },
+  {
+   "sp": "PRA",
+   "piso": "cob",
+   "div": "Cobertura",
+   "tag": "CH",
+   "elem": "Chaminé da lareira",
+   "x": 9.5,
+   "y": 3.85,
+   "z": "topo +8,50",
+   "espec": "inox parede dupla Ø200/300",
+   "obs": "0,80 m acima da cumeeira; chapéu e retentor de faúlhas"
+  },
+  {
+   "sp": "PRA",
+   "piso": "rc",
+   "div": "Exterior",
+   "tag": "CO",
+   "elem": "Detetor de CO da sala",
+   "x": 5.72,
+   "y": 4.6,
+   "z": "+1,50",
+   "espec": "EN 50291",
+   "obs": "liga ao alarme e ao pressostato que para a VMC"
+  },
+  {
+   "sp": "PRA",
+   "piso": "rc",
+   "div": "Sala",
+   "tag": "VC1",
+   "elem": "Ventiloconvector de consola (sala/jantar)",
+   "x": 12.44,
+   "y": 4.15,
+   "z": "+0,15 a +0,75",
+   "espec": "3,0 kW frio total, 7/12 °C",
+   "obs": "parede nascente da sala, x = 12,6 (y 3,55–4,75), ao lado da TV; 1,20 × 0,15 m"
+  },
+  {
+   "sp": "PRA",
+   "piso": "p1",
+   "div": "Closet",
+   "tag": "VC2",
+   "elem": "Ventiloconvector de conduta (suite)",
+   "x": 13.6,
+   "y": 2.9,
+   "z": "teto falso do closet +5,25",
+   "espec": "1,5 kW frio total, 7/12 °C",
+   "obs": "insufla por grelha na parede y = 4,0; alçapão de acesso"
+  }
+ ],
+ "ROUTES": [
+  {
+   "sp": "TOM",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "E-QUADROS",
+   "pts": [
+    [
+     15.75,
+     2.76
+    ],
+    [
+     14.0,
+     2.76
+    ],
+    [
+     14.0,
+     2.0
+    ],
+    [
+     5.3,
+     2.0
+    ],
+    [
+     5.3,
+     0.5
+    ]
+   ],
+   "d": 0,
+   "nome": "dorsal no teto técnico",
+   "n": 1,
+   "L": 12.709999999999999
+  },
+  {
+   "sp": "TOM",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "E-QUADROS",
+   "pts": [
+    [
+     14.0,
+     2.76
+    ],
+    [
+     14.0,
+     3.6
+    ],
+    [
+     12.8,
+     3.6
+    ]
+   ],
+   "d": 0,
+   "nome": "",
+   "n": 1,
+   "L": 2.0399999999999996
+  },
+  {
+   "sp": "TOM",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "E-QUADROS",
+   "pts": [
+    [
+     5.3,
+     0.5
+    ],
+    [
+     3.3,
+     0.5
+    ],
+    [
+     3.3,
+     -0.5
+    ],
+    [
+     3.3,
+     -3
+    ]
+   ],
+   "d": 0,
+   "nome": "",
+   "n": 1,
+   "L": 5.5
+  },
+  {
+   "sp": "TOM",
+   "fl": "p1",
+   "niv": "tetop1",
+   "layer": "E-QUADROS",
+   "pts": [
+    [
+     4.9,
+     0.4
+    ],
+    [
+     4.5,
+     0.4
+    ],
+    [
+     4.5,
+     5.2
+    ]
+   ],
+   "d": 0,
+   "nome": "dorsal no teto falso do corredor",
+   "n": 1,
+   "L": 5.2
+  },
+  {
+   "sp": "TOM",
+   "fl": "p1",
+   "niv": "tetop1",
+   "layer": "E-QUADROS",
+   "pts": [
+    [
+     12.8,
+     3.6
+    ],
+    [
+     13.4,
+     3.6
+    ],
+    [
+     13.4,
+     4.4
+    ]
+   ],
+   "d": 0,
+   "nome": "",
+   "n": 1,
+   "L": 1.4
+  },
+  {
+   "sp": "DAD",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "D-DORSAL",
+   "pts": [
+    [
+     15.75,
+     2.76
+    ],
+    [
+     14.0,
+     2.76
+    ],
+    [
+     14.0,
+     2.0
+    ],
+    [
+     5.3,
+     2.0
+    ],
+    [
+     5.3,
+     0.5
+    ]
+   ],
+   "d": 0,
+   "nome": "dorsal de dados (a 0,20 m da potência)",
+   "n": 1,
+   "L": 12.709999999999999
+  },
+  {
+   "sp": "DAD",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "D-DORSAL",
+   "pts": [
+    [
+     14.0,
+     2.76
+    ],
+    [
+     14.0,
+     3.6
+    ],
+    [
+     12.8,
+     3.6
+    ]
+   ],
+   "d": 0,
+   "nome": "",
+   "n": 1,
+   "L": 2.0399999999999996
+  },
+  {
+   "sp": "DAD",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "D-DORSAL",
+   "pts": [
+    [
+     5.3,
+     0.5
+    ],
+    [
+     3.3,
+     0.5
+    ],
+    [
+     3.3,
+     -0.5
+    ],
+    [
+     3.3,
+     -3
+    ]
+   ],
+   "d": 0,
+   "nome": "",
+   "n": 1,
+   "L": 5.5
+  },
+  {
+   "sp": "DAD",
+   "fl": "p1",
+   "niv": "tetop1",
+   "layer": "D-DORSAL",
+   "pts": [
+    [
+     4.9,
+     0.4
+    ],
+    [
+     4.5,
+     0.4
+    ],
+    [
+     4.5,
+     5.2
+    ]
+   ],
+   "d": 0,
+   "nome": "dorsal no teto falso do corredor",
+   "n": 1,
+   "L": 5.2
+  },
+  {
+   "sp": "DAD",
+   "fl": "p1",
+   "niv": "tetop1",
+   "layer": "D-DORSAL",
+   "pts": [
+    [
+     12.8,
+     3.6
+    ],
+    [
+     13.4,
+     3.6
+    ],
+    [
+     13.4,
+     4.4
+    ]
+   ],
+   "d": 0,
+   "nome": "",
+   "n": 1,
+   "L": 1.4
+  },
+  {
+   "sp": "TOM",
+   "fl": "lote",
+   "niv": "ent",
+   "layer": "E-QUADROS",
+   "pts": [
+    [
+     35.7,
+     -10.6
+    ],
+    [
+     35.7,
+     -9.9
+    ],
+    [
+     18.7,
+     -9.9
+    ],
+    [
+     18.7,
+     2.76
+    ],
+    [
+     15.75,
+     2.76
+    ]
+   ],
+   "d": 90,
+   "nome": "entrada 5G16 em tubo Ø90 + fibra em tubo Ø40",
+   "n": 1,
+   "L": 33.31
+  },
+  {
+   "sp": "TOM",
+   "fl": "cob",
+   "niv": "ext",
+   "layer": "E-FV",
+   "pts": [
+    [
+     4.2,
+     7
+    ],
+    [
+     3.9,
+     7
+    ],
+    [
+     3.9,
+     0.4
+    ],
+    [
+     4.9,
+     0.4
+    ]
+   ],
+   "d": 32,
+   "nome": "2 strings DC 6 mm² (Ø32) → CT3 → garagem",
+   "n": 1,
+   "L": 7.9
+  },
+  {
+   "sp": "TOM",
+   "fl": "lote",
+   "niv": "ent",
+   "layer": "E-DEDIC",
+   "pts": [
+    [
+     15.75,
+     2.76
+    ],
+    [
+     18.7,
+     2.76
+    ],
+    [
+     18.7,
+     26.5
+    ],
+    [
+     18.1,
+     26.5
+    ]
+   ],
+   "d": 63,
+   "nome": "3G6 para QP + 3G4 para rega",
+   "n": 1,
+   "L": 27.29
+  },
+  {
+   "sp": "TOM",
+   "fl": "rc",
+   "niv": "ent",
+   "layer": "E-TERRA",
+   "pts": [
+    [
+     -1.15,
+     -0.0
+    ],
+    [
+     -1.15,
+     8.55
+    ],
+    [
+     17.15,
+     8.55
+    ],
+    [
+     17.15,
+     -0.15
+    ],
+    [
+     12.75,
+     -0.15
+    ],
+    [
+     12.75,
+     -2.35
+    ],
+    [
+     5.55,
+     -2.35
+    ],
+    [
+     5.55,
+     -8.95
+    ],
+    [
+     -1.55,
+     -8.95
+    ],
+    [
+     -1.55,
+     -2.15
+    ],
+    [
+     -1.15,
+     -2.15
+    ],
+    [
+     -1.15,
+     0
+    ]
+   ],
+   "d": 0,
+   "nome": "anel de terra 30 × 3,5 mm na fundação",
+   "n": 1,
+   "L": 72.40000000000002
+  },
+  {
+   "sp": "AGU",
+   "fl": "lote",
+   "niv": "ent",
+   "layer": "H-AF",
+   "pts": [
+    [
+     35.7,
+     -11.0
+    ],
+    [
+     35.7,
+     -10.6
+    ],
+    [
+     5.0,
+     -10.6
+    ],
+    [
+     5.0,
+     -0.5
+    ],
+    [
+     5.2,
+     -0.4
+    ]
+   ],
+   "d": 50,
+   "nome": "ramal PEAD Ø50",
+   "n": 1,
+   "L": 41.42360679774998
+  },
+  {
+   "sp": "AGU",
+   "fl": "rc",
+   "niv": "ent",
+   "layer": "H-AF",
+   "pts": [
+    [
+     5.0,
+     -8.6
+    ],
+    [
+     5.0,
+     -0.5
+    ],
+    [
+     5.2,
+     -0.35
+    ]
+   ],
+   "d": 50,
+   "nome": "PEAD Ø50",
+   "n": 1,
+   "L": 8.35
+  },
+  {
+   "sp": "AGU",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "H-AF",
+   "pts": [
+    [
+     5.2,
+     0.45
+    ],
+    [
+     5.35,
+     1.75
+    ],
+    [
+     13.9,
+     1.75
+    ],
+    [
+     13.9,
+     4.0
+    ],
+    [
+     14.55,
+     4.0
+    ],
+    [
+     14.75,
+     4.3
+    ]
+   ],
+   "d": 32,
+   "nome": "CL1 → CL2 Ø32",
+   "n": 1,
+   "L": 13.119180360376639
+  },
+  {
+   "sp": "AGU",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "H-AQ",
+   "pts": [
+    [
+     5.29,
+     0.54
+    ],
+    [
+     5.4399999999999995,
+     1.84
+    ],
+    [
+     13.99,
+     1.84
+    ],
+    [
+     13.99,
+     4.09
+    ],
+    [
+     14.64,
+     4.09
+    ],
+    [
+     14.84,
+     4.39
+    ]
+   ],
+   "d": 32,
+   "nome": "",
+   "n": 1,
+   "L": 13.119180360376639
+  },
+  {
+   "sp": "AGU",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "H-RET",
+   "pts": [
+    [
+     5.38,
+     0.63
+    ],
+    [
+     5.529999999999999,
+     1.93
+    ],
+    [
+     14.08,
+     1.93
+    ],
+    [
+     14.08,
+     4.18
+    ],
+    [
+     14.73,
+     4.18
+    ],
+    [
+     14.93,
+     4.4799999999999995
+    ]
+   ],
+   "d": 16,
+   "nome": "",
+   "n": 1,
+   "L": 13.119180360376639
+  },
+  {
+   "sp": "AGU",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "H-AF",
+   "pts": [
+    [
+     5.2,
+     0.45
+    ],
+    [
+     5.2,
+     1.15
+    ],
+    [
+     -0.72,
+     1.15
+    ],
+    [
+     -0.72,
+     0.8
+    ]
+   ],
+   "d": 20,
+   "nome": "cozinha Ø20",
+   "n": 1,
+   "L": 6.97
+  },
+  {
+   "sp": "AGU",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "H-AQ",
+   "pts": [
+    [
+     5.29,
+     0.54
+    ],
+    [
+     5.29,
+     1.24
+    ],
+    [
+     -0.63,
+     1.24
+    ],
+    [
+     -0.63,
+     0.89
+    ]
+   ],
+   "d": 20,
+   "nome": "",
+   "n": 1,
+   "L": 6.97
+  },
+  {
+   "sp": "AGU",
+   "fl": "rc",
+   "niv": "parede",
+   "layer": "H-AF",
+   "pts": [
+    [
+     -0.72,
+     0.8
+    ],
+    [
+     -0.72,
+     2.2
+    ]
+   ],
+   "d": 16,
+   "nome": " Ø16",
+   "n": 1,
+   "L": 1.4000000000000001
+  },
+  {
+   "sp": "AGU",
+   "fl": "rc",
+   "niv": "parede",
+   "layer": "H-AQ",
+   "pts": [
+    [
+     -0.63,
+     0.89
+    ],
+    [
+     -0.63,
+     2.29
+    ]
+   ],
+   "d": 16,
+   "nome": "",
+   "n": 1,
+   "L": 1.4
+  },
+  {
+   "sp": "AGU",
+   "fl": "rc",
+   "niv": "parede",
+   "layer": "H-AF",
+   "pts": [
+    [
+     5.2,
+     0.45
+    ],
+    [
+     5.2,
+     -0.2
+    ],
+    [
+     4.8,
+     -0.2
+    ]
+   ],
+   "d": 16,
+   "nome": "duche dos cães Ø16",
+   "n": 1,
+   "L": 1.0500000000000003
+  },
+  {
+   "sp": "AGU",
+   "fl": "rc",
+   "niv": "parede",
+   "layer": "H-AQ",
+   "pts": [
+    [
+     5.29,
+     0.54
+    ],
+    [
+     5.29,
+     -0.11000000000000001
+    ],
+    [
+     4.89,
+     -0.11000000000000001
+    ]
+   ],
+   "d": 16,
+   "nome": "",
+   "n": 1,
+   "L": 1.0500000000000003
+  },
+  {
+   "sp": "AGU",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "H-AF",
+   "pts": [
+    [
+     14.75,
+     4.3
+    ],
+    [
+     14.75,
+     3.4
+    ],
+    [
+     16.6,
+     3.4
+    ],
+    [
+     16.6,
+     2.1
+    ],
+    [
+     16.6,
+     1.0
+    ]
+   ],
+   "d": 20,
+   "nome": "I.S. r/c Ø20",
+   "n": 1,
+   "L": 5.15
+  },
+  {
+   "sp": "AGU",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "H-AQ",
+   "pts": [
+    [
+     14.84,
+     4.39
+    ],
+    [
+     14.84,
+     3.4899999999999998
+    ],
+    [
+     16.69,
+     3.4899999999999998
+    ],
+    [
+     16.69,
+     2.19
+    ],
+    [
+     16.69,
+     1.09
+    ]
+   ],
+   "d": 20,
+   "nome": "",
+   "n": 1,
+   "L": 5.15
+  },
+  {
+   "sp": "AGU",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "H-AF",
+   "pts": [
+    [
+     16.6,
+     2.3
+    ],
+    [
+     15.15,
+     2.3
+    ]
+   ],
+   "d": 16,
+   "nome": " Ø16",
+   "n": 1,
+   "L": 1.450000000000001
+  },
+  {
+   "sp": "AGU",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "H-AQ",
+   "pts": [
+    [
+     16.69,
+     2.3899999999999997
+    ],
+    [
+     15.24,
+     2.3899999999999997
+    ]
+   ],
+   "d": 16,
+   "nome": "",
+   "n": 1,
+   "L": 1.450000000000001
+  },
+  {
+   "sp": "AGU",
+   "fl": "p1",
+   "niv": "pav",
+   "layer": "H-AF",
+   "pts": [
+    [
+     5.2,
+     0.5
+    ],
+    [
+     5.2,
+     6.2
+    ]
+   ],
+   "d": 20,
+   "nome": "I.S. quartos Ø20",
+   "n": 1,
+   "L": 5.7
+  },
+  {
+   "sp": "AGU",
+   "fl": "p1",
+   "niv": "pav",
+   "layer": "H-AQ",
+   "pts": [
+    [
+     5.29,
+     0.59
+    ],
+    [
+     5.29,
+     6.29
+    ]
+   ],
+   "d": 20,
+   "nome": "",
+   "n": 1,
+   "L": 5.7
+  },
+  {
+   "sp": "AGU",
+   "fl": "p1",
+   "niv": "pav",
+   "layer": "H-AF",
+   "pts": [
+    [
+     5.2,
+     6.2
+    ],
+    [
+     3.5,
+     6.2
+    ]
+   ],
+   "d": 16,
+   "nome": "",
+   "n": 1,
+   "L": 1.7000000000000002
+  },
+  {
+   "sp": "AGU",
+   "fl": "p1",
+   "niv": "pav",
+   "layer": "H-AQ",
+   "pts": [
+    [
+     5.29,
+     6.29
+    ],
+    [
+     3.5,
+     6.29
+    ]
+   ],
+   "d": 16,
+   "nome": "",
+   "n": 1,
+   "L": 1.79
+  },
+  {
+   "sp": "AGU",
+   "fl": "p1",
+   "niv": "pav",
+   "layer": "H-AF",
+   "pts": [
+    [
+     5.2,
+     6.2
+    ],
+    [
+     5.2,
+     6.85
+    ],
+    [
+     5.2,
+     7.5
+    ],
+    [
+     4.1,
+     7.5
+    ],
+    [
+     4.1,
+     7.9
+    ]
+   ],
+   "d": 16,
+   "nome": "",
+   "n": 1,
+   "L": 2.8000000000000007
+  },
+  {
+   "sp": "AGU",
+   "fl": "p1",
+   "niv": "pav",
+   "layer": "H-AQ",
+   "pts": [
+    [
+     5.29,
+     6.29
+    ],
+    [
+     5.29,
+     7.59
+    ],
+    [
+     4.19,
+     7.59
+    ],
+    [
+     4.19,
+     7.9
+    ]
+   ],
+   "d": 16,
+   "nome": "",
+   "n": 1,
+   "L": 2.71
+  },
+  {
+   "sp": "AGU",
+   "fl": "p1",
+   "niv": "parede",
+   "layer": "H-AF",
+   "pts": [
+    [
+     16.7,
+     3.7
+    ],
+    [
+     16.7,
+     2.17
+    ],
+    [
+     16.7,
+     0.24
+    ],
+    [
+     15.15,
+     0.24
+    ]
+   ],
+   "d": 20,
+   "nome": "I.S. suite Ø20",
+   "n": 1,
+   "L": 5.009999999999999
+  },
+  {
+   "sp": "AGU",
+   "fl": "p1",
+   "niv": "parede",
+   "layer": "H-AQ",
+   "pts": [
+    [
+     16.79,
+     3.79
+    ],
+    [
+     16.79,
+     2.26
+    ],
+    [
+     16.79,
+     0.32999999999999996
+    ],
+    [
+     15.24,
+     0.32999999999999996
+    ]
+   ],
+   "d": 20,
+   "nome": "",
+   "n": 1,
+   "L": 5.009999999999999
+  },
+  {
+   "sp": "AGU",
+   "fl": "p1",
+   "niv": "parede",
+   "layer": "H-AF",
+   "pts": [
+    [
+     16.7,
+     3.8
+    ],
+    [
+     15.21,
+     3.8
+    ]
+   ],
+   "d": 16,
+   "nome": " Ø16",
+   "n": 1,
+   "L": 1.4899999999999984
+  },
+  {
+   "sp": "AGU",
+   "fl": "p1",
+   "niv": "parede",
+   "layer": "H-AQ",
+   "pts": [
+    [
+     16.79,
+     3.8899999999999997
+    ],
+    [
+     15.3,
+     3.8899999999999997
+    ]
+   ],
+   "d": 16,
+   "nome": "",
+   "n": 1,
+   "L": 1.4899999999999984
+  },
+  {
+   "sp": "AGU",
+   "fl": "rc",
+   "niv": "parede",
+   "layer": "H-AF",
+   "pts": [
+    [
+     14.75,
+     4.3
+    ],
+    [
+     14.75,
+     4.45
+    ],
+    [
+     16.4,
+     4.45
+    ],
+    [
+     16.4,
+     4.25
+    ]
+   ],
+   "d": 16,
+   "nome": " Ø16",
+   "n": 1,
+   "L": 1.9999999999999991
+  },
+  {
+   "sp": "AGU",
+   "fl": "rc",
+   "niv": "parede",
+   "layer": "H-AQ",
+   "pts": [
+    [
+     14.84,
+     4.39
+    ],
+    [
+     14.84,
+     4.54
+    ],
+    [
+     16.49,
+     4.54
+    ],
+    [
+     16.49,
+     4.34
+    ]
+   ],
+   "d": 16,
+   "nome": "",
+   "n": 1,
+   "L": 1.9999999999999991
+  },
+  {
+   "sp": "AGU",
+   "fl": "rc",
+   "niv": "ent",
+   "layer": "H-AF",
+   "pts": [
+    [
+     5.2,
+     0.45
+    ],
+    [
+     5.45,
+     0.3
+    ],
+    [
+     5.45,
+     -3.0
+    ],
+    [
+     5.62,
+     -3.0
+    ]
+   ],
+   "d": 20,
+   "nome": "boca N Ø20",
+   "n": 1,
+   "L": 3.761547594742265
+  },
+  {
+   "sp": "AGU",
+   "fl": "lote",
+   "niv": "ent",
+   "layer": "H-AF",
+   "pts": [
+    [
+     23.0,
+     -10.6
+    ],
+    [
+     23.0,
+     -9.9
+    ]
+   ],
+   "d": 20,
+   "nome": "boca do canil Ø20",
+   "n": 1,
+   "L": 0.6999999999999993
+  },
+  {
+   "sp": "ESG",
+   "fl": "lote",
+   "niv": "ent",
+   "layer": "H-ESG",
+   "pts": [
+    [
+     27.0,
+     -6.0
+    ],
+    [
+     27.0,
+     -3.2
+    ]
+   ],
+   "d": 110,
+   "nome": "ralo do canil Ø110, sifonado",
+   "n": 1,
+   "L": 2.8
+  },
+  {
+   "sp": "AGU",
+   "fl": "rc",
+   "niv": "parede",
+   "layer": "H-AF",
+   "pts": [
+    [
+     5.2,
+     7.5
+    ],
+    [
+     5.46,
+     7.72
+    ],
+    [
+     5.5,
+     8.72
+    ]
+   ],
+   "d": 20,
+   "nome": "boca S Ø20 (desce na CT1)",
+   "n": 1,
+   "L": 1.341387407574273
+  },
+  {
+   "sp": "ESG",
+   "fl": "p1",
+   "niv": "pav",
+   "layer": "H-ESG",
+   "pts": [
+    [
+     5.22,
+     6.85
+    ],
+    [
+     5.25,
+     7.9
+    ]
+   ],
+   "d": 110,
+   "nome": "Ø110",
+   "n": 1,
+   "L": 1.0504284840006965
+  },
+  {
+   "sp": "ESG",
+   "fl": "p1",
+   "niv": "pav",
+   "layer": "H-ESG",
+   "pts": [
+    [
+     3.5,
+     6.1
+    ],
+    [
+     5.18,
+     6.1
+    ],
+    [
+     5.18,
+     6.6
+    ]
+   ],
+   "d": 50,
+   "nome": "Ø50",
+   "n": 1,
+   "L": 2.1799999999999997
+  },
+  {
+   "sp": "ESG",
+   "fl": "p1",
+   "niv": "pav",
+   "layer": "H-ESG",
+   "pts": [
+    [
+     4.1,
+     7.9
+    ],
+    [
+     5.25,
+     7.9
+    ]
+   ],
+   "d": 50,
+   "nome": "Ø50",
+   "n": 1,
+   "L": 1.1500000000000004
+  },
+  {
+   "sp": "ESG",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "H-ESG",
+   "pts": [
+    [
+     16.05,
+     0.23
+    ],
+    [
+     14.73,
+     0.23
+    ]
+   ],
+   "d": 110,
+   "nome": "Ø110 (tracejado: teto da I.S. r/c)",
+   "n": 1,
+   "L": 1.3200000000000003
+  },
+  {
+   "sp": "ESG",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "H-ESG",
+   "pts": [
+    [
+     16.7,
+     2.17
+    ],
+    [
+     15.8,
+     2.05
+    ]
+   ],
+   "d": 50,
+   "nome": "Ø50",
+   "n": 1,
+   "L": 0.907964757025292
+  },
+  {
+   "sp": "ESG",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "H-ESG",
+   "pts": [
+    [
+     16.7,
+     1.43
+    ],
+    [
+     15.8,
+     1.31
+    ]
+   ],
+   "d": 50,
+   "nome": "Ø50",
+   "n": 1,
+   "L": 0.9079647570252919
+  },
+  {
+   "sp": "ESG",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "H-ESG",
+   "pts": [
+    [
+     16.3,
+     3.8
+    ],
+    [
+     15.8,
+     3.55
+    ],
+    [
+     15.8,
+     2.3
+    ],
+    [
+     15.8,
+     0.23
+    ]
+   ],
+   "d": 75,
+   "nome": "duche da suite Ø75",
+   "n": 1,
+   "L": 3.8790169943749473
+  },
+  {
+   "sp": "ESG",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "H-ESG",
+   "pts": [
+    [
+     15.21,
+     3.8
+    ],
+    [
+     15.8,
+     3.55
+    ]
+   ],
+   "d": 50,
+   "nome": "Ø50",
+   "n": 1,
+   "L": 0.6407807737440316
+  },
+  {
+   "sp": "ESG",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "H-ESG",
+   "pts": [
+    [
+     15.15,
+     0.3
+    ],
+    [
+     14.95,
+     0.23
+    ]
+   ],
+   "d": 40,
+   "nome": "Ø40",
+   "n": 1,
+   "L": 0.21189620100417192
+  },
+  {
+   "sp": "ESG",
+   "fl": "rc",
+   "niv": "ent",
+   "layer": "H-ESG",
+   "pts": [
+    [
+     -0.55,
+     2.2
+    ],
+    [
+     -1.75,
+     2.9
+    ]
+   ],
+   "d": 75,
+   "nome": "cozinha Ø75",
+   "n": 1,
+   "L": 1.3892443989449803
+  },
+  {
+   "sp": "ESG",
+   "fl": "rc",
+   "niv": "ent",
+   "layer": "H-ESG",
+   "pts": [
+    [
+     4.8,
+     -0.6
+    ],
+    [
+     4.8,
+     1.2
+    ],
+    [
+     1.98,
+     1.2
+    ],
+    [
+     -1.75,
+     2.9
+    ]
+   ],
+   "d": 75,
+   "nome": "duche dos cães Ø75",
+   "n": 1,
+   "L": 8.719134054895008
+  },
+  {
+   "sp": "ESG",
+   "fl": "rc",
+   "niv": "ent",
+   "layer": "H-ESG",
+   "pts": [
+    [
+     3.5,
+     0.52
+    ],
+    [
+     3.5,
+     1.2
+    ]
+   ],
+   "d": 50,
+   "nome": "condensados VMC / segurança AQS Ø50",
+   "n": 1,
+   "L": 0.6799999999999999
+  },
+  {
+   "sp": "ESG",
+   "fl": "rc",
+   "niv": "ent",
+   "layer": "H-ESG",
+   "pts": [
+    [
+     -0.55,
+     1.35
+    ],
+    [
+     -0.55,
+     2.2
+    ]
+   ],
+   "d": 50,
+   "nome": "Ø50",
+   "n": 1,
+   "L": 0.8500000000000001
+  },
+  {
+   "sp": "ESG",
+   "fl": "rc",
+   "niv": "ent",
+   "layer": "H-ESG",
+   "pts": [
+    [
+     5.25,
+     7.9
+    ],
+    [
+     5.25,
+     9.3
+    ]
+   ],
+   "d": 110,
+   "nome": "Ø110",
+   "n": 1,
+   "L": 1.4000000000000004
+  },
+  {
+   "sp": "ESG",
+   "fl": "rc",
+   "niv": "ent",
+   "layer": "H-ESG",
+   "pts": [
+    [
+     14.73,
+     0.23
+    ],
+    [
+     14.73,
+     1.3
+    ],
+    [
+     16.65,
+     1.3
+    ],
+    [
+     17.6,
+     2.4
+    ],
+    [
+     18.2,
+     2.4
+    ]
+   ],
+   "d": 110,
+   "nome": "Ø110",
+   "n": 1,
+   "L": 5.043444185374861
+  },
+  {
+   "sp": "ESG",
+   "fl": "rc",
+   "niv": "ent",
+   "layer": "H-ESG",
+   "pts": [
+    [
+     16.65,
+     0.95
+    ],
+    [
+     16.65,
+     1.3
+    ]
+   ],
+   "d": 110,
+   "nome": "Ø110",
+   "n": 1,
+   "L": 0.3500000000000001
+  },
+  {
+   "sp": "ESG",
+   "fl": "rc",
+   "niv": "ent",
+   "layer": "H-ESG",
+   "pts": [
+    [
+     15.15,
+     2.15
+    ],
+    [
+     15.15,
+     1.3
+    ]
+   ],
+   "d": 50,
+   "nome": "Ø50",
+   "n": 1,
+   "L": 0.8499999999999999
+  },
+  {
+   "sp": "ESG",
+   "fl": "rc",
+   "niv": "ent",
+   "layer": "H-ESG",
+   "pts": [
+    [
+     16.75,
+     2.1
+    ],
+    [
+     16.65,
+     1.3
+    ]
+   ],
+   "d": 50,
+   "nome": "Ø50",
+   "n": 1,
+   "L": 0.8062257748298551
+  },
+  {
+   "sp": "ESG",
+   "fl": "rc",
+   "niv": "ent",
+   "layer": "H-ESG",
+   "pts": [
+    [
+     15.05,
+     4.3
+    ],
+    [
+     16.4,
+     4.25
+    ],
+    [
+     17.6,
+     3.2
+    ],
+    [
+     18.2,
+     2.4
+    ]
+   ],
+   "d": 75,
+   "nome": "Ø75",
+   "n": 1,
+   "L": 3.9454474805208255
+  },
+  {
+   "sp": "ESG",
+   "fl": "lote",
+   "niv": "ent",
+   "layer": "H-ESG",
+   "pts": [
+    [
+     -1.75,
+     2.9
+    ],
+    [
+     -1.75,
+     5.9
+    ],
+    [
+     -1.75,
+     9.3
+    ],
+    [
+     5.25,
+     9.3
+    ],
+    [
+     18.2,
+     9.3
+    ],
+    [
+     18.2,
+     2.4
+    ],
+    [
+     18.2,
+     -3.2
+    ],
+    [
+     27.0,
+     -3.2
+    ],
+    [
+     35.6,
+     -3.2
+    ]
+   ],
+   "d": 125,
+   "nome": "coletor PVC-U Ø125 SN8, i = 2 %",
+   "n": 1,
+   "L": 56.25000000000001
+  },
+  {
+   "sp": "PLU",
+   "fl": "lote",
+   "niv": "ent",
+   "layer": "H-PLUV",
+   "pts": [
+    [
+     -2.45,
+     -0.45
+    ],
+    [
+     -2.45,
+     0.45
+    ],
+    [
+     -2.45,
+     10.0
+    ],
+    [
+     17.3,
+     10.0
+    ],
+    [
+     18.9,
+     10.0
+    ],
+    [
+     23.4,
+     11.85
+    ]
+   ],
+   "d": 160,
+   "nome": "Ø125 → Ø160, i = 1 %",
+   "n": 1,
+   "L": 36.66543934295763
+  },
+  {
+   "sp": "PLU",
+   "fl": "lote",
+   "niv": "ent",
+   "layer": "H-PLUV",
+   "pts": [
+    [
+     5.68,
+     -8.6
+    ],
+    [
+     5.68,
+     -3.0
+    ],
+    [
+     18.9,
+     -3.0
+    ],
+    [
+     18.9,
+     10.0
+    ]
+   ],
+   "d": 125,
+   "nome": "Ø125, i = 1 %",
+   "n": 1,
+   "L": 31.82
+  },
+  {
+   "sp": "PLU",
+   "fl": "lote",
+   "niv": "ent",
+   "layer": "H-PLUV",
+   "pts": [
+    [
+     -1.28,
+     0.45
+    ],
+    [
+     -2.45,
+     0.45
+    ]
+   ],
+   "d": 110,
+   "nome": "",
+   "n": 1,
+   "L": 1.1700000000000002
+  },
+  {
+   "sp": "PLU",
+   "fl": "lote",
+   "niv": "ent",
+   "layer": "H-PLUV",
+   "pts": [
+    [
+     -1.28,
+     -0.45
+    ],
+    [
+     -2.45,
+     -0.45
+    ]
+   ],
+   "d": 110,
+   "nome": "",
+   "n": 1,
+   "L": 1.1700000000000002
+  },
+  {
+   "sp": "PLU",
+   "fl": "lote",
+   "niv": "ent",
+   "layer": "H-PLUV",
+   "pts": [
+    [
+     -1.28,
+     8.54
+    ],
+    [
+     -1.65,
+     8.54
+    ],
+    [
+     -1.65,
+     10.0
+    ],
+    [
+     -1.28,
+     10.0
+    ]
+   ],
+   "d": 110,
+   "nome": "",
+   "n": 1,
+   "L": 2.2000000000000006
+  },
+  {
+   "sp": "PLU",
+   "fl": "lote",
+   "niv": "ent",
+   "layer": "H-PLUV",
+   "pts": [
+    [
+     17.28,
+     8.54
+    ],
+    [
+     17.65,
+     8.54
+    ],
+    [
+     17.65,
+     10.0
+    ],
+    [
+     17.28,
+     10.0
+    ]
+   ],
+   "d": 110,
+   "nome": "",
+   "n": 1,
+   "L": 2.1999999999999957
+  },
+  {
+   "sp": "PLU",
+   "fl": "lote",
+   "niv": "ent",
+   "layer": "H-PLUV",
+   "pts": [
+    [
+     17.28,
+     -0.28
+    ],
+    [
+     17.28,
+     -3.0
+    ]
+   ],
+   "d": 110,
+   "nome": "",
+   "n": 1,
+   "L": 2.7199999999999998
+  },
+  {
+   "sp": "PLU",
+   "fl": "lote",
+   "niv": "ent",
+   "layer": "H-PLUV",
+   "pts": [
+    [
+     12.9,
+     -2.5
+    ],
+    [
+     12.9,
+     -3.0
+    ]
+   ],
+   "d": 110,
+   "nome": "",
+   "n": 1,
+   "L": 0.5
+  },
+  {
+   "sp": "PLU",
+   "fl": "lote",
+   "niv": "ent",
+   "layer": "H-PLUV",
+   "pts": [
+    [
+     29.9,
+     11.85
+    ],
+    [
+     33,
+     11.85
+    ]
+   ],
+   "d": 160,
+   "nome": "",
+   "n": 1,
+   "L": 3.1000000000000014
+  },
+  {
+   "sp": "VMC",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "M-VMC-INS",
+   "pts": [
+    [
+     4.9,
+     1.05
+    ],
+    [
+     5.3,
+     2.9
+    ],
+    [
+     11.6,
+     2.9
+    ],
+    [
+     11.6,
+     3.55
+    ]
+   ],
+   "d": 75,
+   "nome": "4 × Ø75",
+   "n": 4,
+   "L": 8.84274932307477
+  },
+  {
+   "sp": "VMC",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "M-VMC-INS",
+   "pts": [
+    [
+     6.6,
+     2.9
+    ],
+    [
+     6.6,
+     3.55
+    ]
+   ],
+   "d": 75,
+   "nome": "",
+   "n": 4,
+   "L": 0.6499999999999999
+  },
+  {
+   "sp": "VMC",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "M-VMC-INS",
+   "pts": [
+    [
+     4.9,
+     1.05
+    ],
+    [
+     5.3,
+     2.6
+    ],
+    [
+     13.2,
+     2.6
+    ],
+    [
+     13.2,
+     4.8
+    ]
+   ],
+   "d": 75,
+   "nome": "2 × Ø75",
+   "n": 2,
+   "L": 11.70078105935821
+  },
+  {
+   "sp": "VMC",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "M-VMC-INS",
+   "pts": [
+    [
+     13.2,
+     4.45
+    ],
+    [
+     14.2,
+     4.45
+    ],
+    [
+     14.2,
+     5.42
+    ],
+    [
+     16.4,
+     5.42
+    ]
+   ],
+   "d": 75,
+   "nome": "",
+   "n": 2,
+   "L": 4.169999999999999
+  },
+  {
+   "sp": "VMC",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "M-VMC-INS",
+   "pts": [
+    [
+     4.9,
+     1.05
+    ],
+    [
+     5.3,
+     2.75
+    ],
+    [
+     12.8,
+     2.75
+    ],
+    [
+     12.8,
+     3.6
+    ]
+   ],
+   "d": 75,
+   "nome": "2 × Ø75",
+   "n": 2,
+   "L": 10.096424919657299
+  },
+  {
+   "sp": "VMC",
+   "fl": "p1",
+   "niv": "tetop1",
+   "layer": "M-VMC-INS",
+   "pts": [
+    [
+     12.8,
+     3.6
+    ],
+    [
+     12.95,
+     4.15
+    ]
+   ],
+   "d": 75,
+   "nome": "",
+   "n": 2,
+   "L": 0.5700877125495689
+  },
+  {
+   "sp": "VMC",
+   "fl": "p1",
+   "niv": "tetop1",
+   "layer": "M-VMC-INS",
+   "pts": [
+    [
+     12.8,
+     3.6
+    ],
+    [
+     14.2,
+     3.7
+    ],
+    [
+     14.2,
+     4.15
+    ]
+   ],
+   "d": 75,
+   "nome": "",
+   "n": 2,
+   "L": 1.8535668847618187
+  },
+  {
+   "sp": "VMC",
+   "fl": "p1",
+   "niv": "tetop1",
+   "layer": "M-VMC-INS",
+   "pts": [
+    [
+     5.0,
+     0.4
+    ],
+    [
+     4.7,
+     0.7
+    ],
+    [
+     4.7,
+     2.0
+    ],
+    [
+     3.05,
+     2.0
+    ]
+   ],
+   "d": 75,
+   "nome": "2 × Ø75",
+   "n": 2,
+   "L": 3.3742640687119287
+  },
+  {
+   "sp": "VMC",
+   "fl": "p1",
+   "niv": "tetop1",
+   "layer": "M-VMC-INS",
+   "pts": [
+    [
+     4.7,
+     2.0
+    ],
+    [
+     4.7,
+     3.8
+    ],
+    [
+     3.05,
+     3.8
+    ]
+   ],
+   "d": 75,
+   "nome": "",
+   "n": 2,
+   "L": 3.45
+  },
+  {
+   "sp": "VMC",
+   "fl": "p1",
+   "niv": "tetop1",
+   "layer": "M-VMC-INS",
+   "pts": [
+    [
+     5.0,
+     0.4
+    ],
+    [
+     4.8,
+     0.7
+    ],
+    [
+     4.8,
+     4.35
+    ],
+    [
+     3.05,
+     4.35
+    ]
+   ],
+   "d": 75,
+   "nome": "2 × Ø75",
+   "n": 2,
+   "L": 5.760555127546398
+  },
+  {
+   "sp": "VMC",
+   "fl": "p1",
+   "niv": "tetop1",
+   "layer": "M-VMC-INS",
+   "pts": [
+    [
+     4.8,
+     4.35
+    ],
+    [
+     4.8,
+     5.3
+    ],
+    [
+     3.05,
+     5.3
+    ]
+   ],
+   "d": 75,
+   "nome": "",
+   "n": 2,
+   "L": 2.7
+  },
+  {
+   "sp": "VMC",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "M-VMC-EXT",
+   "pts": [
+    [
+     4.9,
+     1.05
+    ],
+    [
+     4.3,
+     1.6
+    ],
+    [
+     1.3,
+     1.6
+    ],
+    [
+     1.3,
+     3.2
+    ]
+   ],
+   "d": 75,
+   "nome": "4 × Ø75",
+   "n": 4,
+   "L": 5.413941029804986
+  },
+  {
+   "sp": "VMC",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "M-VMC-EXT",
+   "pts": [
+    [
+     1.3,
+     1.6
+    ],
+    [
+     1.3,
+     0.5
+    ]
+   ],
+   "d": 75,
+   "nome": "",
+   "n": 4,
+   "L": 1.1
+  },
+  {
+   "sp": "VMC",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "M-VMC-EXT",
+   "pts": [
+    [
+     1.3,
+     1.6
+    ],
+    [
+     -0.2,
+     1.6
+    ]
+   ],
+   "d": 75,
+   "nome": "",
+   "n": 4,
+   "L": 1.5
+  },
+  {
+   "sp": "VMC",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "M-VMC-EXT",
+   "pts": [
+    [
+     4.9,
+     1.05
+    ],
+    [
+     5.3,
+     2.3
+    ],
+    [
+     14.0,
+     2.3
+    ],
+    [
+     14.0,
+     1.9
+    ],
+    [
+     15.3,
+     1.9
+    ]
+   ],
+   "d": 75,
+   "nome": "2 × Ø75",
+   "n": 2,
+   "L": 11.712440474840669
+  },
+  {
+   "sp": "VMC",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "M-VMC-EXT",
+   "pts": [
+    [
+     15.3,
+     1.9
+    ],
+    [
+     16.4,
+     1.9
+    ],
+    [
+     16.4,
+     0.6
+    ]
+   ],
+   "d": 75,
+   "nome": "",
+   "n": 2,
+   "L": 2.3999999999999977
+  },
+  {
+   "sp": "VMC",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "M-VMC-EXT",
+   "pts": [
+    [
+     4.9,
+     1.05
+    ],
+    [
+     5.3,
+     2.15
+    ],
+    [
+     13.8,
+     2.15
+    ],
+    [
+     13.8,
+     3.9
+    ],
+    [
+     14.6,
+     3.9
+    ],
+    [
+     15.4,
+     3.6
+    ]
+   ],
+   "d": 75,
+   "nome": "1 × Ø75",
+   "n": 1,
+   "L": 13.074870365603715
+  },
+  {
+   "sp": "VMC",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "M-VMC-EXT",
+   "pts": [
+    [
+     4.9,
+     1.05
+    ],
+    [
+     5.3,
+     2.45
+    ],
+    [
+     14.22,
+     2.45
+    ],
+    [
+     14.22,
+     2.6
+    ]
+   ],
+   "d": 75,
+   "nome": "2 × Ø75",
+   "n": 2,
+   "L": 10.526021977856105
+  },
+  {
+   "sp": "VMC",
+   "fl": "p1",
+   "niv": "tetop1",
+   "layer": "M-VMC-EXT",
+   "pts": [
+    [
+     14.22,
+     2.6
+    ],
+    [
+     14.4,
+     2.2
+    ],
+    [
+     14.8,
+     2.2
+    ]
+   ],
+   "d": 75,
+   "nome": "",
+   "n": 2,
+   "L": 0.8386342439892263
+  },
+  {
+   "sp": "VMC",
+   "fl": "p1",
+   "niv": "tetop1",
+   "layer": "M-VMC-EXT",
+   "pts": [
+    [
+     14.22,
+     2.6
+    ],
+    [
+     14.4,
+     3.0
+    ],
+    [
+     14.8,
+     3.0
+    ]
+   ],
+   "d": 75,
+   "nome": "",
+   "n": 2,
+   "L": 0.8386342439892263
+  },
+  {
+   "sp": "VMC",
+   "fl": "p1",
+   "niv": "tetop1",
+   "layer": "M-VMC-EXT",
+   "pts": [
+    [
+     5.0,
+     0.4
+    ],
+    [
+     5.1,
+     0.7
+    ],
+    [
+     5.1,
+     5.6
+    ],
+    [
+     4.4,
+     5.8
+    ],
+    [
+     4.4,
+     7.0
+    ],
+    [
+     4.4,
+     7.8
+    ]
+   ],
+   "d": 75,
+   "nome": "2 × Ø75",
+   "n": 2,
+   "L": 7.944238754944888
+  },
+  {
+   "sp": "VMC",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "M-VMC-EXT",
+   "pts": [
+    [
+     4.9,
+     1.05
+    ],
+    [
+     4.3,
+     1.8
+    ],
+    [
+     3.7,
+     2.4
+    ]
+   ],
+   "d": 75,
+   "nome": "1 × Ø75",
+   "n": 1,
+   "L": 1.8089967730387844
+  },
+  {
+   "sp": "VMC",
+   "fl": "cob",
+   "niv": "desvao",
+   "layer": "M-VMC-AR",
+   "pts": [
+    [
+     4.8,
+     0.4
+    ],
+    [
+     4.0,
+     1.1
+    ]
+   ],
+   "d": 160,
+   "nome": "ar novo Ø160",
+   "n": 1,
+   "L": 1.0630145812734648
+  },
+  {
+   "sp": "VMC",
+   "fl": "cob",
+   "niv": "desvao",
+   "layer": "M-VMC-AR",
+   "pts": [
+    [
+     5.2,
+     0.4
+    ],
+    [
+     7.6,
+     0.4
+    ],
+    [
+     7.6,
+     0.7
+    ]
+   ],
+   "d": 160,
+   "nome": "rejeição Ø160",
+   "n": 1,
+   "L": 2.6999999999999993
+  },
+  {
+   "sp": "PRA",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "M-AVAC",
+   "pts": [
+    [
+     -2.12,
+     -7.9
+    ],
+    [
+     -1.2,
+     -7.9
+    ],
+    [
+     -1.2,
+     -7.4
+    ],
+    [
+     4.4,
+     -7.4
+    ],
+    [
+     4.4,
+     -0.5
+    ],
+    [
+     4.4,
+     0.45
+    ]
+   ],
+   "d": 40,
+   "nome": "ida/retorno Ø40 isolado 32 mm (teto da garagem)",
+   "n": 1,
+   "L": 14.870000000000001
+  },
+  {
+   "sp": "PRA",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "M-AVAC",
+   "pts": [
+    [
+     4.75,
+     0.45
+    ],
+    [
+     5.3,
+     2.0
+    ],
+    [
+     13.6,
+     2.0
+    ],
+    [
+     14.22,
+     2.02
+    ]
+   ],
+   "d": 26,
+   "nome": "ida/retorno CR2 e CR4 Ø32",
+   "n": 1,
+   "L": 10.565010917110687
+  },
+  {
+   "sp": "PRA",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "M-AVAC",
+   "pts": [
+    [
+     12.9,
+     2.0
+    ],
+    [
+     12.9,
+     3.6
+    ]
+   ],
+   "d": 26,
+   "nome": "",
+   "n": 1,
+   "L": 1.6
+  },
+  {
+   "sp": "PRA",
+   "fl": "p1",
+   "niv": "parede",
+   "layer": "M-AVAC",
+   "pts": [
+    [
+     12.8,
+     3.6
+    ],
+    [
+     12.8,
+     1.3
+    ]
+   ],
+   "d": 26,
+   "nome": "Ø26",
+   "n": 1,
+   "L": 2.3
+  },
+  {
+   "sp": "PRA",
+   "fl": "p1",
+   "niv": "parede",
+   "layer": "M-AVAC",
+   "pts": [
+    [
+     4.7,
+     0.4
+    ],
+    [
+     3.4,
+     0.4
+    ],
+    [
+     3.4,
+     0.8
+    ]
+   ],
+   "d": 26,
+   "nome": "Ø26",
+   "n": 1,
+   "L": 1.7000000000000002
+  },
+  {
+   "sp": "PRA",
+   "fl": "lote",
+   "niv": "ent",
+   "layer": "M-AVAC",
+   "pts": [
+    [
+     4.6,
+     0.3
+    ],
+    [
+     4.6,
+     -0.6
+    ],
+    [
+     4.6,
+     -7.4
+    ],
+    [
+     4.6,
+     -11.1
+    ],
+    [
+     33.5,
+     -11.1
+    ],
+    [
+     33.5,
+     -11.7
+    ],
+    [
+     4.6,
+     -11.7
+    ],
+    [
+     4.6,
+     -12.3
+    ],
+    [
+     33.5,
+     -12.3
+    ],
+    [
+     33.5,
+     -12.9
+    ],
+    [
+     4.6,
+     -12.9
+    ]
+   ],
+   "d": 32,
+   "nome": "permutador de salmoura 2 × 60 m PEAD 32 a −1,50 m",
+   "n": 1,
+   "L": 128.8
+  },
+  {
+   "sp": "PRA",
+   "fl": "rc",
+   "niv": "ent",
+   "layer": "M-AVAC",
+   "pts": [
+    [
+     9.75,
+     3.9
+    ],
+    [
+     9.75,
+     -2.35
+    ]
+   ],
+   "d": 125,
+   "nome": "ar exterior da lareira Ø125",
+   "n": 1,
+   "L": 6.25
+  },
+  {
+   "sp": "PRA",
+   "fl": "rc",
+   "niv": "teto",
+   "layer": "M-AVAC",
+   "pts": [
+    [
+     4.75,
+     0.45
+    ],
+    [
+     5.3,
+     1.85
+    ],
+    [
+     12.95,
+     1.85
+    ],
+    [
+     12.95,
+     4.15
+    ],
+    [
+     12.5,
+     4.15
+    ]
+   ],
+   "d": 26,
+   "nome": "VC1 e VC2 Ø26 isolado, circuito próprio",
+   "n": 1,
+   "L": 11.904160895649131
+  },
+  {
+   "sp": "PRA",
+   "fl": "p1",
+   "niv": "tetop1",
+   "layer": "M-AVAC",
+   "pts": [
+    [
+     12.85,
+     3.6
+    ],
+    [
+     13.6,
+     2.9
+    ]
+   ],
+   "d": 20,
+   "nome": "Ø20",
+   "n": 1,
+   "L": 1.0259142264341596
+  },
+  {
+   "sp": "ESG",
+   "fl": "rc",
+   "niv": "ent",
+   "layer": "H-ESG",
+   "pts": [
+    [
+     12.5,
+     4.15
+    ],
+    [
+     13.0,
+     4.15
+    ],
+    [
+     13.0,
+     3.0
+    ],
+    [
+     14.9,
+     3.0
+    ],
+    [
+     15.05,
+     4.3
+    ]
+   ],
+   "d": 40,
+   "nome": "condensados VC1 Ø40",
+   "n": 1,
+   "L": 4.85862523283024
+  },
+  {
+   "sp": "ESG",
+   "fl": "p1",
+   "niv": "tetop1",
+   "layer": "H-ESG",
+   "pts": [
+    [
+     13.6,
+     2.9
+    ],
+    [
+     14.5,
+     1.95
+    ],
+    [
+     14.5,
+     0.5
+    ],
+    [
+     14.73,
+     0.23
+    ]
+   ],
+   "d": 32,
+   "nome": "condensados VC2 Ø32",
+   "n": 1,
+   "L": 3.1133081898496044
+  }
+ ],
+ "CIRC": [
+  {
+   "n": 1,
+   "nome": "Iluminação cozinha, teto",
+   "pts": 8,
+   "kw": 0.144,
+   "fase": "L1",
+   "sec": "3G1,5",
+   "prot": "C10",
+   "sim": 0.8,
+   "dr": "DR1",
+   "L": 22.71,
+   "I": 0.6260869565217392,
+   "dU": 0.1854578449905482,
+   "luz": true,
+   "obs": "",
+   "cabo": 70.3035,
+   "dUt": 0.755753361294896
+  },
+  {
+   "n": 2,
+   "nome": "Iluminação ilha, prateleiras e recanto",
+   "pts": 3,
+   "kw": 0.059,
+   "fase": "L1",
+   "sec": "3G1,5",
+   "prot": "C10",
+   "sim": 0.8,
+   "dr": "DR1",
+   "L": 22.759999999999998,
+   "I": 0.2565217391304348,
+   "dU": 0.07615349716446125,
+   "luz": true,
+   "obs": "",
+   "cabo": 25.508249999999997,
+   "dUt": 0.6464490134688091
+  },
+  {
+   "n": 3,
+   "nome": "Iluminação jantar",
+   "pts": 8,
+   "kw": 0.129,
+   "fase": "L2",
+   "sec": "3G1,5",
+   "prot": "C10",
+   "sim": 0.8,
+   "dr": "DR2",
+   "L": 24.189999999999998,
+   "I": 0.5608695652173913,
+   "dU": 0.1769665406427221,
+   "luz": true,
+   "obs": "",
+   "cabo": 72.864,
+   "dUt": 0.7472620569470699
+  },
+  {
+   "n": 4,
+   "nome": "Iluminação sala",
+   "pts": 8,
+   "kw": 0.198,
+   "fase": "L1",
+   "sec": "3G1,5",
+   "prot": "C10",
+   "sim": 0.8,
+   "dr": "DR1",
+   "L": 16.24,
+   "I": 0.8608695652173913,
+   "dU": 0.18235463137996216,
+   "luz": true,
+   "obs": "",
+   "cabo": 46.233,
+   "dUt": 0.7526501476843099
+  },
+  {
+   "n": 5,
+   "nome": "Iluminação hall",
+   "pts": 7,
+   "kw": 0.105,
+   "fase": "L1",
+   "sec": "3G1,5",
+   "prot": "C10",
+   "sim": 0.8,
+   "dr": "DR1",
+   "L": 13.36,
+   "I": 0.45652173913043476,
+   "dU": 0.07955387523629488,
+   "luz": true,
+   "obs": "",
+   "cabo": 33.264,
+   "dUt": 0.6498493915406427
+  },
+  {
+   "n": 6,
+   "nome": "Iluminação entrada, escada e corredor",
+   "pts": 8,
+   "kw": 0.103,
+   "fase": "L2",
+   "sec": "3G1,5",
+   "prot": "C10",
+   "sim": 0.8,
+   "dr": "DR2",
+   "L": 16.16,
+   "I": 0.44782608695652176,
+   "dU": 0.09439395085066163,
+   "luz": true,
+   "obs": "",
+   "cabo": 37.962,
+   "dUt": 0.6646894671550094
+  },
+  {
+   "n": 7,
+   "nome": "Iluminação escritório",
+   "pts": 7,
+   "kw": 0.105,
+   "fase": "L3",
+   "sec": "3G1,5",
+   "prot": "C10",
+   "sim": 0.8,
+   "dr": "DR3",
+   "L": 10.59,
+   "I": 0.45652173913043476,
+   "dU": 0.06305954631379962,
+   "luz": true,
+   "obs": "",
+   "cabo": 25.8885,
+   "dUt": 0.6333550626181474
+  },
+  {
+   "n": 8,
+   "nome": "Iluminação garagem",
+   "pts": 7,
+   "kw": 0.252,
+   "fase": "L1",
+   "sec": "3G1,5",
+   "prot": "C10",
+   "sim": 0.8,
+   "dr": "DR1",
+   "L": 28.7,
+   "I": 1.0956521739130434,
+   "dU": 0.4101550094517957,
+   "luz": true,
+   "obs": "",
+   "cabo": 75.61800000000001,
+   "dUt": 0.9804505257561436
+  },
+  {
+   "n": 9,
+   "nome": "Iluminação despensa, lavandaria e I.S. r/c",
+   "pts": 8,
+   "kw": 0.141,
+   "fase": "L2",
+   "sec": "3G1,5",
+   "prot": "C10",
+   "sim": 0.8,
+   "dr": "DR2",
+   "L": 15.71,
+   "I": 0.6130434782608696,
+   "dU": 0.12562060491493382,
+   "luz": true,
+   "obs": "",
+   "cabo": 26.253000000000004,
+   "dUt": 0.6959161212192817
+  },
+  {
+   "n": 10,
+   "nome": "Iluminação quarto 2",
+   "pts": 7,
+   "kw": 0.105,
+   "fase": "L3",
+   "sec": "3G1,5",
+   "prot": "C10",
+   "sim": 0.8,
+   "dr": "DR3",
+   "L": 28.01,
+   "I": 0.45652173913043476,
+   "dU": 0.166789224952741,
+   "luz": true,
+   "obs": "",
+   "cabo": 78.96150000000002,
+   "dUt": 0.7370847412570889
+  },
+  {
+   "n": 11,
+   "nome": "Iluminação quarto 3",
+   "pts": 7,
+   "kw": 0.105,
+   "fase": "L1",
+   "sec": "3G1,5",
+   "prot": "C10",
+   "sim": 0.8,
+   "dr": "DR1",
+   "L": 31.91,
+   "I": 0.45652173913043476,
+   "dU": 0.19001228733459358,
+   "luz": true,
+   "obs": "",
+   "cabo": 92.53800000000001,
+   "dUt": 0.7603078036389415
+  },
+  {
+   "n": 12,
+   "nome": "Iluminação corredor p1, rouparia e I.S.",
+   "pts": 8,
+   "kw": 0.12,
+   "fase": "L1",
+   "sec": "3G1,5",
+   "prot": "C10",
+   "sim": 0.8,
+   "dr": "DR1",
+   "L": 27.509999999999998,
+   "I": 0.5217391304347826,
+   "dU": 0.1872136105860113,
+   "luz": true,
+   "obs": "",
+   "cabo": 87.39899999999999,
+   "dUt": 0.7575091268903591
+  },
+  {
+   "n": 13,
+   "nome": "Iluminação passadiço e closet",
+   "pts": 7,
+   "kw": 0.114,
+   "fase": "L2",
+   "sec": "3G1,5",
+   "prot": "C10",
+   "sim": 0.8,
+   "dr": "DR2",
+   "L": 24.56,
+   "I": 0.4956521739130435,
+   "dU": 0.15878109640831758,
+   "luz": true,
+   "obs": "",
+   "cabo": 49.419,
+   "dUt": 0.7290766127126654
+  },
+  {
+   "n": 14,
+   "nome": "Iluminação suite",
+   "pts": 8,
+   "kw": 0.12,
+   "fase": "L1",
+   "sec": "3G1,5",
+   "prot": "C10",
+   "sim": 0.8,
+   "dr": "DR1",
+   "L": 17.689999999999998,
+   "I": 0.5217391304347826,
+   "dU": 0.12038563327032134,
+   "luz": true,
+   "obs": "",
+   "cabo": 53.0415,
+   "dUt": 0.6906811495746692
+  },
+  {
+   "n": 15,
+   "nome": "Iluminação I.S. da suite",
+   "pts": 6,
+   "kw": 0.076,
+   "fase": "L1",
+   "sec": "3G1,5",
+   "prot": "C10",
+   "sim": 0.8,
+   "dr": "DR1",
+   "L": 16.09,
+   "I": 0.33043478260869563,
+   "dU": 0.06934820415879017,
+   "luz": true,
+   "obs": "",
+   "cabo": 40.3245,
+   "dUt": 0.639643720463138
+  },
+  {
+   "n": 16,
+   "nome": "Iluminação exterior: entrada e garagem",
+   "pts": 7,
+   "kw": 0.056,
+   "fase": "L1",
+   "sec": "3G1,5",
+   "prot": "C10",
+   "sim": 0.8,
+   "dr": "DR4",
+   "L": 31.56,
+   "I": 0.24347826086956523,
+   "dU": 0.10022835538752363,
+   "luz": true,
+   "obs": "",
+   "cabo": 53.424,
+   "dUt": 0.6705238716918714
+  },
+  {
+   "n": 17,
+   "nome": "Iluminação exterior: jardim",
+   "pts": 7,
+   "kw": 0.056,
+   "fase": "L2",
+   "sec": "3G1,5",
+   "prot": "C10",
+   "sim": 0.8,
+   "dr": "DR4",
+   "L": 31.189999999999998,
+   "I": 0.24347826086956523,
+   "dU": 0.09905330812854442,
+   "luz": true,
+   "obs": "",
+   "cabo": 73.566,
+   "dUt": 0.6693488244328922
+  },
+  {
+   "n": 18,
+   "nome": "Tomadas bancada e ilha",
+   "pts": 7,
+   "kw": 2.3,
+   "fase": "L2",
+   "sec": "3G2,5",
+   "prot": "C16",
+   "sim": 0.1521739130434783,
+   "dr": "DR2",
+   "L": 23.46,
+   "I": 10.0,
+   "dU": 1.836,
+   "luz": false,
+   "obs": "",
+   "cabo": 64.3545,
+   "dUt": 2.406295516304348
+  },
+  {
+   "n": 19,
+   "nome": "Tomadas jantar e despensa",
+   "pts": 6,
+   "kw": 2.3,
+   "fase": "L3",
+   "sec": "3G2,5",
+   "prot": "C16",
+   "sim": 0.13043478260869568,
+   "dr": "DR3",
+   "L": 22.740000000000002,
+   "I": 10.0,
+   "dU": 1.7796521739130438,
+   "luz": false,
+   "obs": "",
+   "cabo": 46.854,
+   "dUt": 2.3499476902173915
+  },
+  {
+   "n": 20,
+   "nome": "Tomadas sala",
+   "pts": 8,
+   "kw": 2.3,
+   "fase": "L3",
+   "sec": "3G2,5",
+   "prot": "C16",
+   "sim": 0.1739130434782609,
+   "dr": "DR3",
+   "L": 18.080000000000002,
+   "I": 10.0,
+   "dU": 1.4149565217391307,
+   "luz": false,
+   "obs": "",
+   "cabo": 43.69500000000001,
+   "dUt": 1.9852520380434786
+  },
+  {
+   "n": 21,
+   "nome": "Tomadas entrada, hall, corredor",
+   "pts": 6,
+   "kw": 2.3,
+   "fase": "L1",
+   "sec": "3G2,5",
+   "prot": "C16",
+   "sim": 0.13043478260869568,
+   "dr": "DR1",
+   "L": 16.759999999999998,
+   "I": 10.0,
+   "dU": 1.3116521739130433,
+   "luz": false,
+   "obs": "",
+   "cabo": 30.469499999999996,
+   "dUt": 1.881947690217391
+  },
+  {
+   "n": 22,
+   "nome": "Tomadas escritório e lavandaria",
+   "pts": 6,
+   "kw": 2.3,
+   "fase": "L2",
+   "sec": "3G2,5",
+   "prot": "C16",
+   "sim": 0.13043478260869568,
+   "dr": "DR2",
+   "L": 11.13,
+   "I": 10.0,
+   "dU": 0.8710434782608696,
+   "luz": false,
+   "obs": "",
+   "cabo": 20.988,
+   "dUt": 1.4413389945652173
+  },
+  {
+   "n": 23,
+   "nome": "Tomadas garagem",
+   "pts": 4,
+   "kw": 2.3,
+   "fase": "L3",
+   "sec": "3G2,5",
+   "prot": "C16",
+   "sim": 0.08695652173913045,
+   "dr": "DR3",
+   "L": 29.86,
+   "I": 10.0,
+   "dU": 2.336869565217391,
+   "luz": false,
+   "obs": "",
+   "cabo": 43.398,
+   "dUt": 2.907165081521739
+  },
+  {
+   "n": 24,
+   "nome": "Tomadas quarto 2",
+   "pts": 5,
+   "kw": 2.3,
+   "fase": "L1",
+   "sec": "3G2,5",
+   "prot": "C16",
+   "sim": 0.10869565217391305,
+   "dr": "DR1",
+   "L": 28.21,
+   "I": 10.0,
+   "dU": 2.2077391304347826,
+   "luz": false,
+   "obs": "",
+   "cabo": 56.961000000000006,
+   "dUt": 2.7780346467391306
+  },
+  {
+   "n": 25,
+   "nome": "Tomadas quarto 3",
+   "pts": 5,
+   "kw": 2.3,
+   "fase": "L2",
+   "sec": "3G2,5",
+   "prot": "C16",
+   "sim": 0.10869565217391305,
+   "dr": "DR2",
+   "L": 32.46,
+   "I": 10.0,
+   "dU": 2.5403478260869563,
+   "luz": false,
+   "obs": "",
+   "cabo": 64.791,
+   "dUt": 3.1106433423913042
+  },
+  {
+   "n": 26,
+   "nome": "Tomadas corredor p1, rouparia, passadiço",
+   "pts": 4,
+   "kw": 2.3,
+   "fase": "L2",
+   "sec": "3G2,5",
+   "prot": "C16",
+   "sim": 0.08695652173913045,
+   "dr": "DR2",
+   "L": 24.15,
+   "I": 10.0,
+   "dU": 1.8899999999999997,
+   "luz": false,
+   "obs": "",
+   "cabo": 36.035999999999994,
+   "dUt": 2.4602955163043476
+  },
+  {
+   "n": 27,
+   "nome": "Tomadas suite e closet",
+   "pts": 7,
+   "kw": 2.3,
+   "fase": "L3",
+   "sec": "3G2,5",
+   "prot": "C16",
+   "sim": 0.1521739130434783,
+   "dr": "DR3",
+   "L": 18.14,
+   "I": 10.0,
+   "dU": 1.4196521739130437,
+   "luz": false,
+   "obs": "",
+   "cabo": 42.3045,
+   "dUt": 1.9899476902173916
+  },
+  {
+   "n": 28,
+   "nome": "Tomadas das I.S.",
+   "pts": 4,
+   "kw": 2.3,
+   "fase": "L1",
+   "sec": "3G2,5",
+   "prot": "C16",
+   "sim": 0.08695652173913045,
+   "dr": "DR1",
+   "L": 26.03,
+   "I": 10.0,
+   "dU": 2.037130434782609,
+   "luz": false,
+   "obs": "",
+   "cabo": 27.913500000000003,
+   "dUt": 2.607425951086957
+  },
+  {
+   "n": 29,
+   "nome": "Tomadas exteriores",
+   "pts": 4,
+   "kw": 2.3,
+   "fase": "L2",
+   "sec": "3G2,5",
+   "prot": "C16",
+   "sim": 0.05,
+   "dr": "DR4",
+   "L": 19.17,
+   "I": 10.0,
+   "dU": 1.5002608695652173,
+   "luz": false,
+   "obs": "",
+   "cabo": 24.7455,
+   "dUt": 2.070556385869565
+  },
+  {
+   "n": 30,
+   "nome": "Placa de indução com extração integrada (ilha)",
+   "pts": 1,
+   "kw": 7.4,
+   "fase": "L1L3",
+   "sec": "5G4",
+   "prot": "2 × C16 + N",
+   "sim": 0.55,
+   "dr": "DR6 (tipo A)",
+   "L": 18.92,
+   "I": 16.08695652173913,
+   "dU": 1.4887429111531192,
+   "luz": false,
+   "obs": "",
+   "cabo": 18.92,
+   "dUt": 2.059038427457467
+  },
+  {
+   "n": 31,
+   "nome": "Forno",
+   "pts": 1,
+   "kw": 3.5,
+   "fase": "L2",
+   "sec": "3G2,5",
+   "prot": "C16",
+   "sim": 0.5,
+   "dr": "DR2",
+   "L": 19.86,
+   "I": 15.217391304347826,
+   "dU": 2.365179584120983,
+   "luz": false,
+   "obs": "",
+   "cabo": 19.86,
+   "dUt": 2.935475100425331
+  },
+  {
+   "n": 32,
+   "nome": "Micro-ondas",
+   "pts": 1,
+   "kw": 1.5,
+   "fase": "L1",
+   "sec": "3G2,5",
+   "prot": "C16",
+   "sim": 0.1,
+   "dr": "DR1",
+   "L": 19.71,
+   "I": 6.521739130434782,
+   "dU": 1.0059924385633272,
+   "luz": false,
+   "obs": "",
+   "cabo": 19.71,
+   "dUt": 1.576287954867675
+  },
+  {
+   "n": 33,
+   "nome": "Máquina de lavar loiça",
+   "pts": 1,
+   "kw": 2.0,
+   "fase": "L1",
+   "sec": "3G2,5",
+   "prot": "C16",
+   "sim": 0.3,
+   "dr": "DR1",
+   "L": 20.71,
+   "I": 8.695652173913043,
+   "dU": 1.4093761814744803,
+   "luz": false,
+   "obs": "",
+   "cabo": 20.71,
+   "dUt": 1.9796716977788282
+  },
+  {
+   "n": 34,
+   "nome": "Frigorífico / congelador",
+   "pts": 1,
+   "kw": 0.3,
+   "fase": "L1",
+   "sec": "3G2,5",
+   "prot": "C16",
+   "sim": 1,
+   "dr": "DR1",
+   "L": 20.46,
+   "I": 1.3043478260869565,
+   "dU": 0.20885444234404535,
+   "luz": false,
+   "obs": "",
+   "cabo": 20.46,
+   "dUt": 0.7791499586483932
+  },
+  {
+   "n": 35,
+   "nome": "Torre LG WashTower: lavar",
+   "pts": 1,
+   "kw": 2.2,
+   "fase": "L3",
+   "sec": "3G2,5",
+   "prot": "C16",
+   "sim": 0.2,
+   "dr": "DR3",
+   "L": 4.790000000000001,
+   "I": 9.565217391304348,
+   "dU": 0.35857088846880913,
+   "luz": false,
+   "obs": "",
+   "cabo": 4.790000000000001,
+   "dUt": 0.928866404773157
+  },
+  {
+   "n": 36,
+   "nome": "Torre LG WashTower: secar (reserva, se a torre só tiver uma ficha)",
+   "pts": 1,
+   "kw": 0.9,
+   "fase": "L3",
+   "sec": "3G2,5",
+   "prot": "C16",
+   "sim": 0.2,
+   "dr": "DR3",
+   "L": 4.640000000000001,
+   "I": 3.9130434782608696,
+   "dU": 0.1420945179584121,
+   "luz": false,
+   "obs": "",
+   "cabo": 4.640000000000001,
+   "dUt": 0.7123900342627599
+  },
+  {
+   "n": 37,
+   "nome": "Bomba de calor 8 kW",
+   "pts": 1,
+   "kw": 3.8,
+   "fase": "L2",
+   "sec": "3G6",
+   "prot": "C20",
+   "sim": 0.6,
+   "dr": "DR6 (tipo A)",
+   "L": 31.53,
+   "I": 16.52173913043478,
+   "dU": 1.6986862003780718,
+   "luz": false,
+   "obs": "",
+   "cabo": 31.53,
+   "dUt": 2.2689817166824198
+  },
+  {
+   "n": 38,
+   "nome": "Módulo hidráulico + AQS + bombas",
+   "pts": 1,
+   "kw": 0.3,
+   "fase": "L1",
+   "sec": "3G2,5",
+   "prot": "C16",
+   "sim": 0.8,
+   "dr": "DR1",
+   "L": 17.490000000000002,
+   "I": 1.3043478260869565,
+   "dU": 0.17853686200378074,
+   "luz": false,
+   "obs": "",
+   "cabo": 17.490000000000002,
+   "dUt": 0.7488323783081285
+  },
+  {
+   "n": 39,
+   "nome": "Resistência de apoio AQS (bloqueada na ponta)",
+   "pts": 1,
+   "kw": 2.0,
+   "fase": "L3",
+   "sec": "3G2,5",
+   "prot": "C16",
+   "sim": 0,
+   "dr": "DR3",
+   "L": 17.189999999999998,
+   "I": 8.695652173913043,
+   "dU": 1.169829867674858,
+   "luz": false,
+   "obs": "",
+   "cabo": 17.189999999999998,
+   "dUt": 1.7401253839792057
+  },
+  {
+   "n": 40,
+   "nome": "VMC + bateria e bomba geotérmica",
+   "pts": 1,
+   "kw": 0.25,
+   "fase": "L3",
+   "sec": "3G2,5",
+   "prot": "C10",
+   "sim": 0.7,
+   "dr": "DR3",
+   "L": 16.740000000000002,
+   "I": 1.0869565217391304,
+   "dU": 0.14240075614366732,
+   "luz": false,
+   "obs": "",
+   "cabo": 16.740000000000002,
+   "dUt": 0.7126962724480151
+  },
+  {
+   "n": 41,
+   "nome": "Wallbox VE 11 kW (gerida)",
+   "pts": 1,
+   "kw": 11.0,
+   "fase": "L123",
+   "sec": "5G6",
+   "prot": "4P C20 + DR 30 mA tipo A (6 mA DC na wallbox; senão tipo B)",
+   "sim": null,
+   "dr": "DR5 (tipo A, próprio)",
+   "L": 25.56,
+   "I": 15.942028985507246,
+   "dU": 0.6643667296786389,
+   "luz": false,
+   "obs": "",
+   "cabo": 25.56,
+   "dUt": 1.2346622459829866
+  },
+  {
+   "n": 42,
+   "nome": "Portão da garagem",
+   "pts": 1,
+   "kw": 0.4,
+   "fase": "L3",
+   "sec": "3G2,5",
+   "prot": "C10",
+   "sim": 0.1,
+   "dr": "DR3",
+   "L": 27.810000000000002,
+   "I": 1.7391304347826086,
+   "dU": 0.3785103969754253,
+   "luz": false,
+   "obs": "",
+   "cabo": 27.810000000000002,
+   "dUt": 0.9488059132797731
+  },
+  {
+   "n": 43,
+   "nome": "Bastidor, ATI e Home Assistant (UPS)",
+   "pts": 1,
+   "kw": 0.4,
+   "fase": "L3",
+   "sec": "3G2,5",
+   "prot": "C16",
+   "sim": 0.6,
+   "dr": "DR3",
+   "L": 3.8400000000000007,
+   "I": 1.7391304347826086,
+   "dU": 0.052264650283553885,
+   "luz": false,
+   "obs": "",
+   "cabo": 3.8400000000000007,
+   "dUt": 0.6225601665879017
+  },
+  {
+   "n": 44,
+   "nome": "Telas da sala (3) e estores do jantar (3)",
+   "pts": 1,
+   "kw": 1.4,
+   "fase": "L1",
+   "sec": "3G1,5",
+   "prot": "C10",
+   "sim": 0.05,
+   "dr": "DR1",
+   "L": 18.240000000000002,
+   "I": 6.086956521739131,
+   "dU": 1.4481663516068055,
+   "luz": false,
+   "obs": "",
+   "cabo": 18.240000000000002,
+   "dUt": 2.0184618679111535
+  },
+  {
+   "n": 45,
+   "nome": "Estores do escritório + pérgola",
+   "pts": 1,
+   "kw": 0.8,
+   "fase": "L1",
+   "sec": "3G1,5",
+   "prot": "C10",
+   "sim": 0.05,
+   "dr": "DR1",
+   "L": 9.290000000000001,
+   "I": 3.4782608695652173,
+   "dU": 0.42147448015122874,
+   "luz": false,
+   "obs": "",
+   "cabo": 9.290000000000001,
+   "dUt": 0.9917699964555766
+  },
+  {
+   "n": 46,
+   "nome": "Estores piso 1 (6)",
+   "pts": 1,
+   "kw": 1.0,
+   "fase": "L3",
+   "sec": "3G1,5",
+   "prot": "C10",
+   "sim": 0.05,
+   "dr": "DR3",
+   "L": 18.29,
+   "I": 4.3478260869565215,
+   "dU": 1.0372400756143665,
+   "luz": false,
+   "obs": "",
+   "cabo": 18.29,
+   "dUt": 1.6075355919187144
+  },
+  {
+   "n": 47,
+   "nome": "Ventiloconvectores sala e suite",
+   "pts": 1,
+   "kw": 0.15,
+   "fase": "L1",
+   "sec": "3G2,5",
+   "prot": "C10",
+   "sim": 0.5,
+   "dr": "DR1",
+   "L": 7.110000000000001,
+   "I": 0.6521739130434783,
+   "dU": 0.036289224952741034,
+   "luz": false,
+   "obs": "",
+   "cabo": 7.110000000000001,
+   "dUt": 0.6065847412570888
+  },
+  {
+   "n": 48,
+   "nome": "Aquário: aquecimento, bombas e luz (dentro do móvel, IP44)",
+   "pts": 1,
+   "kw": 0.9,
+   "fase": "L3",
+   "sec": "3G2,5",
+   "prot": "C16 + DR 30 mA próprio",
+   "sim": 0.7,
+   "dr": "DR3",
+   "L": 5.39,
+   "I": 3.9130434782608696,
+   "dU": 0.16506238185255198,
+   "luz": false,
+   "obs": "",
+   "cabo": 5.39,
+   "dUt": 0.7353578981568998
+  },
+  {
+   "n": 49,
+   "nome": "Lareira a lenha: ventilação, pressostato e CO",
+   "pts": 1,
+   "kw": 0.2,
+   "fase": "L3",
+   "sec": "3G2,5",
+   "prot": "C10",
+   "sim": 0.15,
+   "dr": "DR3",
+   "L": 10.760000000000002,
+   "I": 0.8695652173913043,
+   "dU": 0.07322495274102081,
+   "luz": false,
+   "obs": "",
+   "cabo": 10.760000000000002,
+   "dUt": 0.6435204690453686
+  },
+  {
+   "n": 50,
+   "nome": "Toalheiros (3 × 0,3)",
+   "pts": 3,
+   "kw": 0.9,
+   "fase": "L3",
+   "sec": "3G2,5",
+   "prot": "C16",
+   "sim": 0.5,
+   "dr": "DR3",
+   "L": 25.509999999999998,
+   "I": 3.9130434782608696,
+   "dU": 0.7812136105860112,
+   "luz": false,
+   "obs": "",
+   "cabo": 19.926000000000002,
+   "dUt": 1.3515091268903592
+  },
+  {
+   "n": 51,
+   "nome": "Bomba de rega (reservatório)",
+   "pts": 1,
+   "kw": 0.75,
+   "fase": "L3",
+   "sec": "3G4",
+   "prot": "C10",
+   "sim": 0,
+   "dr": "DR4",
+   "L": 21.34,
+   "I": 3.260869565217391,
+   "dU": 0.34037098298676743,
+   "luz": false,
+   "obs": "",
+   "cabo": 21.34,
+   "dUt": 0.9106664992911153
+  },
+  {
+   "n": 52,
+   "nome": "Telas transparentes da pérgola (7 motores)",
+   "pts": 1,
+   "kw": 1.0,
+   "fase": "L1",
+   "sec": "3G2,5",
+   "prot": "C10 + DR 30 mA próprio",
+   "sim": 0.05,
+   "dr": "DR4",
+   "L": 24.79,
+   "I": 4.3478260869565215,
+   "dU": 0.8435160680529299,
+   "luz": false,
+   "obs": "",
+   "cabo": 24.79,
+   "dUt": 1.4138115843572776
+  },
+  {
+   "n": 53,
+   "nome": "Pérgola: 2 aquecedores e lareira de vapor (bloqueados na ponta)",
+   "pts": 1,
+   "kw": 4.4,
+   "fase": "L2",
+   "sec": "3G4",
+   "prot": "C20 + DR 30 mA próprio",
+   "sim": 0,
+   "dr": "DR4",
+   "L": 21.14,
+   "I": 19.130434782608695,
+   "dU": 1.9781285444234404,
+   "luz": false,
+   "obs": "",
+   "cabo": 21.14,
+   "dUt": 2.5484240607277884
+  },
+  {
+   "n": 54,
+   "nome": "Churrasco: frigorífico e tomada",
+   "pts": 1,
+   "kw": 0.5,
+   "fase": "L1",
+   "sec": "3G2,5",
+   "prot": "C16 + DR 30 mA próprio",
+   "sim": 0.5,
+   "dr": "DR4",
+   "L": 31.589999999999996,
+   "I": 2.1739130434782608,
+   "dU": 0.5374480151228733,
+   "luz": false,
+   "obs": "",
+   "cabo": 31.589999999999996,
+   "dUt": 1.107743531427221
+  },
+  {
+   "n": 55,
+   "nome": "Piscina: quadro QP (fase 2)",
+   "pts": 1,
+   "kw": 1.3,
+   "fase": "L3",
+   "sec": "3G6",
+   "prot": "C16 + DR 30 mA próprio",
+   "sim": 0,
+   "dr": "DR4",
+   "L": 31.090000000000003,
+   "I": 5.6521739130434785,
+   "dU": 0.5730198487712665,
+   "luz": false,
+   "obs": "",
+   "cabo": 31.090000000000003,
+   "dUt": 1.1433153650756145
+  }
+ ],
+ "CV": {
+  "CV0": [
+   -1.75,
+   2.9
+  ],
+  "CV1": [
+   -1.75,
+   5.9
+  ],
+  "CV2": [
+   -1.75,
+   9.3
+  ],
+  "CV3": [
+   5.25,
+   9.3
+  ],
+  "CV4": [
+   18.2,
+   9.3
+  ],
+  "CV5": [
+   18.2,
+   2.4
+  ],
+  "CV6": [
+   18.2,
+   -3.2
+  ],
+  "CV7": [
+   27.0,
+   -3.2
+  ],
+  "CRL": [
+   35.6,
+   -3.2
+  ]
+ },
+ "ZCV": {
+  "CV0": -0.85,
+  "CV1": -0.91,
+  "CV2": -0.978,
+  "CV3": -1.1179999999999999,
+  "CV4": -1.3769999999999998,
+  "CV5": -1.5149999999999997,
+  "CV6": -1.6269999999999998,
+  "CV7": -1.8029999999999997,
+  "CRL": -1.9749999999999996
+ },
+ "TP": {
+  "TP1": [
+   -1.28,
+   0.45,
+   59.0425,
+   118.22085801703291
+  ],
+  "TP2": [
+   -1.28,
+   8.54,
+   59.0425,
+   118.22085801703291
+  ],
+  "TP3": [
+   17.28,
+   8.54,
+   59.0425,
+   118.22085801703291
+  ],
+  "TP4": [
+   17.28,
+   -0.28,
+   59.0425,
+   118.22085801703291
+  ],
+  "TP5": [
+   -1.28,
+   -0.45,
+   45.2725,
+   90.6491729614451
+  ],
+  "TP6": [
+   5.68,
+   -8.6,
+   45.2725,
+   90.6491729614451
+  ],
+  "TP7": [
+   12.9,
+   -2.5,
+   26.092499999999998,
+   52.24503938365467
+  ]
+ },
+ "CT": {
+  "CT1": {
+   "b": [
+    5.08,
+    7.66,
+    5.54,
+    8.22
+   ],
+   "fl": [
+    "rc",
+    "p1"
+   ],
+   "u": "TQ1 Ø110 + ventilação primária. Prumada direta em (5,25; 7,90), entre as vigotas x = 5,0 e 5,4, a 0,5 m da viga VS1 e do pilar PC2"
+  },
+  "CT2": {
+   "b": [
+    14.66,
+    0.15,
+    14.8,
+    0.45
+   ],
+   "fl": [
+    "rc",
+    "p1"
+   ],
+   "u": "TQ2 Ø110 em x = 14,73. Base: x = 14,55, que no piso 1 cai no closet (a parede closet/I.S. está em x = 14,60 e a do r/c em x = 14,40). Só há 0,14 m comuns às duas I.S."
+  },
+  "CT3": {
+   "b": [
+    4.55,
+    0.15,
+    5.5,
+    0.6
+   ],
+   "fl": [
+    "p1"
+   ],
+   "u": "NOVA, na rouparia por cima do armário técnico: 2 × Ø160 (ar novo e rejeição), 8 × Ø75 VMC, AF/AQ/retorno da I.S. dos quartos, ida/retorno do piso radiante, cabos. Corta 2 vigotas: cabeceiras duplas"
+  },
+  "CT4": {
+   "b": [
+    12.66,
+    3.35,
+    12.96,
+    3.9
+   ],
+   "fl": [
+    "p1"
+   ],
+   "u": "NOVA, canto SW do closet: 2 × Ø75 de insuflação da suite + cabos do piso 1 nascente"
+  },
+  "CT5": {
+   "b": [
+    14.12,
+    2.45,
+    14.34,
+    2.75
+   ],
+   "fl": [
+    "rc",
+    "p1"
+   ],
+   "u": "NOVA, no corredor/closet: 2 × Ø75 de extração da I.S. suite, entre as vigotas y = 2,4 e 2,8"
+  }
+ },
+ "LAY": {
+  "E-ILUM": [
+   2,
+   "#c99a00",
+   "Pontos de luz"
+  ],
+  "E-TOMADAS": [
+   1,
+   "#c0392b",
+   "Tomadas de uso geral"
+  ],
+  "E-DEDIC": [
+   30,
+   "#d35400",
+   "Alimentações dedicadas"
+  ],
+  "E-QUADROS": [
+   6,
+   "#8e44ad",
+   "Quadros e cabos principais"
+  ],
+  "E-TERRA": [
+   3,
+   "#1e8449",
+   "Terra e equipotencial"
+  ],
+  "E-FV": [
+   40,
+   "#b9770e",
+   "Fotovoltaico"
+  ],
+  "D-REDE": [
+   3,
+   "#138d75",
+   "RJ45 Cat6A"
+  ],
+  "D-WIFI": [
+   5,
+   "#2e86c1",
+   "Ponto de acesso Wi-Fi PoE"
+  ],
+  "D-TV": [
+   6,
+   "#6c3483",
+   "Coaxial TV"
+  ],
+  "D-SENS": [
+   30,
+   "#ca6f1e",
+   "Presença / fuga de água / fumo"
+  ],
+  "D-ESTORE": [
+   1,
+   "#a93226",
+   "Motores"
+  ],
+  "D-CMD": [
+   6,
+   "#8e44ad",
+   "Termóstato / comando"
+  ],
+  "E-BOTAO": [
+   3,
+   "#2e7d32",
+   "Interruptores (botoneiras)"
+  ],
+  "D-CAM": [
+   200,
+   "#4a235a",
+   "Câmara / videoporteiro / painel"
+  ],
+  "D-DORSAL": [
+   4,
+   "#1a5276",
+   "Dorsal de cabos"
+  ],
+  "H-AF": [
+   5,
+   "#1f6fd1",
+   "Água fria"
+  ],
+  "H-AQ": [
+   1,
+   "#d62728",
+   "Água quente"
+  ],
+  "H-RET": [
+   30,
+   "#e59866",
+   "Retorno de AQS"
+  ],
+  "H-ESG": [
+   34,
+   "#8b5a2b",
+   "Esgotos domésticos"
+  ],
+  "H-PLUV": [
+   3,
+   "#2e8b57",
+   "Pluviais"
+  ],
+  "M-VMC-INS": [
+   4,
+   "#0097c4",
+   "VMC insuflação"
+  ],
+  "M-VMC-EXT": [
+   30,
+   "#e67e22",
+   "VMC extração"
+  ],
+  "M-VMC-AR": [
+   200,
+   "#7d3c98",
+   "Ar novo / rejeição"
+  ],
+  "M-PR": [
+   1,
+   "#d81b60",
+   "Piso radiante"
+  ],
+  "M-AVAC": [
+   6,
+   "#ad1457",
+   "Bomba de calor, AQS, geotermia"
+  ],
+  "I-COURETE": [
+   8,
+   "#555555",
+   "Couretes / armário técnico"
+  ],
+  "I-ESTRUTURA": [
+   1,
+   "#e74c3c",
+   "Aço laminado: não atravessar"
+  ],
+  "I-BASE": [
+   8,
+   "#9aa0a6",
+   "Arquitetura"
+  ],
+  "I-TEXTO": [
+   7,
+   "#222222",
+   "Textos"
+  ]
+ },
+ "ARM": [
+  3.1,
+  0.15,
+  5.5,
+  0.95
+ ],
+ "PAIN": [
+  1.134,
+  1.762
+ ],
+ "FV0": [
+  4.2,
+  6.1
+ ],
+ "FVBOX": [
+  4.2,
+  6.1,
+  12.32,
+  9.52
+ ]
+}
